@@ -185,7 +185,7 @@
     {
       "id": "V3-1a",
       "type": "video",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-1/%E8%A7%86%E9%A2%91/V3-1a.mp4",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-1/%E8%A7%86%E9%A2%91/V3-1a.mp4",
       "cell_id": "speed-lesson",
       "purpose": "同速对应位置差导数为零",
       "storage": "url",

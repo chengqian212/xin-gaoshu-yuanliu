@@ -8,7 +8,7 @@ $$\varphi(t)=s(t)-2t.$$
 
 ![左图同斜率切线，减去参照直线后对应右图水平切线](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-1/%E5%9B%BE%E7%A4%BA/F3-1b.png)
 
-[观看45秒视频](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-1/%E8%A7%86%E9%A2%91/V3-1a.mp4)，在两车同速时暂停，对照位置差导数为0的含义。
+[观看45秒视频](https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-1/%E8%A7%86%E9%A2%91/V3-1a.mp4)，在两车同速时暂停，对照位置差导数为0的含义。
 
 对一般函数，参照直线改为$L(x)=f(a)+k(x-a)$，其中$k=[f(b)-f(a)]/(b-a)$。相减后仍两端等高，故**拉格朗日中值定理**为
 

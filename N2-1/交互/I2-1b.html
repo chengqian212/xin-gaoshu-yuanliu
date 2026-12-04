@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>割线怎样靠近切线</title><link rel="stylesheet" href="https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-1/%E4%BA%A4%E4%BA%92/style.css"></head>
+<body><main>
+<h1>割线怎样靠近切线</h1>
+<p>固定 P=(2,4)，让 Q=(2+h,(2+h)²) 沿曲线移动。先猜割线斜率比4大还是小，再显示数值。</p>
+<div class="controls"><label for="h">带符号的间隔 h <input id="h" type="range" min="-0.8" max="0.8" step="0.01" value="0.5"><output id="hv"></output></label><button id="reveal">显示斜率</button><button id="reset">重置</button></div>
+<div class="content"><canvas id="plot" width="1000" height="520" aria-label="曲线、固定点P、移动点Q及割线"></canvas><aside>
+<p class="legend">蓝色曲线 y=x²</p><p class="orange">橙色为当前割线</p><p>绿色直线通过P，斜率为4。</p>
+<p id="status" role="status"></p><table><tbody><tr><th>Q的横坐标</th><td id="qx"></td></tr><tr><th>Q的纵坐标</th><td id="qy"></td></tr><tr><th>割线斜率</th><td id="slope">先判断</td></tr></tbody></table>
+<small>图中坐标范围保持不变。h=0时，两点重合，原差商未定义。</small>
+</aside></div>
+<footer><p><code>2-1-Y1</code>　分别从正、负两侧靠近零。请回到 Notebook，用差商说明两种移动为什么指向同一条直线。</p></footer>
+</main><script src="https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-1/%E4%BA%A4%E4%BA%92/common.js"></script><script>
+const hInput=document.getElementById("h");let revealed=false;
+function render(){
+ const h=Number(hInput.value),zero=Math.abs(h)<1e-12;
+ document.getElementById("hv").textContent=h.toFixed(2);
+ document.getElementById("qx").textContent=(2+h).toFixed(3);
+ document.getElementById("qy").textContent=((2+h)*(2+h)).toFixed(3);
+ const p=makePlot(document.getElementById("plot"),{x0:1,x1:3,y0:0,y1:10});
+ p.curve(x=>x*x,"#2166a5");p.curve(x=>4+4*(x-2),"#4b906e");
+ if(!zero)p.curve(x=>4+(4+h)*(x-2),"#c57527",1,3,3);
+ p.point(2,4,"#183347",false,"P");p.point(2+h,(2+h)*(2+h),"#c57527",false,zero?"P=Q":"Q");
+ document.getElementById("slope").textContent=zero?"未定义":revealed?(4+h).toFixed(4):"先判断";
+ document.getElementById("status").textContent=zero?"h=0，两点重合。请选择非零间隔继续。":revealed?"比较割线与绿色直线的方向，再从另一侧试一次。":"先作判断，再点“显示斜率”。";
+}
+hInput.addEventListener("input",()=>{revealed=false;render();});
+document.getElementById("reveal").onclick=()=>{revealed=true;render();};
+document.getElementById("reset").onclick=()=>{hInput.value="0.5";revealed=false;render();};
+render();
+</script></body></html>

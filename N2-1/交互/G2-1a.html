@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>同时接上高度与方向</title><link rel="stylesheet" href="https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-1/%E4%BA%A4%E4%BA%92/style.css"></head>
+<body><main>
+<h1>同时接上高度与方向</h1><p>右支已经给定，左支用 mx+n。零点取右侧值c。先完成 Notebook 中的预测，再调整高度、检查方向，最后回到 Notebook 作代数核对。</p>
+<div class="controls"><label for="preset">给定右支 <select id="preset"><option value="0">x²+2x+1</option><option value="1">−x²−x+2</option></select></label><button id="reset">重置</button></div>
+<div class="controls"><label for="m">左支斜率 m <input id="m" type="range" min="-3" max="3" step="0.1" value="0"><output id="mv"></output></label><label for="n">左支高度 n <input id="n" type="range" min="-3" max="3" step="0.1" value="0"><output id="nv"></output></label></div>
+<div class="content"><canvas id="plot" width="1000" height="520" aria-label="左右两支曲线及拼接点的开闭端点"></canvas><aside>
+<p class="orange">橙色为待选左支，空心点表示左侧趋近值。</p><p class="legend">蓝色为给定右支，实心点给出f(0)。</p>
+<p id="status" role="status"></p><button id="reveal">查看两侧差商</button>
+<table><thead><tr><th>|h|</th><th>左差商</th><th>右差商</th></tr></thead><tbody id="rows"><tr><td colspan="3">先观察图形</td></tr></tbody></table>
+</aside></div><footer><p><code>2-1-Y2</code>　试出“只接上高度”与“两项都接上”的参数。若高度未接上，左差商必须减去实际的f(0)，不能只读左支斜率。</p></footer>
+</main><script src="https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-1/%E4%BA%A4%E4%BA%92/common.js"></script><script>
+const presets=[[1,2,1],[-1,-1,2]];let revealed=false;
+const preset=document.getElementById("preset"),mi=document.getElementById("m"),ni=document.getElementById("n");
+function render(){
+ const [a,b,c]=presets[Number(preset.value)],m=Number(mi.value),n=Number(ni.value);
+ document.getElementById("mv").textContent=m.toFixed(1);document.getElementById("nv").textContent=n.toFixed(1);
+ const p=makePlot(document.getElementById("plot"),{x0:-1,x1:1,y0:-3.5,y1:4.5});
+ p.curve(x=>m*x+n,"#c57527",-1,0);p.curve(x=>a*x*x+b*x+c,"#2166a5",0,1);
+ p.point(0,n,"#c57527",true);p.point(0,c,"#2166a5");
+ const connected=n===c,matched=connected&&m===b;
+ document.getElementById("status").textContent=!connected?"高度尚未接上，请先比较两端点。":matched?"高度与两侧方向都接上了。请用代码和式子核对。":"高度已接上，两侧方向仍不同。";
+ document.getElementById("rows").innerHTML=!revealed?'<tr><td colspan="3">先观察图形</td></tr>':[0.1,0.01,0.001].map(h=>'<tr><td>'+h+'</td><td>'+(m+(n-c)/(-h)).toFixed(3)+'</td><td>'+(a*h+b).toFixed(3)+'</td></tr>').join("");
+}
+for(const e of [mi,ni])e.addEventListener("input",()=>{revealed=false;render();});
+preset.onchange=()=>{revealed=false;render();};
+document.getElementById("reveal").onclick=()=>{revealed=true;render();};
+document.getElementById("reset").onclick=()=>{preset.value="0";mi.value="0";ni.value="0";revealed=false;render();};
+render();
+</script></body></html>

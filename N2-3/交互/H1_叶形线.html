@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2-3-Y1 叶形线先猜后看</title><link rel="stylesheet" href="https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-3/%E4%BA%A4%E4%BA%92/common.css">
+<h1><code>2-3-Y1</code> 叶形线的分支与方向</h1><p>默认 a=1、t=1。先预测当前点的切线斜率，填写数值后查看联动结果。t 是射线斜率，没有时间单位。</p>
+<img src="https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-3/%E5%9B%BE%E7%A4%BA/F3_%E5%B0%84%E7%BA%BF%E5%8F%82%E6%95%B0.png" alt="过原点的射线与叶形线">
+<label>切线斜率预测 <input id="guess" type="number" step="any" aria-label="切线斜率预测"></label>
+<button id="reveal" class="primary">提交预测并查看</button><button id="reset">重置</button><p id="feedback" role="status"></p>
+<fieldset id="controls" disabled><legend>比较同一点的两种表示</legend>
+<label>a <select id="scale"><option>0.5</option><option selected>1</option><option>2</option></select></label>
+<label>位置与分支 <select id="point">
+<option value="one">t=1</option><option value="half">t=0.5</option>
+<option value="left">竖直临界值左侧 0.000001</option><option value="vertical">精确竖直点</option><option value="right">竖直临界值右侧 0.000001</option>
+<option value="horizontal">精确水平点</option><option value="zero-t">原点 t 分支</option><option value="zero-u">原点 u 分支</option>
+</select></label></fieldset>
+<div id="result" class="grid" hidden><svg id="plot" viewBox="0 0 440 360" role="img" aria-label="叶形线、当前分支与切线"></svg><div><output id="numbers"></output>
+<details><summary>怎样解释原点与临界值</summary><p>原点分式为 0/0，当前参数只选出其中一支。竖直点的 x′=0、y′非零，可以改求 dx/dy。临界值邻近点仍有有限斜率，不因显示舍入而当作临界点。</p></details></div></div>
+<p>比较射线斜率与切线斜率，再看临界点两侧的方向怎样衔接。把 2-3-Y1 的理由写在纸上，数值吻合以后仍要解释原因。</p>
+<script src="https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-3/%E4%BA%A4%E4%BA%92/folium.js"></script></html>

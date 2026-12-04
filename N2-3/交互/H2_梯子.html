@@ -1,0 +1,14 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2-3-Y2 梯子先猜后看</title><link rel="stylesheet" href="https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-3/%E4%BA%A4%E4%BA%92/common.css">
+<h1><code>2-3-Y2</code> 同一根梯子，两种走法</h1><p>长度为 5 米，默认底端离墙 3 米、向外速度 0.6 米每秒。先预测顶端带符号的速度，再看结果。</p>
+<img src="https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-3/%E5%9B%BE%E7%A4%BA/F6_%E6%A2%AF%E5%AD%90.png" alt="梯子两端的位置与运动方向">
+<label>顶端速度预测（米每秒） <input id="guess" type="number" step="any" aria-label="顶端速度预测"></label>
+<button id="reveal" class="primary">提交预测并查看</button><button id="reset">重置</button><p id="feedback" role="status"></p>
+<fieldset id="controls" disabled><legend>保持长度，改变运动假设</legend>
+<label>模型 <select id="model"><option value="base">恒底端速度 0.6 米每秒</option><option value="angle">恒角速度 0.2 弧度每秒</option></select></label>
+<label>底端离墙 x（米） <input id="position" type="range" min="0.1" max="4.99" step="0.01" value="3"></label>
+<button id="endpoint">比较接触终点 x=5</button></fieldset>
+<div id="result" class="grid" hidden><svg id="plot" viewBox="0 0 440 360" role="img" aria-label="梯子和两端运动方向"></svg><div><output id="numbers"></output>
+<details><summary>接触终点的模型边界</summary><p>恒底端速度模型在端点与接触约束冲突。恒角速度模型有有限的单侧速度，但不描述梯子越过终点后的真实运动。</p></details></div></div>
+<p>保持几何约束，比较位置和运动假设改变以后，两端速度怎样变化。解释 2-3-Y2 时，要把无单位的斜率与带单位的速度分清，并说明速度的正负和下降速率的区别。</p>
+<script src="https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-3/%E4%BA%A4%E4%BA%92/ladder.js"></script></html>

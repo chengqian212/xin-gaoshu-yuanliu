@@ -139,7 +139,7 @@
       "id": "F05",
       "type": "image",
       "required": true,
-      "status": "produced",
+      "status": "verified",
       "storage": "url",
       "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F05.png",
       "cell_id": "modern-definition",
@@ -148,7 +148,7 @@
       "origin": "self-drawn",
       "checks": {
         "functional": true,
-        "frontend": false
+        "frontend": true
       },
       "evidence": "制作材料/证据/GitHub_润色版_前端核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F05.png"
@@ -157,7 +157,7 @@
       "id": "F06",
       "type": "image",
       "required": true,
-      "status": "produced",
+      "status": "verified",
       "storage": "url",
       "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F06.png",
       "cell_id": "small",
@@ -166,7 +166,7 @@
       "origin": "self-drawn",
       "checks": {
         "functional": true,
-        "frontend": false
+        "frontend": true
       },
       "evidence": "制作材料/证据/GitHub_润色版_前端核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F06.png"
@@ -193,7 +193,7 @@
       "id": "F07-wave",
       "type": "image",
       "required": true,
-      "status": "produced",
+      "status": "verified",
       "storage": "url",
       "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F07-wave.png",
       "cell_id": "x07-task",
@@ -202,7 +202,7 @@
       "origin": "self-drawn",
       "checks": {
         "functional": true,
-        "frontend": false
+        "frontend": true
       },
       "evidence": "制作材料/证据/GitHub_润色版_前端核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F07-wave.png"
@@ -247,7 +247,7 @@
       "id": "F-app",
       "type": "image",
       "required": true,
-      "status": "produced",
+      "status": "verified",
       "storage": "url",
       "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F-app.png",
       "cell_id": "application-help",
@@ -256,7 +256,7 @@
       "origin": "self-drawn",
       "checks": {
         "functional": true,
-        "frontend": false
+        "frontend": true
       },
       "evidence": "制作材料/证据/GitHub_润色版_前端核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F-app.png"
@@ -283,7 +283,7 @@
       "id": "F-genealogy",
       "type": "image",
       "required": true,
-      "status": "produced",
+      "status": "verified",
       "storage": "url",
       "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F-genealogy.png",
       "cell_id": "robinson",
@@ -292,7 +292,7 @@
       "origin": "self-drawn",
       "checks": {
         "functional": true,
-        "frontend": false
+        "frontend": true
       },
       "evidence": "制作材料/证据/GitHub_润色版_前端核验.json",
       "role": "genealogy",
@@ -633,7 +633,7 @@
       "id": "F-app-context",
       "type": "image",
       "required": true,
-      "status": "produced",
+      "status": "verified",
       "storage": "url",
       "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F-app-context.png",
       "cell_id": "application",
@@ -645,7 +645,7 @@
       "origin": "self-drawn",
       "checks": {
         "functional": true,
-        "frontend": false
+        "frontend": true
       },
       "evidence": "制作材料/证据/GitHub_润色版_前端核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F-app-context.png"
@@ -1234,6 +1234,9 @@
     "unit_path": "N1-3",
     "resource_links": "图片/视频使用GitHub Raw；本轮五张更新图片固定素材提交；阅读页、交互页和公式库使用GitHub Pages；计算图保留Notebook原生输出。",
     "production_evidence": "制作材料中的历史核验文件保留本地，不上传。发布访问实测另记于本地唯一单元记录。",
-    "asset_commit": "e6840126b34b363980a9fbd86af50a1f80ae6952"
+    "asset_commit": "e6840126b34b363980a9fbd86af50a1f80ae6952",
+    "verified_date": "2026-12-04",
+    "verified_content_commit": "7599db6af4d5cc7289adb67b89be78c282a7795c",
+    "verification_scope": "线上50幅图片、公式、推导及答案折叠、12秒视频播放、两处交互关键操作和远端文件逐字节核对；不代表全单元所有历史审核问题关闭。"
   }
 }

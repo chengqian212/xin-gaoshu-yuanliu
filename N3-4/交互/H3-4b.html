@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>同面积制桶与工厂限制</title><link rel="stylesheet" href="common.css"><main>
+<h1>同面积制桶与工厂限制</h1><p>用两个圆和一个矩形围成封闭圆柱。总面积固定，工厂另给一段允许半径。</p>
+<section><h3>预测题 <code>3-4-Y2</code>　工厂端点能胜出吗</h3>
+<img src="../图示/F3-4-5.png" alt="预测所需的问题示意" width="480" style="max-width:100%;height:auto"><label>面积 S / m² <input id="S" type="number" value="18.84955592153876" min="0.1" step="0.1"></label><label>左端 a / m <input id="a" type="number" value="0.4" min="0.01" step="0.1"></label><label>右端 b / m <input id="b" type="number" value="0.8" min="0.02" step="0.1"></label>
+<p>在当前区间内，最佳半径会在左端、内部还是右端？初始面积为6π平方米。</p><p><strong>先作出预测，再解锁下面的观察区。</strong></p><label>我的预测 <select id="prediction"><option value="">请选择</option><option value="left">左端</option><option value="inside">内部</option><option value="right">右端</option></select></label><button id="reveal" disabled>记录预测，开始比较</button><button id="reset">恢复初始条件</button><p id="feedback" class="result" role="status"></p></section>
+<section id="panel" hidden><label>选择半径 r / m <input id="r" type="range" min="0.4" max="0.8" step="0.001" value="0.6"></label><p id="values" class="result" aria-live="polite"></p><canvas id="plot" width="900" height="360" aria-label="固定面积的圆柱轴截面与可行区间容量"></canvas>
+<details><summary>预测题解析</summary><p>在默认允许区间内，容量一直增加，因此右端0.8米胜出。改变工厂区间后，需重新检查驻点与端点，不能沿用这个结论。</p></details></section>
+<section><h2>必须观察的关系</h2><p>3-4-G2　面积保持6π，依次比较区间[0.4,0.8]、[0.8,1.2]、[1.2,1.5]。每次更换区间先重新预测，再拖动半径。说明哪一种情况下端点胜出。</p><p class="note">半径范围须满足0&lt;a&lt;b&lt;√(S/(2π))。参数不符合条件时，页面会提示修正。最佳性的证明见Notebook第5部分。</p></section>
+</main><script src="common.js"></script><script>
+function valid(){let S=+$('S').value,a=+$('a').value,b=+$('b').value;let ok=S>0&&0<a&&a<b&&b<Math.sqrt(S/(2*Math.PI));if(!ok)$('feedback').textContent='请满足S>0且0<a<b<√(S/(2π))。';return ok;}
+function init(){if(!valid())return;let a=+$('a').value,b=+$('b').value;$('r').min=a;$('r').max=b;$('r').value=(a+b)/2;draw();}
+function draw(){if(!valid())return;let S=+$('S').value,a=+$('a').value,b=+$('b').value,r=+$('r').value,h=S/(2*Math.PI*r)-r,V=Math.PI*r*r*h;
+$('values').textContent=`r=${num(r)} m；h=${num(h)} m；容量=${num(V)} m³；总面积=${num(2*Math.PI*r*r+2*Math.PI*r*h)} m²`;
+let c=$('plot').getContext('2d');c.clearRect(0,0,900,360);let scale=Math.min(220/(2*r),250/h);c.strokeStyle='#237b8e';c.lineWidth=2;c.strokeRect(60,300-h*scale,2*r*scale,h*scale);text(c,'圆柱轴截面，h与r共同改变',35,28);
+let f=z=>S*z/2-Math.PI*z*z*z,free=Math.sqrt(S/(6*Math.PI)),mx=f(Math.min(b,Math.max(a,free)))*1.12;
+let p=graph(c,f,[390,55,470,245],a,b,0,mx);dot(c,p.px(r),p.py(V));text(c,'当前允许区间中的容量',390,28);text(c,num(a),390,330);text(c,num(b),775,330);}
+let relock=gate(init,valid);for(let id of ['S','a','b'])$(id).addEventListener('input',relock);$('r').addEventListener('input',draw);
+$('reset').addEventListener('click',()=>{$('S').value=6*Math.PI;$('a').value=.4;$('b').value=.8;});
+</script></html>

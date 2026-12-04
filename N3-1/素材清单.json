@@ -1,0 +1,349 @@
+{
+  "notebook": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N3-1/notebook/N3-1_%E5%8C%BA%E9%97%B4%E6%B5%8B%E9%80%9F.ipynb",
+  "requirements": {
+    "video_count": 1
+  },
+  "resources": [
+    {
+      "id": "F3-1开场",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-1/%E5%9B%BE%E7%A4%BA/F3-1%E5%BC%80%E5%9C%BA.png",
+      "cell_id": "opening",
+      "purpose": "两处记录与未知的中途",
+      "storage": "url",
+      "required": true,
+      "status": "verified",
+      "local_path": "图示/F3-1开场.png"
+    },
+    {
+      "id": "F3-1根",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-1/%E5%9B%BE%E7%A4%BA/F3-1%E6%A0%B9.png",
+      "cell_id": "roots-intro",
+      "purpose": "展示本部分思维实验的问题对象",
+      "storage": "url",
+      "required": true,
+      "status": "verified",
+      "problem_ids": [
+        "3-1-E2"
+      ],
+      "local_path": "图示/F3-1根.png"
+    },
+    {
+      "id": "F3-1两车",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-1/%E5%9B%BE%E7%A4%BA/F3-1%E4%B8%A4%E8%BD%A6.png",
+      "cell_id": "speed-intro",
+      "purpose": "展示本部分思维实验的问题对象",
+      "storage": "url",
+      "required": true,
+      "status": "verified",
+      "problem_ids": [
+        "3-1-E1"
+      ],
+      "local_path": "图示/F3-1两车.png"
+    },
+    {
+      "id": "F3-1条件",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-1/%E5%9B%BE%E7%A4%BA/F3-1%E6%9D%A1%E4%BB%B6.png",
+      "cell_id": "conditions-intro",
+      "purpose": "展示本部分思维实验的问题对象",
+      "storage": "url",
+      "required": true,
+      "status": "verified",
+      "problem_ids": [
+        "3-1-E4"
+      ],
+      "local_path": "图示/F3-1条件.png"
+    },
+    {
+      "id": "F3-1共同点",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-1/%E5%9B%BE%E7%A4%BA/F3-1%E5%85%B1%E5%90%8C%E7%82%B9.png",
+      "cell_id": "cauchy-intro",
+      "purpose": "展示本部分思维实验的问题对象",
+      "storage": "url",
+      "required": true,
+      "status": "verified",
+      "problem_ids": [
+        "3-1-E5"
+      ],
+      "local_path": "图示/F3-1共同点.png"
+    },
+    {
+      "id": "F3-1变化界",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-1/%E5%9B%BE%E7%A4%BA/F3-1%E5%8F%98%E5%8C%96%E7%95%8C.png",
+      "cell_id": "bounds-intro",
+      "purpose": "展示本部分思维实验的问题对象",
+      "storage": "url",
+      "required": true,
+      "status": "verified",
+      "problem_ids": [
+        "3-1-E6"
+      ],
+      "local_path": "图示/F3-1变化界.png"
+    },
+    {
+      "id": "F3-1b",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-1/%E5%9B%BE%E7%A4%BA/F3-1b.png",
+      "cell_id": "speed-lesson",
+      "purpose": "减直线前后的切线对应",
+      "storage": "url",
+      "required": true,
+      "status": "verified",
+      "local_path": "图示/F3-1b.png"
+    },
+    {
+      "id": "F3-1谱系",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-1/%E5%9B%BE%E7%A4%BA/F3-1%E8%B0%B1%E7%B3%BB.png",
+      "cell_id": "completion",
+      "purpose": "问题与文献的关系",
+      "storage": "url",
+      "required": true,
+      "status": "verified",
+      "role": "genealogy",
+      "local_path": "图示/F3-1谱系.png"
+    },
+    {
+      "id": "F3-1P1",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-1/%E5%9B%BE%E7%A4%BA/F3-1P1.png",
+      "cell_id": "frontier-p1",
+      "purpose": "展示本卡连续探索的共同对象",
+      "storage": "url",
+      "required": true,
+      "status": "verified",
+      "problem_ids": [
+        "3-1-P1"
+      ],
+      "local_path": "图示/F3-1P1.png"
+    },
+    {
+      "id": "F3-1P2",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-1/%E5%9B%BE%E7%A4%BA/F3-1P2.png",
+      "cell_id": "frontier-p2",
+      "purpose": "展示本卡连续探索的共同对象",
+      "storage": "url",
+      "required": true,
+      "status": "verified",
+      "problem_ids": [
+        "3-1-P2"
+      ],
+      "local_path": "图示/F3-1P2.png"
+    },
+    {
+      "id": "F3-1P3",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-1/%E5%9B%BE%E7%A4%BA/F3-1P3.png",
+      "cell_id": "frontier-p3",
+      "purpose": "展示本卡连续探索的共同对象",
+      "storage": "url",
+      "required": true,
+      "status": "verified",
+      "problem_ids": [
+        "3-1-P3"
+      ],
+      "local_path": "图示/F3-1P3.png"
+    },
+    {
+      "id": "I3-1a",
+      "type": "interactive",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-1/%E4%BA%A4%E4%BA%92/I3-1a.html",
+      "cell_id": "speed-intro",
+      "purpose": "拖动同一时刻，位置与速度同步",
+      "storage": "url",
+      "required": true,
+      "status": "verified",
+      "role": "entry_model",
+      "problem_ids": [
+        "3-1-Y3",
+        "Q3-1-01"
+      ],
+      "local_path": "交互/I3-1a.html"
+    },
+    {
+      "id": "I3-1c",
+      "type": "interactive",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-1/%E4%BA%A4%E4%BA%92/I3-1c.html",
+      "cell_id": "cauchy-intro",
+      "purpose": "同步参数点与两条记录的导数比",
+      "storage": "url",
+      "required": true,
+      "status": "verified",
+      "role": "deep_model",
+      "problem_ids": [
+        "3-1-Y4",
+        "Q3-1-04"
+      ],
+      "local_path": "交互/I3-1c.html"
+    },
+    {
+      "id": "V3-1a",
+      "type": "video",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-1/%E8%A7%86%E9%A2%91/V3-1a.mp4",
+      "cell_id": "speed-lesson",
+      "purpose": "同速对应位置差导数为零",
+      "storage": "url",
+      "required": true,
+      "status": "verified",
+      "local_path": "视频/V3-1a.mp4"
+    }
+  ],
+  "components": {
+    "opening": [
+      "opening"
+    ],
+    "story": [
+      "roots-intro"
+    ],
+    "thought_experiment": [
+      "roots-intro",
+      "speed-intro",
+      "conditions-intro",
+      "cauchy-intro",
+      "bounds-intro"
+    ],
+    "prediction": [
+      "speed-intro",
+      "cauchy-intro"
+    ],
+    "core_calculation": [
+      "bounds-intro"
+    ],
+    "loophole": [
+      "conditions-intro"
+    ],
+    "modern_comparison": [
+      "roots-lesson",
+      "speed-lesson",
+      "conditions-lesson",
+      "cauchy-lesson",
+      "bounds-lesson"
+    ],
+    "explanation": [
+      "bounds-lesson"
+    ],
+    "completion": [
+      "completion",
+      "summary"
+    ],
+    "frontier_cards": [
+      "frontier-p1",
+      "frontier-p2",
+      "frontier-p3"
+    ]
+  },
+  "learning_design": {
+    "experiments": [
+      {
+        "id": "3-1-N1",
+        "task_cells": [
+          "roots-intro"
+        ],
+        "code_cells": [
+          "e03"
+        ],
+        "purpose": "从根到罗尔定理"
+      },
+      {
+        "id": "3-1-N2",
+        "task_cells": [
+          "speed-intro"
+        ],
+        "code_cells": [
+          "e06"
+        ],
+        "purpose": "减直线与区间测速"
+      },
+      {
+        "id": "3-1-N3",
+        "task_cells": [
+          "conditions-intro"
+        ],
+        "code_cells": [
+          "conditions-code"
+        ],
+        "purpose": "三项条件的反例"
+      },
+      {
+        "id": "3-1-N4",
+        "task_cells": [
+          "cauchy-intro"
+        ],
+        "code_cells": [
+          "e09"
+        ],
+        "purpose": "共同时间与柯西定理"
+      },
+      {
+        "id": "3-1-N5",
+        "task_cells": [
+          "bounds-intro"
+        ],
+        "code_cells": [
+          "e13"
+        ],
+        "purpose": "导数界与对数夹逼"
+      }
+    ],
+    "steps": [
+      {
+        "id": "roots",
+        "cell_ids": [
+          "roots-intro",
+          "roots-lesson"
+        ],
+        "experiment_ids": [
+          "3-1-N1"
+        ]
+      },
+      {
+        "id": "speed",
+        "cell_ids": [
+          "speed-intro",
+          "speed-lesson"
+        ],
+        "experiment_ids": [
+          "3-1-N2"
+        ]
+      },
+      {
+        "id": "conditions",
+        "cell_ids": [
+          "conditions-intro",
+          "conditions-lesson"
+        ],
+        "experiment_ids": [
+          "3-1-N3"
+        ]
+      },
+      {
+        "id": "cauchy",
+        "cell_ids": [
+          "cauchy-intro",
+          "cauchy-lesson"
+        ],
+        "experiment_ids": [
+          "3-1-N4"
+        ]
+      },
+      {
+        "id": "bounds",
+        "cell_ids": [
+          "bounds-intro",
+          "bounds-lesson"
+        ],
+        "experiment_ids": [
+          "3-1-N5"
+        ]
+      }
+    ]
+  },
+  "scope_override": "2026-12-04用户明确要求正文每部分只保留一个关键代码实验；对照原版组织为五部分、五实验，不按通用9—11个配额补实验。",
+  "local_notebook": "notebook/N3-1_区间测速.ipynb"
+}

@@ -31,3 +31,10 @@
 - [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N2-3/notebook/N2-3_%E9%9A%90%E5%87%BD%E6%95%B0%E4%B8%8E%E5%8F%82%E6%95%B0%E6%96%B9%E7%A8%8B.ipynb)
 - 交互实验：[叶形线](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-3/%E4%BA%A4%E4%BA%92/H1_%E5%8F%B6%E5%BD%A2%E7%BA%BF.html) · [梯子模型](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-3/%E4%BA%A4%E4%BA%92/H2_%E6%A2%AF%E5%AD%90.html)
 - [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N2-3)
+
+## N3-1 · 区间测速
+
+- [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N3-1/notebook/N3-1_%E5%8C%BA%E9%97%B4%E6%B5%8B%E9%80%9F.ipynb)
+- [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N3-1)
+- 交互实验：[两车与平均速度](https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-1/%E4%BA%A4%E4%BA%92/I3-1a.html) · [两条记录的共同时间](https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-1/%E4%BA%A4%E4%BA%92/I3-1c.html)
+- [45秒视频：两车同速与位置差](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-1/%E8%A7%86%E9%A2%91/V3-1a.mp4)

@@ -65,7 +65,7 @@
 - [阅读教材](https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-3/%E9%A2%84%E8%A7%88/N3-3_%E6%B3%B0%E5%8B%92%E4%B8%8E%E5%A4%9A%E9%A1%B9%E5%BC%8F%E8%BF%91%E4%BC%BC.html)
 - [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N3-3/notebook/N3-3_%E6%B3%B0%E5%8B%92%E4%B8%8E%E5%A4%9A%E9%A1%B9%E5%BC%8F%E8%BF%91%E4%BC%BC.ipynb)
 - [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N3-3)
-- [下载完整资源包](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-3_%E6%B3%B0%E5%8B%92%E4%B8%8E%E5%A4%9A%E9%A1%B9%E5%BC%8F%E8%BF%91%E4%BC%BC.zip)
+- [下载完整资源包](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/0ae2434d7c3a1954d616d2736c8a2f81101d1d50/N3-3_%E6%B3%B0%E5%8B%92%E4%B8%8E%E5%A4%9A%E9%A1%B9%E5%BC%8F%E8%BF%91%E4%BC%BC.zip)
 - 交互实验：[中心与目标点](https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-3/%E4%BA%A4%E4%BA%92/H3-3a.html) · [精度预算](https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-3/%E4%BA%A4%E4%BA%92/H3-3b.html) · [两种极限过程](https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-3/%E4%BA%A4%E4%BA%92/H3-3c.html)
 
 ## N3-4 · 酒桶与极值

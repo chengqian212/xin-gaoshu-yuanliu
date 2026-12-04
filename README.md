@@ -53,3 +53,9 @@
 - [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N1-4)
 - [下载完整资源包](https://github.com/chengqian212/xin-gaoshu-yuanliu/raw/main/N1-4_%E4%B8%A4%E4%B8%AA%E9%87%8D%E8%A6%81%E6%9E%81%E9%99%90_%E5%AE%8C%E6%95%B4%E8%B5%84%E6%BA%90%E5%8C%85.zip)
 - 交互实验：[结息过程](https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-4/%E4%BA%A4%E4%BA%92/H1_%E7%BB%93%E6%81%AF%E8%BF%87%E7%A8%8B.html) · [弧弦比较](https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-4/%E4%BA%A4%E4%BA%92/H2_%E5%BC%A7%E5%BC%A6%E6%AF%94%E8%BE%83.html) · [邻域挑战](https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-4/%E4%BA%A4%E4%BA%92/H3_%E9%82%BB%E5%9F%9F%E6%8C%91%E6%88%98.html)
+
+## N2-4 · dx 到底是什么
+
+- [阅读教材](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-4/notebook/%E9%98%85%E8%AF%BB.html) · [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N2-4/notebook/N2-4_dx%E5%88%B0%E5%BA%95%E6%98%AF%E4%BB%80%E4%B9%88.ipynb)
+- [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N2-4)
+- 交互实验：[切线观察台](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-4/%E4%BA%A4%E4%BA%92/H2-4a.html) · [两级传递台](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-4/%E4%BA%A4%E4%BA%92/H2-4b.html) · [圆面积误差台](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-4/%E4%BA%A4%E4%BA%92/H2-4c.html)

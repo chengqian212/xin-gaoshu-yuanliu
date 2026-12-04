@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>区间保护实验</title><link rel="stylesheet" href="https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-5/%E4%BA%A4%E4%BA%92/style.css"></head><body><main>
+<h1>区间保护实验</h1><h3>预测题 <code>3-5-Y5</code>　保护规则会不会拒绝好点？</h3><p><strong>先作出预测，再显示结果。</strong> 双方从[1,2]求 x³-x-1 的根，以区间宽度不超过0.01为目标。</p>
+<label>中央接纳比例的参数 theta <select id="theta"><option value="0.1">0.1</option><option value="0.4">0.4</option><option value="0.5">0.5</option></select></label>
+<label>我的预测 <select id="predict"><option value="">请选择</option><option value="yes">可能拒绝</option><option value="no">不会</option><option value="unsure">还不能判断</option></select></label>
+<button id="begin">提交预测并开始</button><button id="newton" data-after disabled>尝试牛顿候选</button><button id="middle" data-after disabled>主动取中点</button><button id="reset">重置</button>
+<p id="notice" role="status">先判断，再显示结果。</p><img id="question-image" src="https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E4%BF%9D%E6%8A%A4%E9%97%AE%E9%A2%98.png" alt="只给出可接纳的中央区域，尚未选择本轮候选">
+<div id="results" hidden class="grid"><section class="box"><div id="plot"></div><output id="out"></output></section><section class="box"><div class="scroll"><table><thead><tr><th>轮数</th><th>你保留的宽度</th><th>二分宽度</th><th>你的实际步骤</th></tr></thead><tbody id="rows"></tbody></table></div><details><summary>预测题解析</summary><p>中央规则限制每轮的最差缩短比例。靠近根的牛顿点仍可能太靠边而被拒绝。theta=0.5时规则只接受中点。比较轮数不等于比较真实耗时。</p></details></section></div>
+<p><small>同时比较候选点的残差和保留区间的宽度。解释写在Notebook题下。</small></p>
+<script src="https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-5/%E4%BA%A4%E4%BA%92/common.js"></script><script src="https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-5/%E4%BA%A4%E4%BA%92/guard.js"></script></main></body></html>

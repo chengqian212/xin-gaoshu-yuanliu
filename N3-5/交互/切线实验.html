@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>切线实验室</title><link rel="stylesheet" href="https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-5/%E4%BA%A4%E4%BA%92/style.css"></head><body><main>
+<h1>切线实验室</h1><h3>预测题 <code>3-5-Y2</code>　从2出发，前3步会跨根吗？</h3><p><strong>先作出预测，再显示轨迹。</strong> 选好初值和判断后，再逐步作线。</p>
+<label>初值 x0，范围1至2 <input id="start" type="number" min="1" max="2" step="0.1" value="2"></label>
+<label>我的预测 <select id="predict"><option value="">请选择</option><option value="yes">会</option><option value="no">不会</option><option value="unsure">还不能判断</option></select></label>
+<button id="begin">提交预测并开始</button><button id="step" data-after disabled>下一步</button><button id="reset">重置</button>
+<p id="notice" role="status">先判断，再显示结果。</p>
+<img id="question-image" src="https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E5%88%87%E7%BA%BF%E9%97%AE%E9%A2%98.png" alt="当前曲线点与切线的关系，尚未展示迭代轨迹">
+<div id="results" hidden class="grid"><section class="box"><div id="plot"></div><output id="out"></output></section><section class="box"><div class="scroll"><table><thead><tr><th>n</th><th>x</th><th>函数值</th></tr></thead><tbody id="rows"></tbody></table></div><p>橙线给出新的横坐标，绿线把它带回曲线。换初值后需要重新预测。</p><details><summary>预测题解析</summary><p>从2出发的前三步仍在根右侧；全部后续步骤的依据见Notebook第3部分。屏幕上的有限几步不能替代那段证明。</p></details></section></div>
+<p><small>留意每轮怎样回到曲线，取得新位置的信息。解释写在Notebook题下。</small></p>
+<script src="https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-5/%E4%BA%A4%E4%BA%92/common.js"></script><script src="https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-5/%E4%BA%A4%E4%BA%92/tangent.js"></script></main></body></html>

@@ -1,0 +1,268 @@
+{
+  "notebook": "notebook/N3-2_洛必达不是洛必达.ipynb",
+  "version": "R2.2",
+  "requirements": {
+    "video_count": 1,
+    "body_experiment_count": 5
+  },
+  "resources": [
+    {
+      "id": "F1",
+      "type": "image",
+      "storage": "url",
+      "cell_id": "opening",
+      "status": "verified",
+      "required": true,
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-2/%E5%9B%BE%E7%A4%BA/F1_%E4%B8%A4%E4%B8%AA%E9%9B%B6.png"
+    },
+    {
+      "id": "F2",
+      "type": "image",
+      "storage": "url",
+      "cell_id": "proof",
+      "status": "verified",
+      "required": true,
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-2/%E5%9B%BE%E7%A4%BA/F2_%E5%AF%BB%E6%89%BE%E5%85%B1%E5%90%8C%E7%82%B9.png"
+    },
+    {
+      "id": "F3",
+      "type": "image",
+      "storage": "url",
+      "cell_id": "repeat",
+      "status": "verified",
+      "required": true,
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-2/%E5%9B%BE%E7%A4%BA/F3_%E9%80%90%E8%BD%AE%E6%A3%80%E6%9F%A5.png"
+    },
+    {
+      "id": "F4",
+      "type": "image",
+      "storage": "url",
+      "cell_id": "counter",
+      "status": "verified",
+      "required": true,
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-2/%E5%9B%BE%E7%A4%BA/F4_%E5%A4%B9%E9%80%BC%E4%B8%8E%E5%8F%98%E5%8C%96.png"
+    },
+    {
+      "id": "F5",
+      "type": "image",
+      "storage": "url",
+      "cell_id": "transform",
+      "status": "verified",
+      "required": true,
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-2/%E5%9B%BE%E7%A4%BA/F5_%E6%95%B4%E7%90%86%E8%A1%A8%E8%BE%BE%E5%BC%8F.png"
+    },
+    {
+      "id": "P1",
+      "type": "image",
+      "storage": "url",
+      "cell_id": "p1",
+      "status": "verified",
+      "required": true,
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-2/%E5%9B%BE%E7%A4%BA/P1_%E7%AB%AF%E7%82%B9%E4%B8%8E%E5%8D%95%E8%B0%83.png"
+    },
+    {
+      "id": "P2",
+      "type": "image",
+      "storage": "url",
+      "cell_id": "p2",
+      "status": "verified",
+      "required": true,
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-2/%E5%9B%BE%E7%A4%BA/P2_%E4%B8%A4%E7%A7%8D%E7%AE%97%E6%B3%95.png"
+    },
+    {
+      "id": "P3",
+      "type": "image",
+      "storage": "url",
+      "cell_id": "p3",
+      "status": "verified",
+      "required": true,
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-2/%E5%9B%BE%E7%A4%BA/P3_%E5%8F%97%E6%8E%A7%E5%8C%BA%E9%97%B4.png"
+    },
+    {
+      "id": "F3-2",
+      "type": "image",
+      "storage": "url",
+      "cell_id": "after1",
+      "status": "verified",
+      "required": true,
+      "role": "genealogy",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-2/%E5%9B%BE%E7%A4%BA/F3-2_%E8%B0%B1%E7%B3%BB.png"
+    },
+    {
+      "id": "H1",
+      "type": "interactive",
+      "role": "entry_model",
+      "storage": "url",
+      "cell_id": "proof",
+      "status": "verified",
+      "required": true,
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-2/%E4%BA%A4%E4%BA%92/H1_%E5%85%B1%E5%90%8C%E7%82%B9.html"
+    },
+    {
+      "id": "H2",
+      "type": "interactive",
+      "role": "deep_model",
+      "storage": "url",
+      "cell_id": "after5",
+      "status": "verified",
+      "required": true,
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-2/%E4%BA%A4%E4%BA%92/H2_%E6%96%B9%E6%B3%95%E5%AE%A1%E6%9F%A5.html"
+    },
+    {
+      "id": "V3-2a",
+      "type": "video",
+      "storage": "url",
+      "cell_id": "after2",
+      "status": "verified",
+      "required": true,
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-2/%E8%A7%86%E9%A2%91/V3-2a.mp4"
+    }
+  ],
+  "components": {
+    "opening": [
+      "opening"
+    ],
+    "story": [
+      "opening"
+    ],
+    "thought_experiment": [
+      "opening",
+      "proof",
+      "repeat",
+      "counter",
+      "transform"
+    ],
+    "prediction": [
+      "proof",
+      "after5"
+    ],
+    "core_calculation": [
+      "opening",
+      "repeat"
+    ],
+    "loophole": [
+      "repeat",
+      "counter"
+    ],
+    "modern_comparison": [
+      "after2",
+      "after3"
+    ],
+    "explanation": [
+      "after1",
+      "after2",
+      "after3",
+      "after4",
+      "after5"
+    ],
+    "completion": [
+      "completion"
+    ],
+    "frontier_cards": [
+      "p1",
+      "p2",
+      "p3"
+    ]
+  },
+  "learning_design": {
+    "experiments": [
+      {
+        "id": "E1",
+        "task_cells": [
+          "opening"
+        ],
+        "code_cells": [
+          "e01"
+        ]
+      },
+      {
+        "id": "E2",
+        "task_cells": [
+          "proof"
+        ],
+        "code_cells": [
+          "e02"
+        ]
+      },
+      {
+        "id": "E3",
+        "task_cells": [
+          "repeat"
+        ],
+        "code_cells": [
+          "e03"
+        ]
+      },
+      {
+        "id": "E4",
+        "task_cells": [
+          "counter"
+        ],
+        "code_cells": [
+          "e04"
+        ]
+      },
+      {
+        "id": "E5",
+        "task_cells": [
+          "transform"
+        ],
+        "code_cells": [
+          "e05"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "id": "S1",
+        "cell_ids": [
+          "opening",
+          "after1"
+        ],
+        "experiment_ids": [
+          "E1"
+        ]
+      },
+      {
+        "id": "S2",
+        "cell_ids": [
+          "proof",
+          "after2"
+        ],
+        "experiment_ids": [
+          "E2"
+        ]
+      },
+      {
+        "id": "S3",
+        "cell_ids": [
+          "repeat",
+          "after3"
+        ],
+        "experiment_ids": [
+          "E3"
+        ]
+      },
+      {
+        "id": "S4",
+        "cell_ids": [
+          "counter",
+          "after4"
+        ],
+        "experiment_ids": [
+          "E4"
+        ]
+      },
+      {
+        "id": "S5",
+        "cell_ids": [
+          "transform",
+          "after5"
+        ],
+        "experiment_ids": [
+          "E5"
+        ]
+      }
+    ]
+  }
+}

@@ -38,3 +38,10 @@
 - [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N3-1)
 - 交互实验：[两车与平均速度](https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-1/%E4%BA%A4%E4%BA%92/I3-1a.html) · [两条记录的共同时间](https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-1/%E4%BA%A4%E4%BA%92/I3-1c.html)
 - [45秒视频：两车同速与位置差](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-1/%E8%A7%86%E9%A2%91/V3-1a.mp4)
+
+## N3-2 · 洛必达不是洛必达
+
+- [阅读教材](https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-2/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
+- [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N3-2/notebook/N3-2_%E6%B4%9B%E5%BF%85%E8%BE%BE%E4%B8%8D%E6%98%AF%E6%B4%9B%E5%BF%85%E8%BE%BE.ipynb)
+- [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N3-2)
+- 交互实验：[共同点观察台](https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-2/%E4%BA%A4%E4%BA%92/H1_%E5%85%B1%E5%90%8C%E7%82%B9.html) · [方法审查台](https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-2/%E4%BA%A4%E4%BA%92/H2_%E6%96%B9%E6%B3%95%E5%AE%A1%E6%9F%A5.html)

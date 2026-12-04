@@ -22,4 +22,4 @@ $$|\sqrt{1.04}-1.0198|\leq\frac{(3/8)0.04^3}{3!}=4\times10^{-6}.$$
 
 **先作出预测，再打开交互页。** 对初始条件 $x=1.2,\varepsilon=10^{-6}$，在 [精度预算](https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-3/%E4%BA%A4%E4%BA%92/H3-3b.html) 中先选最少项数，再揭晓。随后拖动目标点、改变预算及可用项数，观察“达标”和“可用方案不足”的区别。
 
-[观看逐项校正与误差保证的视频](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-3/%E8%A7%86%E9%A2%91/V3-3a.mp4)，约35秒处可暂停比较实际误差与可证明上界。接下来换一种任务，研究差异经过除法放大后会怎样。
+[观看逐项校正与误差保证的视频](https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-3/%E8%A7%86%E9%A2%91/V3-3a.mp4)，约35秒处可暂停比较实际误差与可证明上界。接下来换一种任务，研究差异经过除法放大后会怎样。

@@ -1,0 +1,1217 @@
+{
+  "notebook": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-3/notebook/N1-3_%E6%97%A0%E7%A9%B7%E5%B0%8F%E6%98%AF%E4%B8%8D%E6%98%AF0.ipynb",
+  "components": {
+    "opening": [
+      "opening"
+    ],
+    "story": [
+      "newton",
+      "leibniz",
+      "berkeley",
+      "cauchy",
+      "modern-definition",
+      "small",
+      "large",
+      "arithmetic"
+    ],
+    "thought_experiment": [
+      "newton",
+      "leibniz",
+      "berkeley",
+      "cauchy",
+      "modern-definition",
+      "small",
+      "large",
+      "arithmetic"
+    ],
+    "prediction": [
+      "x01-task",
+      "x04-task",
+      "x07-task",
+      "figure-epsilon",
+      "asset-I1-3b-intro"
+    ],
+    "core_calculation": [
+      "x05-task",
+      "x05-code"
+    ],
+    "loophole": [
+      "berkeley",
+      "x03-task"
+    ],
+    "modern_comparison": [
+      "modern-definition",
+      "return-to-increments"
+    ],
+    "explanation": [
+      "application",
+      "robinson"
+    ],
+    "completion": [
+      "completion"
+    ],
+    "frontier_cards": [
+      "1-3-P1",
+      "1-3-P2",
+      "1-3-P3"
+    ]
+  },
+  "requirements": {
+    "video_count": 1,
+    "html_count": 2,
+    "body_code_experiments": 8,
+    "count_exception": "当前用户明确要求原文八部分各新增一个计算实验，覆盖默认9—11个规定。"
+  },
+  "resources": [
+    {
+      "id": "F01",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F01.png",
+      "cell_id": "opening",
+      "problem_ids": [],
+      "purpose": "固定时刻t，与前后两个比较时刻",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F01.png"
+    },
+    {
+      "id": "F02",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F02.png",
+      "cell_id": "leibniz",
+      "problem_ids": [],
+      "purpose": "固定边长x，区分两条长方形与角上的小正方形",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F02.png"
+    },
+    {
+      "id": "F03",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F03.png",
+      "cell_id": "berkeley",
+      "problem_ids": [],
+      "purpose": "非零输入处可以约分，中心点的取值仍待定义",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F03.png"
+    },
+    {
+      "id": "F04",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F04.png",
+      "cell_id": "cauchy",
+      "problem_ids": [],
+      "purpose": "固定圆不变，只增加外切多边形的边数",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F04.png"
+    },
+    {
+      "id": "F05",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F05.png",
+      "cell_id": "modern-definition",
+      "problem_ids": [],
+      "purpose": "输出误差横带与输入范围竖带，中心点排除",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F05.png"
+    },
+    {
+      "id": "F06",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F06.png",
+      "cell_id": "small",
+      "problem_ids": [],
+      "purpose": "同一个平方函数，在0附近与2附近比较",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F06.png"
+    },
+    {
+      "id": "F07",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F07.png",
+      "cell_id": "large",
+      "problem_ids": [],
+      "purpose": "比较倒数的两侧符号，注意0处没有函数值",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F07.png"
+    },
+    {
+      "id": "F07-wave",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F07-wave.png",
+      "cell_id": "x07-task",
+      "problem_ids": [],
+      "purpose": "图上的大值能保证以后全部大吗？",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F07-wave.png"
+    },
+    {
+      "id": "F08",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F08.png",
+      "cell_id": "arithmetic",
+      "problem_ids": [],
+      "purpose": "同样的趋零分子，比较不同分母极限",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F08.png"
+    },
+    {
+      "id": "F08-powers",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F08-powers.png",
+      "cell_id": "arithmetic",
+      "problem_ids": [],
+      "purpose": "同样趋零的分子与分母，可有不同相对大小",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F08-powers.png"
+    },
+    {
+      "id": "F-app",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F-app.png",
+      "cell_id": "application",
+      "problem_ids": [],
+      "purpose": "用误差要求检验中心与边界步长",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F-app.png"
+    },
+    {
+      "id": "F-systems",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F-systems.png",
+      "cell_id": "robinson",
+      "problem_ids": [],
+      "purpose": "实数中的趋零过程与扩充数系中的非零数分开理解",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F-systems.png"
+    },
+    {
+      "id": "F-genealogy",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F-genealogy.png",
+      "cell_id": "robinson",
+      "problem_ids": [],
+      "purpose": "回看每种方法回应的具体问题",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "role": "genealogy",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F-genealogy.png"
+    },
+    {
+      "id": "FP1",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP1.png",
+      "cell_id": "1-3-P1",
+      "problem_ids": [],
+      "purpose": "同一差商的原式与化简式，两条计算路径",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP1.png"
+    },
+    {
+      "id": "FP1-errors",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP1-errors.png",
+      "cell_id": "1-3-P1",
+      "problem_ids": [],
+      "purpose": "程序值、精确差商和瞬时速度是三个不同参照",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP1-errors.png"
+    },
+    {
+      "id": "FP2",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP2.png",
+      "cell_id": "1-3-P2",
+      "problem_ids": [],
+      "purpose": "输入经过两次平方，函数值与线性系数一起传递",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP2.png"
+    },
+    {
+      "id": "FP2-corner",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP2-corner.png",
+      "cell_id": "1-3-P2",
+      "problem_ids": [],
+      "purpose": "绝对值函数上的三个比较点，观察两侧所属分支",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP2-corner.png"
+    },
+    {
+      "id": "FP3",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP3.png",
+      "cell_id": "1-3-P3",
+      "problem_ids": [],
+      "purpose": "精度与半径的选择顺序，以及全部输入的要求",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP3.png"
+    },
+    {
+      "id": "FP3-proof",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP3-proof.png",
+      "cell_id": "1-3-P3",
+      "problem_ids": [],
+      "purpose": "原题到符号命题、符号命题到证明是两个检查环节",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP3-proof.png"
+    },
+    {
+      "id": "I1-3a",
+      "type": "interactive",
+      "role": "entry_model",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-3/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6/I1-3a.html",
+      "cell_id": "figure-epsilon",
+      "problem_ids": [
+        "I1-3a-P",
+        "I1-3a-Q"
+      ],
+      "purpose": "动态检验全范围保证与解析反例",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/润色格式_前端核验.json；规范格式_题首图总览.png",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-3/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6/I1-3a.html"
+    },
+    {
+      "id": "I1-3b",
+      "type": "interactive",
+      "role": "deep_model",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-3/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6/I1-3b.html",
+      "cell_id": "asset-I1-3b-intro",
+      "problem_ids": [
+        "I1-3b-P",
+        "I1-3b-Q"
+      ],
+      "purpose": "动态检验全范围保证与解析反例",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/润色格式_前端核验.json；规范格式_题首图总览.png",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-3/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6/I1-3b.html"
+    },
+    {
+      "id": "V1-3a",
+      "type": "video",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E8%A7%86%E9%A2%91/V1-3a.mp4",
+      "cell_id": "asset-V1-3a-display",
+      "problem_ids": [
+        "V1-3a-Q"
+      ],
+      "purpose": "观察非零步长缩短后仍与极限值有别",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E8%A7%86%E9%A2%91/V1-3a.mp4"
+    },
+    {
+      "id": "FE2-context",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE2-context.png",
+      "cell_id": "newton",
+      "problem_ids": [],
+      "purpose": "这一秒只知道总路程，行驶快慢尚未确定",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/润色格式_前端核验.json；规范格式_题首图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE2-context.png"
+    },
+    {
+      "id": "FE3-context",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE3-context.png",
+      "cell_id": "berkeley",
+      "problem_ids": [],
+      "purpose": "邻近记录接近6，中心记录与填写规则仍未知",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/润色格式_前端核验.json；规范格式_题首图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE3-context.png"
+    },
+    {
+      "id": "FE4-context",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE4-context.png",
+      "cell_id": "cauchy",
+      "problem_ids": [],
+      "purpose": "原长1米的绳子，下一步剪法由学生构造",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/润色格式_前端核验.json；规范格式_题首图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE4-context.png"
+    },
+    {
+      "id": "FE5-context",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE5-context.png",
+      "cell_id": "modern-definition",
+      "problem_ids": [],
+      "purpose": "只画五个合格样本，其余输入尚未检查",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/润色格式_前端核验.json；规范格式_题首图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE5-context.png"
+    },
+    {
+      "id": "FY2-context",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FY2-context.png",
+      "cell_id": "figure-epsilon",
+      "problem_ids": [],
+      "purpose": "输入范围与允许输出范围，尚未计算映射结果",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/润色格式_前端核验.json；规范格式_题首图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FY2-context.png"
+    },
+    {
+      "id": "FE6-context",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE6-context.png",
+      "cell_id": "small",
+      "problem_ids": [],
+      "purpose": "固定正数到0的距离保持不变",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/润色格式_前端核验.json；规范格式_题首图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE6-context.png"
+    },
+    {
+      "id": "FE7-context",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE7-context.png",
+      "cell_id": "large",
+      "problem_ids": [],
+      "purpose": "输入可从0两侧接近，图中没有倒数结果",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/润色格式_前端核验.json；规范格式_题首图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE7-context.png"
+    },
+    {
+      "id": "FY3-context",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FY3-context.png",
+      "cell_id": "asset-I1-3b-intro",
+      "problem_ids": [],
+      "purpose": "仅有部分大值记录，未给出其余输入的函数值",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/润色格式_前端核验.json；规范格式_题首图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FY3-context.png"
+    },
+    {
+      "id": "FE8-context",
+      "type": "image",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE8-context.png",
+      "cell_id": "arithmetic",
+      "problem_ids": [],
+      "purpose": "两列非零读数同趋零，商的去向未给出",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/证据/润色格式_前端核验.json；规范格式_题首图总览.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE8-context.png"
+    }
+  ],
+  "learning_design": {
+    "steps": [
+      {
+        "id": "part-1",
+        "cell_ids": [
+          "newton",
+          "x01-task",
+          "opening",
+          "asset-V1-3a-intro",
+          "application",
+          "robinson"
+        ],
+        "experiment_ids": [
+          "1-3-X01"
+        ],
+        "purpose": "取点方式会改变误差吗？"
+      },
+      {
+        "id": "part-2",
+        "cell_ids": [
+          "leibniz",
+          "x02-task",
+          "return-to-increments"
+        ],
+        "experiment_ids": [
+          "1-3-X02"
+        ],
+        "purpose": "小角块相对于长条一定可以忽略吗？"
+      },
+      {
+        "id": "part-3",
+        "cell_ids": [
+          "berkeley",
+          "x03-task"
+        ],
+        "experiment_ids": [
+          "1-3-X03"
+        ],
+        "purpose": "附近相同，中心点就必须相同吗？"
+      },
+      {
+        "id": "part-4",
+        "cell_ids": [
+          "cauchy",
+          "x04-task"
+        ],
+        "experiment_ids": [
+          "1-3-X04"
+        ],
+        "purpose": "不断减小的是面积，还是误差？"
+      },
+      {
+        "id": "part-5",
+        "cell_ids": [
+          "modern-definition",
+          "x05-task",
+          "figure-epsilon"
+        ],
+        "experiment_ids": [
+          "1-3-X05"
+        ],
+        "purpose": "怎样保证范围内全部输入合格？"
+      },
+      {
+        "id": "part-6",
+        "cell_ids": [
+          "small",
+          "x06-task"
+        ],
+        "experiment_ids": [
+          "1-3-X06"
+        ],
+        "purpose": "缩小视窗就能让一切看起来趋零吗？"
+      },
+      {
+        "id": "part-7",
+        "cell_ids": [
+          "large",
+          "x07-task",
+          "asset-I1-3b-intro",
+          "large-after-experiment"
+        ],
+        "experiment_ids": [
+          "1-3-X07"
+        ],
+        "purpose": "图上的大值能保证以后全部大吗？"
+      },
+      {
+        "id": "part-8",
+        "cell_ids": [
+          "arithmetic",
+          "x08-task"
+        ],
+        "experiment_ids": [
+          "1-3-X08"
+        ],
+        "purpose": "分母极限很小和等于0，有何区别？"
+      }
+    ],
+    "experiments": [
+      {
+        "id": "1-3-X01",
+        "task_cells": [
+          "x01-task"
+        ],
+        "code_cells": [
+          "x01-code"
+        ]
+      },
+      {
+        "id": "1-3-X02",
+        "task_cells": [
+          "x02-task"
+        ],
+        "code_cells": [
+          "x02-code"
+        ]
+      },
+      {
+        "id": "1-3-X03",
+        "task_cells": [
+          "x03-task"
+        ],
+        "code_cells": [
+          "x03-code"
+        ]
+      },
+      {
+        "id": "1-3-X04",
+        "task_cells": [
+          "x04-task"
+        ],
+        "code_cells": [
+          "x04-code"
+        ]
+      },
+      {
+        "id": "1-3-X05",
+        "task_cells": [
+          "x05-task"
+        ],
+        "code_cells": [
+          "x05-code"
+        ]
+      },
+      {
+        "id": "1-3-X06",
+        "task_cells": [
+          "x06-task"
+        ],
+        "code_cells": [
+          "x06-code"
+        ]
+      },
+      {
+        "id": "1-3-X07",
+        "task_cells": [
+          "x07-task"
+        ],
+        "code_cells": [
+          "x07-code"
+        ]
+      },
+      {
+        "id": "1-3-X08",
+        "task_cells": [
+          "x08-task"
+        ],
+        "code_cells": [
+          "x08-code"
+        ]
+      },
+      {
+        "id": "1-3-P1",
+        "task_cells": [
+          "1-3-P1"
+        ],
+        "code_cells": [
+          "frontier-p1-code"
+        ]
+      },
+      {
+        "id": "1-3-P2",
+        "task_cells": [
+          "1-3-P2"
+        ],
+        "code_cells": [
+          "frontier-p2-code"
+        ]
+      }
+    ]
+  },
+  "opening_images": [
+    {
+      "cell_id": "opening",
+      "position": 1,
+      "image_id": "F01",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F01.png",
+      "explains": "固定时刻t，与前后两个比较时刻"
+    },
+    {
+      "cell_id": "newton",
+      "position": 1,
+      "image_id": "FE2-context",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE2-context.png",
+      "explains": "这一秒只知道总路程，行驶快慢尚未确定"
+    },
+    {
+      "cell_id": "newton",
+      "position": 2,
+      "image_id": "F01",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F01.png",
+      "explains": "同一固定时刻，比较向右取点与左右对称取点"
+    },
+    {
+      "cell_id": "x01-task",
+      "position": 1,
+      "image_id": "F01",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F01.png",
+      "explains": "取点方式会改变误差吗？"
+    },
+    {
+      "cell_id": "asset-V1-3a-intro",
+      "position": 1,
+      "image_id": "F01",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F01.png",
+      "explains": "非零时间间隔对应有限平均变化率"
+    },
+    {
+      "cell_id": "leibniz",
+      "position": 1,
+      "image_id": "F02",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F02.png",
+      "explains": "固定边长x，区分两条长方形与角上的小正方形"
+    },
+    {
+      "cell_id": "x02-task",
+      "position": 1,
+      "image_id": "F02",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F02.png",
+      "explains": "小角块相对于长条一定可以忽略吗？"
+    },
+    {
+      "cell_id": "berkeley",
+      "position": 1,
+      "image_id": "FE3-context",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE3-context.png",
+      "explains": "邻近记录接近6，中心记录与填写规则仍未知"
+    },
+    {
+      "cell_id": "berkeley",
+      "position": 2,
+      "image_id": "F03",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F03.png",
+      "explains": "非零输入处可以约分，中心点的取值仍待定义"
+    },
+    {
+      "cell_id": "x03-task",
+      "position": 1,
+      "image_id": "F03",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F03.png",
+      "explains": "附近相同，中心点就必须相同吗？"
+    },
+    {
+      "cell_id": "cauchy",
+      "position": 1,
+      "image_id": "FE4-context",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE4-context.png",
+      "explains": "原长1米的绳子，下一步剪法由学生构造"
+    },
+    {
+      "cell_id": "cauchy",
+      "position": 2,
+      "image_id": "F04",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F04.png",
+      "explains": "固定圆不变，只增加外切多边形的边数"
+    },
+    {
+      "cell_id": "x04-task",
+      "position": 1,
+      "image_id": "F04",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F04.png",
+      "explains": "不断减小的是面积，还是误差？"
+    },
+    {
+      "cell_id": "modern-definition",
+      "position": 1,
+      "image_id": "FE5-context",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE5-context.png",
+      "explains": "只画五个合格样本，其余输入尚未检查"
+    },
+    {
+      "cell_id": "modern-definition",
+      "position": 2,
+      "image_id": "F05",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F05.png",
+      "explains": "输出误差横带与输入范围竖带，中心点排除"
+    },
+    {
+      "cell_id": "figure-epsilon",
+      "position": 1,
+      "image_id": "FY2-context",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FY2-context.png",
+      "explains": "输入范围与允许输出范围，尚未计算映射结果"
+    },
+    {
+      "cell_id": "x05-task",
+      "position": 1,
+      "image_id": "F05",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F05.png",
+      "explains": "怎样保证范围内全部输入合格？"
+    },
+    {
+      "cell_id": "small",
+      "position": 1,
+      "image_id": "FE6-context",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE6-context.png",
+      "explains": "固定正数到0的距离保持不变"
+    },
+    {
+      "cell_id": "small",
+      "position": 2,
+      "image_id": "F06",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F06.png",
+      "explains": "同一个平方函数，在0附近与2附近比较"
+    },
+    {
+      "cell_id": "x06-task",
+      "position": 1,
+      "image_id": "F06",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F06.png",
+      "explains": "缩小视窗就能让一切看起来趋零吗？"
+    },
+    {
+      "cell_id": "return-to-increments",
+      "position": 1,
+      "image_id": "F02",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F02.png",
+      "explains": "面积中的线性部分与余项分别对应两条长条和角块"
+    },
+    {
+      "cell_id": "large",
+      "position": 1,
+      "image_id": "FE7-context",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE7-context.png",
+      "explains": "输入可从0两侧接近，图中没有倒数结果"
+    },
+    {
+      "cell_id": "large",
+      "position": 2,
+      "image_id": "F07",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F07.png",
+      "explains": "比较倒数的两侧符号，注意0处没有函数值"
+    },
+    {
+      "cell_id": "asset-I1-3b-intro",
+      "position": 1,
+      "image_id": "FY3-context",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FY3-context.png",
+      "explains": "仅有部分大值记录，未给出其余输入的函数值"
+    },
+    {
+      "cell_id": "x07-task",
+      "position": 1,
+      "image_id": "F07-wave",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F07-wave.png",
+      "explains": "图上的大值能保证以后全部大吗？"
+    },
+    {
+      "cell_id": "arithmetic",
+      "position": 1,
+      "image_id": "FE8-context",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE8-context.png",
+      "explains": "两列非零读数同趋零，商的去向未给出"
+    },
+    {
+      "cell_id": "arithmetic",
+      "position": 2,
+      "image_id": "F08",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F08.png",
+      "explains": "同样的趋零分子，比较不同分母极限"
+    },
+    {
+      "cell_id": "arithmetic",
+      "position": 3,
+      "image_id": "F08-powers",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F08-powers.png",
+      "explains": "同样趋零的分子与分母，可有不同相对大小"
+    },
+    {
+      "cell_id": "x08-task",
+      "position": 1,
+      "image_id": "F08",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F08.png",
+      "explains": "分母极限很小和等于0，有何区别？"
+    },
+    {
+      "cell_id": "application",
+      "position": 1,
+      "image_id": "F-app",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F-app.png",
+      "explains": "用误差要求检验中心与边界步长"
+    },
+    {
+      "cell_id": "robinson",
+      "position": 1,
+      "image_id": "F-systems",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F-systems.png",
+      "explains": "实数中的趋零过程与扩充数系中的非零数分开理解"
+    },
+    {
+      "cell_id": "robinson",
+      "position": 2,
+      "image_id": "F-genealogy",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F-genealogy.png",
+      "explains": "回看每种方法回应的具体问题"
+    },
+    {
+      "cell_id": "1-3-P1",
+      "position": 1,
+      "image_id": "FP1",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP1.png",
+      "explains": "同一差商的原式与化简式，两条计算路径"
+    },
+    {
+      "cell_id": "1-3-P1",
+      "position": 2,
+      "image_id": "FP1",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP1.png",
+      "explains": "固定输入，比较相减再除与直接计算2t+h"
+    },
+    {
+      "cell_id": "1-3-P1",
+      "position": 3,
+      "image_id": "FP1-errors",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP1-errors.png",
+      "explains": "程序值、精确差商和瞬时速度是三个不同参照"
+    },
+    {
+      "cell_id": "1-3-P2",
+      "position": 1,
+      "image_id": "FP2",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP2.png",
+      "explains": "输入经过两次平方，函数值与线性系数一起传递"
+    },
+    {
+      "cell_id": "1-3-P2",
+      "position": 2,
+      "image_id": "FP2",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP2.png",
+      "explains": "两次平方的中间数对留待填写"
+    },
+    {
+      "cell_id": "1-3-P2",
+      "position": 3,
+      "image_id": "FP2-corner",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP2-corner.png",
+      "explains": "绝对值函数上的三个比较点，观察两侧所属分支"
+    },
+    {
+      "cell_id": "1-3-P3",
+      "position": 1,
+      "image_id": "FP3",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP3.png",
+      "explains": "精度与半径的选择顺序，以及全部输入的要求"
+    },
+    {
+      "cell_id": "1-3-P3",
+      "position": 2,
+      "image_id": "FP3",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP3.png",
+      "explains": "比较先给精度与先固定半径两种顺序"
+    },
+    {
+      "cell_id": "1-3-P3",
+      "position": 3,
+      "image_id": "FP3-proof",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FP3-proof.png",
+      "explains": "原题到符号命题、符号命题到证明是两个检查环节"
+    }
+  ],
+  "thought_experiments": [
+    {
+      "section": 1,
+      "cell_id": "newton",
+      "problem_id": "1-3-E2",
+      "phase": "正文引题→情境判断→图示、推导与计算",
+      "reference_cell": "x01-help"
+    },
+    {
+      "section": 2,
+      "cell_id": "leibniz",
+      "problem_id": "1-3-E1",
+      "phase": "正文引题→情境判断→图示、推导与计算",
+      "reference_cell": "x02-help"
+    },
+    {
+      "section": 3,
+      "cell_id": "berkeley",
+      "problem_id": "1-3-E3",
+      "phase": "正文引题→情境判断→图示、推导与计算",
+      "reference_cell": "x03-help"
+    },
+    {
+      "section": 4,
+      "cell_id": "cauchy",
+      "problem_id": "1-3-E4",
+      "phase": "正文引题→情境判断→图示、推导与计算",
+      "reference_cell": "x04-help"
+    },
+    {
+      "section": 5,
+      "cell_id": "modern-definition",
+      "problem_id": "1-3-E5",
+      "phase": "正文引题→情境判断→图示、推导与计算",
+      "reference_cell": "x05-help"
+    },
+    {
+      "section": 6,
+      "cell_id": "small",
+      "problem_id": "1-3-E6",
+      "phase": "正文引题→情境判断→图示、推导与计算",
+      "reference_cell": "x06-help"
+    },
+    {
+      "section": 7,
+      "cell_id": "large",
+      "problem_id": "1-3-E7",
+      "phase": "正文引题→情境判断→图示、推导与计算",
+      "reference_cell": "x07-help"
+    },
+    {
+      "section": 8,
+      "cell_id": "arithmetic",
+      "problem_id": "1-3-E8",
+      "phase": "正文引题→情境判断→图示、推导与计算",
+      "reference_cell": "x08-help"
+    }
+  ],
+  "interactive_predictions": [
+    {
+      "problem_id": "1-3-Y2",
+      "cell_id": "figure-epsilon",
+      "page": "I1-3a",
+      "before_code": "x05-code",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-3/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6/I1-3a.html"
+    },
+    {
+      "problem_id": "1-3-Y3",
+      "cell_id": "asset-I1-3b-intro",
+      "page": "I1-3b",
+      "before_code": "x07-code",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-3/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6/I1-3b.html"
+    }
+  ],
+  "question_format": {
+    "basis": "N1-1原生Markdown样式",
+    "thinking_ids": [
+      "1-3-E2",
+      "1-3-E1",
+      "1-3-E3",
+      "1-3-E4",
+      "1-3-E5",
+      "1-3-E6",
+      "1-3-E7",
+      "1-3-E8"
+    ],
+    "prediction_ids": [
+      "1-3-Y1",
+      "1-3-Y2",
+      "1-3-Y3"
+    ],
+    "level": 3,
+    "id_style": "inline-code",
+    "details_default": "closed",
+    "note": "原N1-3-P2是计算实验X06承接的历史编号，保留现有题型，不因P后缀改变类型。"
+  },
+  "publication": {
+    "repository": "https://github.com/chengqian212/xin-gaoshu-yuanliu",
+    "branch": "main",
+    "unit_path": "N1-3",
+    "resource_links": "图片/视频为GitHub Raw，HTML和公式库为GitHub Pages；计算输出保留Notebook原生内嵌图",
+    "production_evidence": "制作材料中的历史核验文件保留本地，不上传。发布访问实测另记于本地唯一单元记录。"
+  }
+}

@@ -18,3 +18,9 @@
 - [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-2/notebook/N1-2_%E6%97%A0%E9%99%90%E6%8E%A5%E8%BF%91%E6%80%8E%E4%B9%88%E8%AF%B4%E6%B8%85.ipynb)
 - [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N1-2)
 - 交互实验：[割圆](https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-2/%E4%BA%A4%E4%BA%92/H1-2a_%E5%89%B2%E5%9C%86.html) · [尾部](https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-2/%E4%BA%A4%E4%BA%92/H1-2b_%E5%B0%BE%E9%83%A8.html)
+
+## N1-3 · 无穷小是不是0
+
+- [阅读教材](https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-3/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
+- [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-3/notebook/N1-3_%E6%97%A0%E7%A9%B7%E5%B0%8F%E6%98%AF%E4%B8%8D%E6%98%AF0.ipynb)
+- [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-3/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)

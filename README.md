@@ -88,3 +88,14 @@
 - [在线阅读](https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-6/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
 - [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-6/notebook/N1-6_%E5%AE%9E%E6%95%B0%E9%87%8C%E7%9A%84%E2%80%9C%E6%B4%9E%E2%80%9D.ipynb)
 - [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N1-6)
+
+## N1-5 · 连续与间断
+
+- [在线阅读](https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-5/notebook/N1-5_%E8%BF%9E%E7%BB%AD%E4%B8%8E%E9%97%B4%E6%96%AD_%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
+- [Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-5/notebook/N1-5_%E8%BF%9E%E7%BB%AD%E4%B8%8E%E9%97%B4%E6%96%AD.ipynb)
+- [使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-5/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
+
+- 交互实验：[误差带](https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-5/%E4%BA%A4%E4%BA%92/error.html) · [间断修补](https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-5/%E4%BA%A4%E4%BA%92/repair.html) · [托梅尖刺](https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-5/%E4%BA%A4%E4%BA%92/thomae.html)
+- [36秒视频](https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-5/%E8%A7%86%E9%A2%91/V1-5a.mp4)
+
+- [下载 N1-5 完整资源包](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5_%E8%BF%9E%E7%BB%AD%E4%B8%8E%E9%97%B4%E6%96%AD.zip)

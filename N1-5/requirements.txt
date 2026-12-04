@@ -1,0 +1,10 @@
+numpy
+matplotlib
+jupyterlab
+ipykernel
+nbformat
+nbclient
+nbconvert
+
+# 仅重新生成动画时需要
+manim==0.22.0

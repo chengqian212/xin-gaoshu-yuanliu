@@ -1,0 +1,503 @@
+{
+  "unit": "N1-5",
+  "notebook": "notebook/N1-5_连续与间断.ipynb",
+  "requirements": {
+    "body_experiments": 6,
+    "html_count": 3,
+    "video_count": 1,
+    "basis": "按本次要求，六个正文部分各保留一个实验"
+  },
+  "components": {
+    "opening": [
+      "opening"
+    ],
+    "story": [
+      "part1",
+      "part2",
+      "part3",
+      "part4",
+      "part5",
+      "part6"
+    ],
+    "completion": [
+      "completion-task",
+      "completion"
+    ],
+    "frontier_cards": [
+      "card1",
+      "card2",
+      "card3"
+    ],
+    "thought_experiment": [
+      "part1",
+      "part2",
+      "part3",
+      "part4",
+      "part5",
+      "part6"
+    ],
+    "prediction": [
+      "part3",
+      "part4",
+      "part5"
+    ],
+    "explanation": [
+      "part1-end",
+      "part2-end",
+      "part3-end",
+      "part4-end",
+      "part5-end",
+      "part6-end"
+    ],
+    "core_calculation": [
+      "part3",
+      "part6"
+    ],
+    "loophole": [
+      "part2",
+      "part4"
+    ],
+    "modern_comparison": [
+      "part3",
+      "part4",
+      "part6"
+    ]
+  },
+  "learning_design": {
+    "experiments": [
+      {
+        "id": "1-5-E1",
+        "task_cells": [
+          "part1"
+        ],
+        "code_cells": [
+          "calc-e1"
+        ]
+      },
+      {
+        "id": "1-5-Y1",
+        "task_cells": [
+          "part2"
+        ],
+        "code_cells": [
+          "calc-y1"
+        ]
+      },
+      {
+        "id": "1-5-C1",
+        "task_cells": [
+          "part3"
+        ],
+        "code_cells": [
+          "calc-c1"
+        ]
+      },
+      {
+        "id": "1-5-Q19",
+        "task_cells": [
+          "part4"
+        ],
+        "code_cells": [
+          "calc-e7"
+        ]
+      },
+      {
+        "id": "1-5-E8",
+        "task_cells": [
+          "part5"
+        ],
+        "code_cells": [
+          "calc-e8"
+        ]
+      },
+      {
+        "id": "1-5-C2",
+        "task_cells": [
+          "part6"
+        ],
+        "code_cells": [
+          "calc-c2"
+        ]
+      }
+    ],
+    "thought_experiments": [
+      {
+        "id": "1-5-T1",
+        "cell_id": "part1",
+        "before_tools": true
+      },
+      {
+        "id": "1-5-T2",
+        "cell_id": "part2",
+        "before_tools": true
+      },
+      {
+        "id": "1-5-T3",
+        "cell_id": "part3",
+        "before_tools": true
+      },
+      {
+        "id": "1-5-T4",
+        "cell_id": "part4",
+        "before_tools": true
+      },
+      {
+        "id": "1-5-T5",
+        "cell_id": "part5",
+        "before_tools": true
+      },
+      {
+        "id": "1-5-T6",
+        "cell_id": "part6",
+        "before_tools": true
+      }
+    ],
+    "interactive_predictions": [
+      {
+        "id": "1-5-Y3",
+        "cell_id": "part3",
+        "path": "../交互/error.html"
+      },
+      {
+        "id": "1-5-Y4",
+        "cell_id": "part4",
+        "path": "../交互/repair.html"
+      },
+      {
+        "id": "1-5-Y5",
+        "cell_id": "part5",
+        "path": "../交互/thomae.html"
+      }
+    ],
+    "steps": [
+      {
+        "id": "part1",
+        "cell_ids": [
+          "part1",
+          "calc-e1",
+          "part1-end"
+        ],
+        "experiment_ids": [
+          "1-5-E1"
+        ]
+      },
+      {
+        "id": "part2",
+        "cell_ids": [
+          "part2",
+          "calc-y1",
+          "part2-end"
+        ],
+        "experiment_ids": [
+          "1-5-Y1"
+        ]
+      },
+      {
+        "id": "part3",
+        "cell_ids": [
+          "part3",
+          "calc-c1",
+          "part3-end"
+        ],
+        "experiment_ids": [
+          "1-5-C1"
+        ]
+      },
+      {
+        "id": "part4",
+        "cell_ids": [
+          "part4",
+          "calc-e7",
+          "part4-end"
+        ],
+        "experiment_ids": [
+          "1-5-Q19"
+        ]
+      },
+      {
+        "id": "part5",
+        "cell_ids": [
+          "part5",
+          "calc-e8",
+          "part5-end"
+        ],
+        "experiment_ids": [
+          "1-5-E8"
+        ]
+      },
+      {
+        "id": "part6",
+        "cell_ids": [
+          "part6",
+          "calc-c2",
+          "part6-end"
+        ],
+        "experiment_ids": [
+          "1-5-C2"
+        ]
+      }
+    ]
+  },
+  "models": [
+    {
+      "role": "entry_model",
+      "cell_id": "calc-e1",
+      "implementation": "notebook"
+    },
+    {
+      "role": "deep_model",
+      "cell_id": "calc-e8",
+      "implementation": "notebook"
+    }
+  ],
+  "resources": [
+    {
+      "id": "part1",
+      "type": "image",
+      "path": "../图示/part1.png",
+      "cell_id": "part1",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/part1.png",
+      "storage": "github"
+    },
+    {
+      "id": "part2",
+      "type": "image",
+      "path": "../图示/part2.png",
+      "cell_id": "part2",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/part2.png",
+      "storage": "github"
+    },
+    {
+      "id": "part3",
+      "type": "image",
+      "path": "../图示/part3.png",
+      "cell_id": "part3",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/part3.png",
+      "storage": "github"
+    },
+    {
+      "id": "part4",
+      "type": "image",
+      "path": "../图示/part4.png",
+      "cell_id": "part4-end",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/part4.png",
+      "storage": "github"
+    },
+    {
+      "id": "part5",
+      "type": "image",
+      "path": "../图示/part5.png",
+      "cell_id": "part5",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/part5.png",
+      "storage": "github"
+    },
+    {
+      "id": "part6",
+      "type": "image",
+      "path": "../图示/part6.png",
+      "cell_id": "part6",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/part6.png",
+      "storage": "github"
+    },
+    {
+      "id": "card1",
+      "type": "image",
+      "path": "../图示/card1.png",
+      "cell_id": "card1",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/card1.png",
+      "storage": "github"
+    },
+    {
+      "id": "card2",
+      "type": "image",
+      "path": "../图示/card2.png",
+      "cell_id": "card2",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/card2.png",
+      "storage": "github"
+    },
+    {
+      "id": "card3",
+      "type": "image",
+      "path": "../图示/card3.png",
+      "cell_id": "card3",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/card3.png",
+      "storage": "github"
+    },
+    {
+      "id": "error-band",
+      "type": "image",
+      "path": "../图示/error-band.png",
+      "cell_id": "part3",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/error-band.png",
+      "storage": "github"
+    },
+    {
+      "id": "F1-5j",
+      "type": "image",
+      "path": "../图示/F1-5j.png",
+      "cell_id": "genealogy",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/F1-5j.png",
+      "storage": "github"
+    },
+    {
+      "id": "V1-5a",
+      "type": "video",
+      "path": "../视频/V1-5a.mp4",
+      "cell_id": "part4-end",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-5/%E8%A7%86%E9%A2%91/V1-5a.mp4",
+      "storage": "github"
+    },
+    {
+      "id": "error",
+      "type": "html",
+      "path": "../交互/error.html",
+      "cell_id": "part3",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-5/%E4%BA%A4%E4%BA%92/error.html",
+      "storage": "github"
+    },
+    {
+      "id": "repair",
+      "type": "html",
+      "path": "../交互/repair.html",
+      "cell_id": "part4",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-5/%E4%BA%A4%E4%BA%92/repair.html",
+      "storage": "github"
+    },
+    {
+      "id": "thomae",
+      "type": "html",
+      "path": "../交互/thomae.html",
+      "cell_id": "part5",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-5/%E4%BA%A4%E4%BA%92/thomae.html",
+      "storage": "github"
+    },
+    {
+      "id": "frontier-step-1-1",
+      "type": "image",
+      "path": "../图示/card1-step1.png",
+      "cell_id": "card1",
+      "problem_ids": [
+        "1-5-P1"
+      ],
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/card1-step1.png",
+      "storage": "github"
+    },
+    {
+      "id": "frontier-step-1-2",
+      "type": "image",
+      "path": "../图示/card1-step2.png",
+      "cell_id": "card1",
+      "problem_ids": [
+        "1-5-P1"
+      ],
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/card1-step2.png",
+      "storage": "github"
+    },
+    {
+      "id": "frontier-step-2-1",
+      "type": "image",
+      "path": "../图示/card2-step1.png",
+      "cell_id": "card2",
+      "problem_ids": [
+        "1-5-P2"
+      ],
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/card2-step1.png",
+      "storage": "github"
+    },
+    {
+      "id": "frontier-step-2-2",
+      "type": "image",
+      "path": "../图示/card2-step2.png",
+      "cell_id": "card2",
+      "problem_ids": [
+        "1-5-P2"
+      ],
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/card2-step2.png",
+      "storage": "github"
+    },
+    {
+      "id": "frontier-step-3-1",
+      "type": "image",
+      "path": "../图示/card3-step1.png",
+      "cell_id": "card3",
+      "problem_ids": [
+        "1-5-P3"
+      ],
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/card3-step1.png",
+      "storage": "github"
+    },
+    {
+      "id": "frontier-step-3-2",
+      "type": "image",
+      "path": "../图示/card3-step2.png",
+      "cell_id": "card3",
+      "problem_ids": [
+        "1-5-P3"
+      ],
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/card3-step2.png",
+      "storage": "github"
+    },
+    {
+      "id": "output-calc-e1-2",
+      "type": "image",
+      "role": "calculation_output",
+      "path": "../图示/计算输出/calc-e1-2.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/%E8%AE%A1%E7%AE%97%E8%BE%93%E5%87%BA/calc-e1-2.png",
+      "cell_id": "calc-e1",
+      "storage": "github"
+    },
+    {
+      "id": "output-calc-y1-2",
+      "type": "image",
+      "role": "calculation_output",
+      "path": "../图示/计算输出/calc-y1-2.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/%E8%AE%A1%E7%AE%97%E8%BE%93%E5%87%BA/calc-y1-2.png",
+      "cell_id": "calc-y1",
+      "storage": "github"
+    },
+    {
+      "id": "output-calc-c1-2",
+      "type": "image",
+      "role": "calculation_output",
+      "path": "../图示/计算输出/calc-c1-2.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/%E8%AE%A1%E7%AE%97%E8%BE%93%E5%87%BA/calc-c1-2.png",
+      "cell_id": "calc-c1",
+      "storage": "github"
+    },
+    {
+      "id": "output-calc-e8-2",
+      "type": "image",
+      "role": "calculation_output",
+      "path": "../图示/计算输出/calc-e8-2.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/%E8%AE%A1%E7%AE%97%E8%BE%93%E5%87%BA/calc-e8-2.png",
+      "cell_id": "calc-e8",
+      "storage": "github"
+    },
+    {
+      "id": "output-calc-p2-1",
+      "type": "image",
+      "role": "calculation_output",
+      "path": "../图示/计算输出/calc-p2-1.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/%E5%9B%BE%E7%A4%BA/%E8%AE%A1%E7%AE%97%E8%BE%93%E5%87%BA/calc-p2-1.png",
+      "cell_id": "calc-p2",
+      "storage": "github"
+    }
+  ],
+  "reading_support": {
+    "path": "../阅读支持/tex-svg.js",
+    "version": "MathJax 3.2.2",
+    "license": "Apache-2.0",
+    "source": "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js",
+    "sha256": "d4295dc33744836935c1399feece5159577b34c5c8ffb9f1c6324cd82e03a882",
+    "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-5/%E9%98%85%E8%AF%BB%E6%94%AF%E6%8C%81/tex-svg.js"
+  },
+  "publication": {
+    "repository": "chengqian212/xin-gaoshu-yuanliu",
+    "branch": "main",
+    "unit_path": "N1-5",
+    "raw_base": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5/",
+    "pages_base": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-5/",
+    "notebook_url": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-5/notebook/N1-5_%E8%BF%9E%E7%BB%AD%E4%B8%8E%E9%97%B4%E6%96%AD.ipynb",
+    "reader_url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-5/notebook/N1-5_%E8%BF%9E%E7%BB%AD%E4%B8%8E%E9%97%B4%E6%96%AD_%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html"
+  }
+}

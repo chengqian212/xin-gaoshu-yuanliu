@@ -1,0 +1,223 @@
+{
+  "mode": "sources",
+  "notebook": "notebook/N1-4_两个重要极限.ipynb",
+  "metadata": {
+    "kernelspec": {
+      "display_name": "Python 3",
+      "language": "python",
+      "name": "python3"
+    },
+    "language_info": {
+      "name": "python",
+      "version": "3.10"
+    },
+    "revision": "2026-12-04-seven-sections"
+  },
+  "cells": [
+    {
+      "id": "s1",
+      "cell_type": "markdown",
+      "path": "源稿/S1_复利.md"
+    },
+    {
+      "id": "setup",
+      "cell_type": "code",
+      "path": "源稿/准备.py",
+      "metadata": {
+        "jupyter": {
+          "source_hidden": true
+        }
+      }
+    },
+    {
+      "id": "e1",
+      "cell_type": "code",
+      "path": "源稿/S1_复利.py"
+    },
+    {
+      "id": "after1",
+      "cell_type": "markdown",
+      "path": "源稿/讲解1.md"
+    },
+    {
+      "id": "a1",
+      "cell_type": "markdown",
+      "path": "源稿/作答.md"
+    },
+    {
+      "id": "s2",
+      "cell_type": "markdown",
+      "path": "源稿/S2_收敛.md"
+    },
+    {
+      "id": "e2",
+      "cell_type": "code",
+      "path": "源稿/S2_收敛.py"
+    },
+    {
+      "id": "after2",
+      "cell_type": "markdown",
+      "path": "源稿/讲解2.md"
+    },
+    {
+      "id": "a2",
+      "cell_type": "markdown",
+      "path": "源稿/作答.md"
+    },
+    {
+      "id": "s3",
+      "cell_type": "markdown",
+      "path": "源稿/S3_弧弦.md"
+    },
+    {
+      "id": "e3",
+      "cell_type": "code",
+      "path": "源稿/S3_弧弦.py"
+    },
+    {
+      "id": "after3",
+      "cell_type": "markdown",
+      "path": "源稿/讲解3.md"
+    },
+    {
+      "id": "a3",
+      "cell_type": "markdown",
+      "path": "源稿/作答.md"
+    },
+    {
+      "id": "s4",
+      "cell_type": "markdown",
+      "path": "源稿/S4_夹逼.md"
+    },
+    {
+      "id": "e4",
+      "cell_type": "code",
+      "path": "源稿/S4_夹逼.py"
+    },
+    {
+      "id": "after4",
+      "cell_type": "markdown",
+      "path": "源稿/讲解4.md"
+    },
+    {
+      "id": "a4",
+      "cell_type": "markdown",
+      "path": "源稿/作答.md"
+    },
+    {
+      "id": "s5",
+      "cell_type": "markdown",
+      "path": "源稿/S5_实变量.md"
+    },
+    {
+      "id": "e5",
+      "cell_type": "code",
+      "path": "源稿/S5_实变量.py"
+    },
+    {
+      "id": "after5",
+      "cell_type": "markdown",
+      "path": "源稿/讲解5.md"
+    },
+    {
+      "id": "a5",
+      "cell_type": "markdown",
+      "path": "源稿/作答.md"
+    },
+    {
+      "id": "s6",
+      "cell_type": "markdown",
+      "path": "源稿/S6_倍率.md"
+    },
+    {
+      "id": "e6",
+      "cell_type": "code",
+      "path": "源稿/S6_倍率.py"
+    },
+    {
+      "id": "after6",
+      "cell_type": "markdown",
+      "path": "源稿/讲解6.md"
+    },
+    {
+      "id": "a6",
+      "cell_type": "markdown",
+      "path": "源稿/作答.md"
+    },
+    {
+      "id": "s7",
+      "cell_type": "markdown",
+      "path": "源稿/S7_年利率.md"
+    },
+    {
+      "id": "e7",
+      "cell_type": "code",
+      "path": "源稿/S7_年利率.py"
+    },
+    {
+      "id": "after7",
+      "cell_type": "markdown",
+      "path": "源稿/讲解7.md"
+    },
+    {
+      "id": "a7",
+      "cell_type": "markdown",
+      "path": "源稿/作答.md"
+    },
+    {
+      "id": "completion",
+      "cell_type": "code",
+      "path": "源稿/完成.py"
+    },
+    {
+      "id": "p1",
+      "cell_type": "markdown",
+      "path": "源稿/P1_稳定计算.md"
+    },
+    {
+      "id": "pc1",
+      "cell_type": "code",
+      "path": "源稿/P1_稳定计算.py"
+    },
+    {
+      "id": "pa1",
+      "cell_type": "markdown",
+      "path": "源稿/作答.md"
+    },
+    {
+      "id": "p2",
+      "cell_type": "markdown",
+      "path": "源稿/P2_区间计算.md"
+    },
+    {
+      "id": "pc2",
+      "cell_type": "code",
+      "path": "源稿/P2_区间计算.py"
+    },
+    {
+      "id": "pa2",
+      "cell_type": "markdown",
+      "path": "源稿/作答.md"
+    },
+    {
+      "id": "p3",
+      "cell_type": "markdown",
+      "path": "源稿/P3_矩阵指数.md"
+    },
+    {
+      "id": "pc3",
+      "cell_type": "code",
+      "path": "源稿/P3_矩阵指数.py"
+    },
+    {
+      "id": "pa3",
+      "cell_type": "markdown",
+      "path": "源稿/作答.md"
+    },
+    {
+      "id": "references",
+      "cell_type": "markdown",
+      "path": "源稿/参考文献.md"
+    }
+  ]
+}

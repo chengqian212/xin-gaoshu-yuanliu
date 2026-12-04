@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>H1-1b 狄利克雷显微镜：画不出来的函数，有没有式子？</title>
+<style>
+:root{--ink:#17365b;--muted:#5d7289;--teal:#087f85;--orange:#bd641d;--bg:#f6f8f8;--line:#d7e3e8;--red:#b03a2e;--paper:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:1040px;margin:auto;padding:0 16px 48px}
+.std-head{max-width:1040px;margin:auto;padding:20px 16px 6px}
+.std-head .meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--muted)}
+.std-head .hid{background:var(--ink);color:#fff;border-radius:6px;padding:1px 9px;font-weight:700;font-family:Menlo,Consolas,monospace}
+.std-head h1{font-size:clamp(23px,3.6vw,32px);margin:8px 0 4px;line-height:1.3}.std-head .lead{color:var(--muted);margin:0 0 14px;max-width:860px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 8px 28px #163b5610;margin-bottom:16px}
+.kicker{display:inline-block;background:#e3f3f1;color:var(--teal);padding:2px 10px;border-radius:999px;font-weight:700;font-size:13px}
+button{border:1px solid #a7c2c9;background:#fff;color:var(--ink);border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}button:focus-visible,input:focus-visible{outline:3px solid #eaa765;outline-offset:2px}
+input[type=range]{accent-color:var(--teal);width:200px}
+.ctrl{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.callout{border-left:5px solid var(--orange);padding:10px 14px;background:#fff5ec;border-radius:0 12px 12px 0;margin-top:12px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:12px}.stat{background:#f1f7f7;border-radius:12px;padding:10px;font-size:14px}.stat b{display:block;font-size:21px;color:var(--teal);font-variant-numeric:tabular-nums}
+canvas{width:100%;display:block;border:1px solid var(--line);border-radius:12px;background:#fbfdfd}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:10px}td,th{border-top:1px solid #eef3f5;padding:4px 6px;text-align:center;font-variant-numeric:tabular-nums}th{color:var(--muted);font-weight:600}
+td.one{color:#fff;background:var(--teal);font-weight:700}td.zero{color:var(--muted)}
+.formula{font-family:"Times New Roman",serif;font-size:20px;text-align:center;margin:8px 0}
+.observe{max-width:1040px;margin:0 auto 40px;padding:0 16px}.observe .box{background:#fff;border:2px solid var(--teal);border-radius:18px;padding:18px 20px}
+.observe h2{font-size:18px;margin:0 0 6px;color:var(--teal)}.observe .q{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.observe .qid{font-family:Menlo,monospace;font-size:12px;background:#fff5ec;color:var(--orange);border-radius:6px;padding:1px 7px;margin-right:6px}
+@media(max-width:640px){.card{padding:14px}input[type=range]{width:140px}}
+</style>
+</head>
+<body>
+<header class="std-head">
+  <div class="meta"><span class="hid">H1-1b</span><span>高数源流 · 1-1 函数的五稿 · 配套 <a href="https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-1_%E5%87%BD%E6%95%B0%E7%9A%84%E4%BA%94%E7%A8%BF.ipynb">N1-1</a></span></div>
+  <h1>狄利克雷显微镜：画不出来的函数，有没有式子？</h1>
+  <p class="lead">狄利克雷函数 D(x)：x 是有理数时取 1，是无理数时取 0（1829）。它满足今天的函数定义，却画不出来。下面两台"仪器"从两个方向看它：<b>显微镜</b>看它为什么画不出来；<b>式子机</b>看它其实<b>能</b>写成一个式子。</p>
+</header>
+<main>
+<div class="card">
+  <span class="kicker">① 显微镜：放大到任意小的窗口</span>
+  <div class="ctrl" role="group" aria-label="观察中心">
+    <span>观察中心：</span>
+    <button data-c="0.5" aria-pressed="true">1/2</button>
+    <button data-c="0.7071067811865476">√2 / 2</button>
+    <button data-c="0.7853981633974483">π / 4</button>
+    <button data-c="0.3333333333333333">1/3</button>
+  </div>
+  <div class="ctrl">
+    <label>放大倍数：窗口宽 10<sup>−<span id="kv"></span></sup> <input type="range" id="k" min="0" max="6" step="0.5" value="0"></label>
+    <label>只显示分母 ≤ Q 的有理数，Q = <input type="range" id="Q" min="1" max="3.5" step="0.05" value="1.3"> <b id="Qv"></b></label>
+  </div>
+  <canvas id="mc" width="960" height="260" aria-label="狄利克雷函数在窗口中的样子"></canvas>
+  <div class="stats">
+    <div class="stat">窗口里分母 ≤ Q 的有理数<b id="cnt">–</b>它们全在 y = 1 上</div>
+    <div class="stat">窗口里最简单的有理数<b id="simp">–</b>窗口越小，分母越大，但<b>永远找得到</b></div>
+    <div class="stat">窗口里的无理数<b>不可数</b>它们全在 y = 0 上，比有理数"多得多"</div>
+  </div>
+  <div class="callout">🧠 <b>思维实验</b>：不管窗口多小，两条线上都有点。那么"图像"到底是两条线，还是两条线都不是？如果一个函数没有图像可画，你怎么确信它存在？</div>
+</div>
+
+<div class="card">
+  <span class="kicker">② 式子机：用极限把 D(x) 写出来</span>
+  <div class="formula">D(x) = lim<sub>m→∞</sub> lim<sub>n→∞</sub> [ cos(m! · π x) ]<sup>2n</sup></div>
+  <div class="ctrl">
+    <label>外层 m = <input type="range" id="m" min="1" max="6" value="3"> <b id="mv"></b>（m! = <b id="mf"></b>）</label>
+    <label>内层指数 2n = <input type="range" id="n" min="0" max="4" step="0.1" value="1"> <b id="nv"></b></label>
+  </div>
+  <canvas id="fc" width="960" height="240" aria-label="cos^(2n)(m! π x) 在 [0,1] 上的图像"></canvas>
+  <p style="color:var(--muted);font-size:14px;margin:8px 0 0">固定 m，让 n 变大：只有在 m!·x 恰为整数的点上 cos² = 1，曲线收缩成一排尖刺，其余地方趋于 0。再让 m 变大：任何有理数 p/q，只要 m ≥ q，m!·p/q 就是整数，它就被"点亮"了；无理数永远不会。</p>
+  <table id="tb"></table>
+  <div class="callout">🧠 <b>思维实验</b>：按欧拉"函数＝解析式"的标准，D(x) 原本被认为"不是函数"，可它现在有了一个式子。这说明欧拉的标准是太严了，还是太松了？</div>
+</div>
+</main>
+
+<section class="observe" aria-label="观察任务">
+  <div class="box">
+    <h2>🔍 必须观察的关系</h2>
+    <div>① <b>稠密</b>：任意小的窗口里既有有理数也有无理数，所以 D 在<b>每一点都不连续</b>，画不出图。② 但 D 可以写成<b>两重极限</b>的式子：只要允许"极限"进入式子，几乎什么都能算作"解析式"，于是"函数＝式子"失去了区分能力。今天的定义干脆不问式子，只问对应。</div>
+    <div class="q"><span class="qid">1-1-G3</span><b>观察题</b>：把中心设在 √2/2，放大到窗口宽 10<sup>−4</sup>。要让窗口里至少出现一个有理数，Q 至少要调到多大？再放大 10 倍，这个数大约变成多少？</div>
+    <div class="q"><span class="qid">1-1-G4</span><b>观察题</b>：在下表中，x = 1/7 在 m 取多少时第一次被"点亮"？x = 3/8 呢？据此说明为什么一定要让 m → ∞。</div>
+  </div>
+</section>
+
+<script>
+const $=id=>document.getElementById(id);
+let center=0.5;
+const gcd=(a,b)=>{while(b){[a,b]=[b,a%b]}return a};
+const mc=$("mc"),mx=mc.getContext("2d"),fc=$("fc"),fx=fc.getContext("2d");
+function micro(){
+ const k=+$("k").value,Q=Math.round(10**+$("Q").value),w=10**-k,a=center-w/2,b=center+w/2;
+ $("kv").textContent=k;$("Qv").textContent=Q;
+ const pts=[];let simp=null;
+ for(let q=1;q<=Q&&pts.length<6000;q++){for(let p=Math.ceil(a*q);p<=Math.floor(b*q);p++){if(gcd(Math.abs(p),q)!==1)continue;pts.push([p,q]);if(!simp)simp=[p,q]}}
+ // also search simplest beyond Q for the stat
+ let s2=simp;if(!s2){for(let q=1;q<=2e6;q++){const p=Math.ceil(a*q);if(p<=Math.floor(b*q)){s2=[p,q];break}}}
+ $("cnt").textContent=pts.length>=6000?"≥ 6000":pts.length;$("simp").textContent=s2?`${s2[0]}/${s2[1]}`+(simp?"":"（需 Q ≥ "+s2[1]+"）"):"–";
+ const W=mc.width,H=mc.height,L=40,R=W-20,X=x=>L+(x-a)/w*(R-L),Y1=60,Y0=H-60;
+ mx.clearRect(0,0,W,H);mx.font="13px sans-serif";mx.fillStyle="#5d7289";
+ mx.fillText("y = 1",4,Y1+4);mx.fillText("y = 0",4,Y0+4);
+ mx.strokeStyle="#eef3f5";mx.beginPath();mx.moveTo(L,Y1);mx.lineTo(R,Y1);mx.stroke();
+ // irrationals: a dense band at 0, drawn as speckle
+ mx.fillStyle="#8a9aa8";for(let i=0;i<3000;i++){mx.fillRect(L+Math.random()*(R-L),Y0-3+Math.random()*6,1.8,1.8)}
+ mx.fillStyle="#5d7289";mx.fillText("无理数：处处都是，但没有一个能写成分数",L+8,Y0+22);
+ mx.fillStyle="#087f85";const r=pts.length>800?1.6:pts.length>150?2.6:4;
+ for(const[p,q]of pts){mx.beginPath();mx.arc(X(p/q),Y1,r,0,7);mx.fill()}
+ if(pts.length<=12){mx.fillStyle="#17365b";for(const[p,q]of pts)mx.fillText(`${p}/${q}`,X(p/q)-12,Y1-12)}
+ mx.strokeStyle="#bd641d";mx.setLineDash([4,4]);mx.beginPath();mx.moveTo(X(center),20);mx.lineTo(X(center),H-25);mx.stroke();mx.setLineDash([]);
+ mx.fillStyle="#5d7289";mx.fillText(a.toPrecision(8),L,H-8);const t=b.toPrecision(8);mx.fillText(t,R-mx.measureText(t).width,H-8);
+}
+const fact=m=>{let r=1;for(let i=2;i<=m;i++)r*=i;return r};
+function machine(){
+ const m=+$("m").value,M=fact(m),e2=Math.round(10**+$("n").value);
+ $("mv").textContent=m;$("mf").textContent=M;$("nv").textContent=e2;
+ const W=fc.width,H=fc.height,L=40,R=W-20,T=20,B=H-30,S=Math.max(4000,M*40);
+ fx.clearRect(0,0,W,H);fx.strokeStyle="#eef3f5";fx.beginPath();fx.moveTo(L,B);fx.lineTo(R,B);fx.moveTo(L,T);fx.lineTo(R,T);fx.stroke();
+ fx.fillStyle="#5d7289";fx.font="13px sans-serif";fx.fillText("1",20,T+4);fx.fillText("0",20,B+4);fx.fillText("x = 0",L-10,H-8);fx.fillText("x = 1",R-34,H-8);
+ fx.strokeStyle="#087f85";fx.lineWidth=1.5;fx.beginPath();
+ for(let i=0;i<=S;i++){const x=i/S,v=Math.cos(M*Math.PI*x)**2;const y=Math.pow(v,e2/2);const px=L+x*(R-L),py=B-y*(B-T);i?fx.lineTo(px,py):fx.moveTo(px,py)}fx.stroke();
+ // table: limit over n for several x, m = 1..8
+ const xsT=[["1/2",1,2],["3/8",3,8],["1/7",1,7],["√2 − 1",null,null]];
+ let h="<tr><th>x</th>"+Array.from({length:8},(_,i)=>`<th>m = ${i+1}</th>`).join("")+"<th>D(x)</th></tr>";
+ for(const[name,p,q]of xsT){h+=`<tr><td>${name}</td>`;for(let mm=1;mm<=8;mm++){const on=p!==null&&fact(mm)%q===0;h+=`<td class="${on?"one":"zero"}">${on?1:0}</td>`}h+=`<td><b>${p!==null?1:0}</b></td></tr>`}
+ $("tb").innerHTML=h+`<tr><td colspan=10 style="color:#5d7289;text-align:left">表中每一格是"先让 n → ∞"之后的值：m!·x 为整数时为 1，否则为 0。</td></tr>`;
+}
+document.querySelectorAll("[data-c]").forEach(btn=>btn.onclick=()=>{center=+btn.dataset.c;document.querySelectorAll("[data-c]").forEach(x=>x.setAttribute("aria-pressed",x===btn));micro()});
+["k","Q"].forEach(id=>$(id).oninput=micro);["m","n"].forEach(id=>$(id).oninput=machine);
+micro();machine();
+</script>
+</body>
+</html>

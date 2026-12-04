@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>H1-1c 五稿判定机</title>
+<style>
+/* 布局：上方一张大图（被检验的对象），下方五道"门"（五稿定义）横排；先猜后揭晓 */
+:root{--ink:#17365b;--muted:#5d7289;--teal:#087f85;--orange:#bd641d;--bg:#f6f8f8;--line:#d7e3e8;--red:#b03a2e;--paper:#fff;--amber:#9a6b00}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:1040px;margin:auto;padding:0 16px 48px}
+.std-head{max-width:1040px;margin:auto;padding:20px 16px 6px}
+.std-head .meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--muted)}
+.std-head .hid{background:var(--ink);color:#fff;border-radius:6px;padding:1px 9px;font-weight:700;font-family:Menlo,Consolas,monospace}
+.std-head h1{font-size:clamp(23px,3.6vw,32px);margin:8px 0 4px;line-height:1.3;text-wrap:balance}.std-head .lead{color:var(--muted);margin:0 0 14px;max-width:820px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 8px 28px #163b5610;margin-bottom:16px}
+button{border:1px solid #a7c2c9;background:#fff;color:var(--ink);border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer}
+button[aria-pressed=true],button.pri{background:var(--ink);color:#fff;border-color:var(--ink)}button:focus-visible{outline:3px solid #eaa765;outline-offset:2px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.stage{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:center}
+.stage canvas{width:100%;display:block;border:1px solid var(--line);border-radius:14px;background:#fbfdfd}
+.obj-name{font-size:clamp(22px,3vw,30px);font-weight:700;margin:0}.obj-desc{color:var(--muted);margin:4px 0 0}
+.gates{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:16px}
+.gate{border:2px solid var(--line);border-radius:16px;padding:12px 10px;background:#fff;display:flex;flex-direction:column;gap:6px;text-align:center;cursor:pointer;min-width:0}
+.gate:focus-visible{outline:3px solid #eaa765;outline-offset:2px}
+.gate .yr{font-family:Menlo,monospace;font-size:13px;color:var(--muted)}.gate .who{font-weight:700}.gate .def{font-size:13px;color:var(--muted);line-height:1.4;min-height:3.6em}
+.gate .mark{font-size:40px;line-height:1;font-weight:800;height:44px}
+.gate .why{font-size:13px;line-height:1.45;min-height:3.2em}
+.gate.yes{border-color:var(--teal)}.gate.yes .mark{color:var(--teal)}
+.gate.no{border-color:var(--red)}.gate.no .mark{color:var(--red)}
+.gate.unk{border-color:var(--amber)}.gate.unk .mark{color:var(--amber)}
+.gate .guess{font-size:12px;color:var(--muted)}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.score{font-weight:700;color:var(--teal)}
+.callout{border-left:5px solid var(--orange);padding:10px 14px;background:#fff5ec;border-radius:0 12px 12px 0;margin-top:14px}
+.observe{max-width:1040px;margin:0 auto 40px;padding:0 16px}.observe .box{background:#fff;border:2px solid var(--teal);border-radius:18px;padding:18px 20px}
+.observe h2{font-size:18px;margin:0 0 6px;color:var(--teal)}.observe .q{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.observe .qid{font-family:Menlo,monospace;font-size:12px;background:#fff5ec;color:var(--orange);border-radius:6px;padding:1px 7px;margin-right:6px}
+@media(max-width:760px){.stage{grid-template-columns:1fr}.gates{grid-template-columns:repeat(2,minmax(0,1fr))}.gate .def{min-height:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.gate{transition:border-color .25s,transform .25s}.gate.revealed{transform:translateY(-2px)}
+</style>
+</head>
+<body>
+<header class="std-head">
+  <div class="meta"><span class="hid">H1-1c</span><span>高数源流 · 1-1 函数的五稿 · 配套 <a href="https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-1_%E5%87%BD%E6%95%B0%E7%9A%84%E4%BA%94%E7%A8%BF.ipynb">N1-1</a> · 建议在 Notebook 开场之后先玩这一页</span></div>
+  <h1>五稿判定机：这个东西，算不算函数？</h1>
+  <p class="lead">选一个对象，看它能通过哪几稿的定义。<b>先点下面五道门，写下你的猜测</b>（✔ / ✘ / ?），再按"揭晓"。</p>
+</header>
+<main>
+<div class="card">
+  <div class="chips" role="group" aria-label="被检验的对象" id="chips"></div>
+  <div class="stage" style="margin-top:14px">
+    <canvas id="cv" width="760" height="380" aria-label="被检验对象的图"></canvas>
+    <div><p class="obj-name" id="oname"></p><p class="obj-desc" id="odesc"></p></div>
+  </div>
+  <div class="gates" id="gates"></div>
+  <div class="bar">
+    <button class="pri" id="reveal">揭晓</button>
+    <button id="again">重新猜</button>
+    <span class="score" id="score" aria-live="polite"></span>
+  </div>
+  <div class="callout">🧠 <b>思维实验</b>：哪一列的"?"最多？一个定义如果连判断都做不了，它还有什么用？再看看哪一个对象让后面的定义<b>拒绝</b>了前面接受过的东西。</div>
+</div>
+</main>
+<section class="observe" aria-label="观察任务">
+  <div class="box">
+    <h2>🔍 必须观察的关系</h2>
+    <div>定义越往后，<b>"?"越少</b>（判断变得可操作），<b>接受的对象越多</b>（折线、方波、狄利克雷函数陆续被接纳），但也<b>拒绝了一类旧对象</b>：多值的 ±√x。终稿不是一路放宽，而是"放宽规则、收紧唯一性"。</div>
+    <div class="q"><span class="qid">1-1-G5</span><b>观察题</b>：七个对象里，哪个被欧拉接受、却被狄利克雷拒绝？哪个只有戴德金接受？分别说出原因。</div>
+    <div class="q"><span class="qid">1-1-G6</span><b>观察题</b>：方波在跳跃点 x = 0 处的函数值，按傅里叶级数算出来是多少？这说明"用一个式子给出函数"会替你悄悄决定一些东西。</div>
+  </div>
+</section>
+<script>
+const $=id=>document.getElementById(id), PI=Math.PI;
+const gates=[
+ {yr:"1718",who:"约翰·伯努利",def:"由变量和常数组成的量"},
+ {yr:"1748",who:"欧拉",def:"一个解析式"},
+ {yr:"1807–22",who:"傅里叶",def:"能写成三角级数的曲线"},
+ {yr:"1837",who:"狄利克雷",def:"区间上每个 x 对应唯一 y"},
+ {yr:"1888",who:"戴德金",def:"任意集合之间的映射"}];
+// verdicts: Y yes / N no / U undecidable, with one-line reasons
+const objs=[
+ {id:"sq",name:"y = x²",desc:"最普通的式子。",
+  v:["Y","Y","Y","Y","Y"],why:["变量和常数相乘","标准的解析式","可以展开","每个 x 一个 y","实数到实数的映射"],
+  plot:{type:"f",f:x=>x*x,xr:[-2,2],yr:[-0.5,4.2]}},
+ {id:"abs",name:"y = |x|",desc:"一个尖角。它是一个式子，还是两个式子拼起来？",
+  v:["U","Y","Y","Y","Y"],why:["“组成”没说清","可写成 √(x²)","级数能拼出尖角","每个 x 一个 y","是映射"],
+  plot:{type:"f",f:x=>Math.abs(x),xr:[-2,2],yr:[-0.3,2.2]}},
+ {id:"pluck",name:"拨弦的折线",desc:"弦在正中被拉起，两段直线。1747 年弦振动之争的焦点。",
+  v:["U","N","Y","Y","Y"],why:["“组成”没说清","两段，不是一个式子","正弦叠加可得","每个 x 一个 y","是映射"],
+  plot:{type:"f",f:x=>x<=PI/2?2*x/PI:2*(PI-x)/PI,xr:[0,PI],yr:[-0.2,1.3]}},
+ {id:"square",name:"方波",desc:"在 0 处跳跃：左边 −1，右边 +1。",
+  v:["U","N","Y","Y","Y"],why:["“组成”没说清","两段，还断开","级数收敛；x=0 处取 0","跳跃也无妨","是映射"],
+  plot:{type:"jump",xr:[-PI,PI],yr:[-1.5,1.5]}},
+ {id:"dir",name:"狄利克雷函数 D(x)",desc:"有理数取 1，无理数取 0。画不出来。",
+  v:["U","N","N","Y","Y"],why:["“组成”没说清","1748 年没人会写它的式子","画不出曲线，也展不开","他本人的例子","是映射"],
+  plot:{type:"dir",xr:[0,1],yr:[-0.3,1.3]}},
+ {id:"pm",name:"y = ±√x",desc:"一个 x 对应两个 y。18 世纪常把它也叫作一个函数。",
+  v:["Y","Y","U","N","N"],why:["由 x 组成","当时接受多值式","没有明确说法","y 不唯一","不是映射"],
+  plot:{type:"pm",xr:[0,4],yr:[-2.3,2.3]}},
+ {id:"dict",name:"学生 → 学号",desc:"输入不是数，输出也不是数。",
+  v:["N","N","N","N","Y"],why:["不是数的量","不是数的式子","不是曲线","只谈实数区间","集合之间的映射"],
+  plot:{type:"dict"}}];
+let cur=objs[0], guesses=[null,null,null,null,null], revealed=false;
+const sym={Y:"✔",N:"✘",U:"?"}, cls={Y:"yes",N:"no",U:"unk"}, order=[null,"Y","N","U"];
+function chips(){$("chips").innerHTML=objs.map(o=>`<button id="o-${o.id}" aria-pressed="${o===cur}">${o.name}</button>`).join("");
+ objs.forEach(o=>$("o-"+o.id).onclick=()=>{cur=o;guesses=[null,null,null,null,null];revealed=false;render()})}
+function renderGates(){$("gates").innerHTML=gates.map((g,i)=>{
+  const v=cur.v[i],gs=guesses[i];
+  const c=revealed?cls[v]:"",mark=revealed?sym[v]:(gs?sym[gs]:"·");
+  const extra=revealed?`<div class="why">${cur.why[i]}</div><div class="guess">${gs?("你猜 "+sym[gs]+(gs===v?" · 对":" · 不对")):"你没猜"}</div>`:`<div class="why" style="color:var(--muted)">点一下切换猜测</div>`;
+  return `<div class="gate ${c} ${revealed?"revealed":""}" tabindex="0" role="button" aria-label="${g.who} ${g.yr}：${g.def}" data-i="${i}"><div class="yr">${g.yr}</div><div class="who">${g.who}</div><div class="def">${g.def}</div><div class="mark" ${!revealed&&gs?'style="color:var(--ink);opacity:.55"':''}>${mark}</div>${extra}</div>`}).join("");
+ document.querySelectorAll(".gate").forEach(el=>{const f=()=>{if(revealed)return;const i=+el.dataset.i;guesses[i]=order[(order.indexOf(guesses[i])+1)%4];renderGates()};el.onclick=f;el.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();f()}}});
+ if(revealed){const n=guesses.filter((g,i)=>g===cur.v[i]).length;$("score").textContent=`猜对 ${n} / 5`}else $("score").textContent="";
+}
+const cv=$("cv"),cx=cv.getContext("2d");
+function plot(){const W=cv.width,H=cv.height,p=cur.plot;cx.clearRect(0,0,W,H);cx.font="16px sans-serif";
+ if(p.type==="dict"){const L=["张三","李四","王五"],R=["2026001","2026002","2026003","2026004"];
+  cx.fillStyle="#17365b";cx.font="bold 18px sans-serif";cx.fillText("学生",120,50);cx.fillText("学号",520,50);
+  const ly=i=>110+i*90,ry=i=>95+i*75;
+  cx.strokeStyle="#d7e3e8";cx.lineWidth=2;cx.beginPath();cx.ellipse(150,200,95,150,0,0,7);cx.ellipse(560,200,110,165,0,0,7);cx.stroke();
+  cx.font="18px sans-serif";L.forEach((s,i)=>{cx.fillStyle="#17365b";cx.fillText(s,125,ly(i)+6)});R.forEach((s,i)=>{cx.fillStyle=i===3?"#9aa8b4":"#17365b";cx.fillText(s,515,ry(i)+6)});
+  cx.strokeStyle="#087f85";cx.lineWidth=3;[[0,0],[1,1],[2,2]].forEach(([a,b])=>{cx.beginPath();cx.moveTo(180,ly(a));cx.lineTo(505,ry(b));cx.stroke();cx.beginPath();cx.moveTo(505,ry(b));cx.lineTo(493,ry(b)-7);cx.lineTo(495,ry(b)+8);cx.closePath();cx.fillStyle="#087f85";cx.fill()});
+  cx.fillStyle="#5d7289";cx.font="14px sans-serif";cx.fillText("没有坐标、没有曲线，只有“谁对应谁”",230,H-16);return}
+ const L=50,R=W-20,T=20,B=H-35,[x0,x1]=p.xr,[y0,y1]=p.yr,X=x=>L+(x-x0)/(x1-x0)*(R-L),Y=y=>B-(y-y0)/(y1-y0)*(B-T);
+ cx.strokeStyle="#c9d6dd";cx.lineWidth=1.5;cx.beginPath();cx.moveTo(L,Y(0));cx.lineTo(R,Y(0));if(x0<=0&&x1>=0){cx.moveTo(X(0),T);cx.lineTo(X(0),B)}cx.stroke();
+ cx.lineWidth=5;cx.strokeStyle="#087f85";cx.lineJoin="round";
+ if(p.type==="f"){cx.beginPath();for(let i=0;i<=400;i++){const x=x0+(x1-x0)*i/400;i?cx.lineTo(X(x),Y(p.f(x))):cx.moveTo(X(x),Y(p.f(x)))}cx.stroke()}
+ if(p.type==="jump"){cx.beginPath();cx.moveTo(X(-PI),Y(-1));cx.lineTo(X(0),Y(-1));cx.moveTo(X(0),Y(1));cx.lineTo(X(PI),Y(1));cx.stroke();
+  const dot=(y,fill)=>{cx.beginPath();cx.arc(X(0),Y(y),8,0,7);cx.fillStyle=fill?"#bd641d":"#fbfdfd";cx.fill();cx.strokeStyle="#bd641d";cx.lineWidth=3;cx.stroke()};dot(-1,false);dot(1,false);dot(0,true);
+  cx.fillStyle="#bd641d";cx.fillText("x = 0 处取几？",X(0)+14,Y(0)-10)}
+ if(p.type==="dir"){for(let i=0;i<2600;i++){const x=Math.random();cx.fillStyle="#087f85";cx.fillRect(X(x),Y(1)-2+Math.random()*4,2,2);cx.fillStyle="#8a9aa8";cx.fillRect(X(Math.random()),Y(0)-2+Math.random()*4,2,2)}
+  cx.fillStyle="#5d7289";cx.fillText("有理数 → 1",R-110,Y(1)-14);cx.fillText("无理数 → 0",R-110,Y(0)+26)}
+ if(p.type==="pm"){[1,-1].forEach(s=>{cx.beginPath();for(let i=0;i<=300;i++){const x=x0+(x1-x0)*i/300;const y=s*Math.sqrt(x);i?cx.lineTo(X(x),Y(y)):cx.moveTo(X(x),Y(y))}cx.strokeStyle=s>0?"#087f85":"#bd641d";cx.stroke()});
+  cx.setLineDash([6,5]);cx.strokeStyle="#17365b";cx.lineWidth=2;cx.beginPath();cx.moveTo(X(2.5),T);cx.lineTo(X(2.5),B);cx.stroke();cx.setLineDash([]);
+  cx.fillStyle="#17365b";cx.fillText("x = 2.5：两个 y",X(2.5)+8,T+20)}
+ cx.fillStyle="#5d7289";cx.font="13px sans-serif";cx.fillText(String(+x0.toFixed(2)).replace("3.14","π").replace("-3.14","−π"),L-6,B+22);cx.fillText(x1===PI?"π":String(x1),R-14,B+22);
+}
+function render(){chips();$("oname").textContent=cur.name;$("odesc").textContent=cur.desc;plot();renderGates()}
+$("reveal").onclick=()=>{revealed=true;renderGates()};
+$("again").onclick=()=>{revealed=false;guesses=[null,null,null,null,null];renderGates()};
+render();
+</script>
+</body>
+</html>

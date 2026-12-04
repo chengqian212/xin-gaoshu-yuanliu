@@ -1,0 +1,13 @@
+# 新高数源流 · N1-1 函数的五稿
+
+- [阅读正文](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-1_%E5%87%BD%E6%95%B0%E7%9A%84%E4%BA%94%E7%A8%BF.md)
+- [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-1_%E5%87%BD%E6%95%B0%E7%9A%84%E4%BA%94%E7%A8%BF.ipynb)
+- 交互实验：[五稿判定机](https://chengqian212.github.io/xin-gaoshu-yuanliu/H1-1c_%E4%BA%94%E7%A8%BF%E5%88%A4%E5%AE%9A%E6%9C%BA.html) · [拨弦实验室](https://chengqian212.github.io/xin-gaoshu-yuanliu/H1-1a_%E6%8B%A8%E5%BC%A6%E5%AE%9E%E9%AA%8C%E5%AE%A4.html) · [狄利克雷显微镜](https://chengqian212.github.io/xin-gaoshu-yuanliu/H1-1b_%E7%8B%84%E5%88%A9%E5%85%8B%E9%9B%B7%E6%98%BE%E5%BE%AE%E9%95%9C.html)
+- [视频：方波是怎样长出来的](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/V1-1_%E6%96%B9%E6%B3%A2%E6%98%AF%E6%80%8E%E6%A0%B7%E9%95%BF%E5%87%BA%E6%9D%A5%E7%9A%84.mp4)
+- [前沿问题卡](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/1-1_%E5%89%8D%E6%B2%BF%E9%97%AE%E9%A2%98%E5%8D%A1.md)
+- 图片：[函数定义五稿](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/F1-1a_%E5%87%BD%E6%95%B0%E5%AE%9A%E4%B9%89%E4%BA%94%E7%A8%BF.png) · [傅里叶方波](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/F1-1b_%E5%82%85%E9%87%8C%E5%8F%B6%E6%96%B9%E6%B3%A2.png)
+- [问题索引](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/problems.json) · [Manim 源码](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/scenes_1_1.py)
+
+所有单元素材链接均使用本仓库的 GitHub、原文件或 GitHub Pages 绝对地址。交互页可直接打开运行；Notebook 可下载后运行，需要 Python、NumPy 和 Matplotlib。
+
+正文保留原 Notebook 的练习、提示、答案与已有输出；未填写练习产生的检查提示也保持原样。“本节智能笔记”未随原单元提供，因此不设失效链接。

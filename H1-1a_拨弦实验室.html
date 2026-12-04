@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>H1-1a 拨弦实验室：任意一条曲线，算不算一个函数？</title>
+<style>
+:root{--ink:#17365b;--muted:#5d7289;--teal:#087f85;--orange:#bd641d;--bg:#f6f8f8;--line:#d7e3e8;--red:#b03a2e;--paper:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:1040px;margin:auto;padding:0 16px 48px}
+.std-head{max-width:1040px;margin:auto;padding:20px 16px 6px}
+.std-head .meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--muted)}
+.std-head .hid{background:var(--ink);color:#fff;border-radius:6px;padding:1px 9px;font-weight:700;font-family:Menlo,Consolas,monospace}
+.std-head h1{font-size:clamp(23px,3.6vw,32px);margin:8px 0 4px;line-height:1.3}.std-head .lead{color:var(--muted);margin:0 0 14px;max-width:860px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 8px 28px #163b5610;margin-bottom:16px}
+.kicker{display:inline-block;background:#e3f3f1;color:var(--teal);padding:2px 10px;border-radius:999px;font-weight:700;font-size:13px}
+button{border:1px solid #a7c2c9;background:#fff;color:var(--ink);border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer}
+button.pri,button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}button:focus-visible,input:focus-visible{outline:3px solid #eaa765;outline-offset:2px}
+input[type=range]{accent-color:var(--teal);width:200px}
+.ctrl{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.callout{border-left:5px solid var(--orange);padding:10px 14px;background:#fff5ec;border-radius:0 12px 12px 0;margin-top:12px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:12px}.stat{background:#f1f7f7;border-radius:12px;padding:10px;font-size:14px}.stat b{display:block;font-size:21px;color:var(--teal);font-variant-numeric:tabular-nums}
+canvas{width:100%;display:block;border:1px solid var(--line);border-radius:12px;background:#fbfdfd;touch-action:none}
+#cv{cursor:crosshair}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:6px}.legend i{display:inline-block;width:22px;height:4px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.observe{max-width:1040px;margin:0 auto 40px;padding:0 16px}.observe .box{background:#fff;border:2px solid var(--teal);border-radius:18px;padding:18px 20px}
+.observe h2{font-size:18px;margin:0 0 6px;color:var(--teal)}.observe .q{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.observe .qid{font-family:Menlo,monospace;font-size:12px;background:#fff5ec;color:var(--orange);border-radius:6px;padding:1px 7px;margin-right:6px}
+@media(max-width:640px){.card{padding:14px}input[type=range]{width:140px}}
+</style>
+</head>
+<body>
+<header class="std-head">
+  <div class="meta"><span class="hid">H1-1a</span><span>高数源流 · 1-1 函数的五稿 · 配套 <a href="https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-1_%E5%87%BD%E6%95%B0%E7%9A%84%E4%BA%94%E7%A8%BF.ipynb">N1-1</a></span></div>
+  <h1>拨弦实验室：任意一条曲线，算不算一个函数？</h1>
+  <p class="lead">1747 年起，达朗贝尔、欧拉和丹尼尔·伯努利为这件事争了几十年。<b>在上面的框里按住拖动，画出弦的初始形状</b>，然后看它怎样振动。弦的运动用正弦波叠加来算：u(x,t) = Σ b<sub>n</sub> sin(nx) cos(nt)，这正是傅里叶后来推向极端的想法。</p>
+</header>
+<main>
+<div class="card">
+  <span class="kicker">① 画一根弦（两端固定在 0 和 π）</span>
+  <div class="ctrl" role="group" aria-label="预设形状">
+    <button data-p="pluck" aria-pressed="true">正中拨弦（折线）</button>
+    <button data-p="two">两处拨弦</button>
+    <button data-p="sine">一个正弦</button>
+    <button data-p="square">方波（有跳跃）</button>
+    <button data-p="clear">清空，自己画</button>
+  </div>
+  <canvas id="cv" width="960" height="320" aria-label="弦的形状画布：按住拖动即可画出初始形状"></canvas>
+  <div class="legend"><span><i style="background:#cbd5e1"></i>你画的初始形状</span><span><i style="background:#087f85"></i>正弦叠加算出的弦（当前时刻）</span></div>
+  <div class="ctrl">
+    <label>使用的正弦项数 N = <input type="range" id="N" min="1" max="100" value="15"> <b id="Nv"></b></label>
+    <button id="play" class="pri">▶ 松手，让它振动</button>
+    <button id="reset">回到 t = 0</button>
+    <span style="color:var(--muted);font-size:14px">t = <b id="tv" class="mono">0.00</b></span>
+  </div>
+  <div class="stats">
+    <div class="stat">t = 0 时的最大偏差<b id="err">–</b>叠加结果与你画的形状相差多少</div>
+    <div class="stat">最高点 / 你画的最高点<b id="ovs">–</b>大于 1 说明叠加"冲过了头"</div>
+    <div class="stat">系数衰减斜率<b id="slope">–</b>|b<sub>n</sub>| ≈ C / n<sup>k</sup> 中的 k</div>
+  </div>
+</div>
+
+<div class="card">
+  <span class="kicker">② 每个正弦分到多少：|b<sub>n</sub>|（对数坐标）</span>
+  <canvas id="bc" width="960" height="220" aria-label="傅里叶系数柱状图"></canvas>
+  <div class="legend"><span><i style="background:#17365b"></i>|b<sub>n</sub>|</span><span><i style="background:#bd641d"></i>参考线 1/n</span><span><i style="background:#6a4c93"></i>参考线 1/n²</span></div>
+  <div class="callout">🧠 <b>思维实验</b>：如果你画的形状只能算"两个式子拼起来"，那么右边这一串正弦加起来的<b>一个</b>式子，算不算它的式子？欧拉和达朗贝尔会怎么回答？</div>
+</div>
+</main>
+
+<section class="observe" aria-label="观察任务">
+  <div class="box">
+    <h2>🔍 必须观察的关系</h2>
+    <div>① 弦振动时，你画的<b>拐角不会被抹平</b>，只会分成两半向两端跑：物理允许"不是一个式子"的形状。② 光滑的正弦能拼出拐角：拐角处系数按 <b>1/n²</b> 衰减，有<b>跳跃</b>时只按 <b>1/n</b> 衰减，并且跳跃旁边总有一个约 <b>9%</b> 的尖角，N 再大也不消失（吉布斯现象）。</div>
+    <div class="q"><span class="qid">1-1-G1</span><b>观察题</b>：分别选"正中拨弦"和"方波"，把 N 从 5 调到 100。两种情形下"最大偏差"各自怎样变化？哪一种的偏差降不到 0？用系数衰减斜率解释原因。</div>
+    <div class="q"><span class="qid">1-1-G2</span><b>观察题</b>：自己画一个带尖角的形状，按 ▶ 振动。半个周期（t = π）时弦是什么形状？它和初始形状有什么关系？</div>
+  </div>
+</section>
+
+<script>
+const $=id=>document.getElementById(id);
+const M=480, PI=Math.PI, xs=Array.from({length:M+1},(_,i)=>i*PI/M);
+let f=new Float64Array(M+1), b=[], t=0, playing=false, last=null;
+const presets={
+  pluck:x=>x<=PI/2?2*x/PI:2*(PI-x)/PI,
+  two:x=>{const a=PI/3,c=2*PI/3;if(x<=a)return 0.75*x/a;if(x<=c)return 0.75-1.25*(x-a)/(c-a);return -0.5+0.5*(x-c)/(PI-c)},
+  sine:x=>Math.sin(x),
+  square:x=>x>PI/4&&x<3*PI/4?0.8:0,
+  clear:x=>0
+};
+function load(p){for(let i=0;i<=M;i++)f[i]=presets[p](xs[i]);f[0]=f[M]=0;compute()}
+function coeffs(){const out=[];for(let n=1;n<=100;n++){let s=0;for(let i=0;i<=M;i++){const w=(i===0||i===M)?0.5:1;s+=w*f[i]*Math.sin(n*xs[i])}out.push(2/PI*s*PI/M)}return out}
+function u(x,tt,N){let s=0;for(let n=1;n<=N;n++)s+=b[n-1]*Math.sin(n*x)*Math.cos(n*tt);return s}
+function compute(){b=coeffs();t=0;stats();draw()}
+function stats(){const N=+$("N").value;let e=0,mx=0,fm=0;for(let i=0;i<=M;i++){const v=u(xs[i],0,N);e=Math.max(e,Math.abs(v-f[i]));if(Math.abs(v)>Math.abs(mx))mx=v;if(Math.abs(f[i])>Math.abs(fm))fm=f[i]}
+ $("err").textContent=e.toFixed(3);$("ovs").textContent=Math.abs(fm)>1e-6?(mx/fm).toFixed(3):"–";
+ // slope from odd-index or all nonzero coefficients between n=5..60
+ const pts=[];for(let n=5;n<=60;n++){const v=Math.abs(b[n-1]);if(v>1e-7)pts.push([Math.log(n),Math.log(v)])}
+ // fit upper envelope: keep local maxima to avoid zeros
+ const env=pts.filter((p,i)=>i===0||i===pts.length-1||(p[1]>=pts[i-1][1]-1e-9&&p[1]>=pts[i+1][1]-1e-9));
+ const P=env.length>3?env:pts;
+ if(P.length>3){const mx_=P.reduce((a,p)=>a+p[0],0)/P.length,my=P.reduce((a,p)=>a+p[1],0)/P.length;let num=0,den=0;for(const[x,y]of P){num+=(x-mx_)*(y-my);den+=(x-mx_)**2}$("slope").textContent=(-num/den).toFixed(2)}else $("slope").textContent="–"}
+const cv=$("cv"),cx=cv.getContext("2d"),bc=$("bc"),bx=bc.getContext("2d");
+const X=x=>30+x/PI*(cv.width-60), Y=v=>cv.height/2-v*(cv.height/2-30), Xi=px=>Math.min(PI,Math.max(0,(px-30)/(cv.width-60)*PI)), Yi=py=>(cv.height/2-py)/(cv.height/2-30);
+function draw(){const N=+$("N").value;$("Nv").textContent=N;$("tv").textContent=t.toFixed(2);
+ cx.clearRect(0,0,cv.width,cv.height);cx.strokeStyle="#e3eaee";cx.lineWidth=1;cx.beginPath();cx.moveTo(X(0),Y(0));cx.lineTo(X(PI),Y(0));cx.stroke();
+ cx.fillStyle="#5d7289";cx.font="14px sans-serif";cx.fillText("0",X(0)-4,Y(0)+20);cx.fillText("π",X(PI)-4,Y(0)+20);
+ cx.fillStyle="#17365b";cx.beginPath();cx.arc(X(0),Y(0),6,0,7);cx.arc(X(PI),Y(0),6,0,7);cx.fill();
+ cx.strokeStyle="#cbd5e1";cx.lineWidth=7;cx.lineJoin="round";cx.beginPath();for(let i=0;i<=M;i++){const p=[X(xs[i]),Y(f[i])];i?cx.lineTo(...p):cx.moveTo(...p)}cx.stroke();
+ cx.strokeStyle="#087f85";cx.lineWidth=3;cx.beginPath();for(let i=0;i<=M;i++){const p=[X(xs[i]),Y(u(xs[i],t,N))];i?cx.lineTo(...p):cx.moveTo(...p)}cx.stroke();
+ // coefficient chart
+ bx.clearRect(0,0,bc.width,bc.height);const L=60,R=bc.width-20,T=15,B=bc.height-30,lo=-6,hi=0.5;
+ const bxX=n=>L+(n-0.5)/100*(R-L),bxY=v=>B-(Math.log10(v)-lo)/(hi-lo)*(B-T);
+ bx.fillStyle="#5d7289";bx.font="12px sans-serif";for(let e=-6;e<=0;e+=2){bx.fillText("1e"+e,8,bxY(10**e)+4);bx.strokeStyle="#eef3f5";bx.beginPath();bx.moveTo(L,bxY(10**e));bx.lineTo(R,bxY(10**e));bx.stroke()}
+ for(let n=1;n<=100;n++){const v=Math.abs(b[n-1]);if(v<1e-6)continue;bx.fillStyle=n<=N?"#17365b":"#c5d2dc";const w=Math.max(2,(R-L)/100-2);bx.fillRect(bxX(n)-w/2,bxY(v),w,B-bxY(v))}
+ const ref=(k,c,col)=>{bx.strokeStyle=col;bx.lineWidth=2;bx.setLineDash([5,4]);bx.beginPath();for(let n=1;n<=100;n++){const p=[bxX(n),bxY(c/n**k)];n>1?bx.lineTo(...p):bx.moveTo(...p)}bx.stroke();bx.setLineDash([])};
+ const b1=Math.max(...b.slice(0,3).map(Math.abs),1e-3);ref(1,b1,"#bd641d");ref(2,b1,"#6a4c93");
+ bx.fillStyle="#5d7289";bx.fillText("n = 1",L-10,B+18);bx.fillText("n = 100",R-50,B+18);bx.strokeStyle="#5d7289";bx.beginPath();bx.moveTo(L,B);bx.lineTo(R,B);bx.stroke();
+}
+// drawing
+let drawing=false,prev=null;
+function pos(e){const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*cv.width/r.width,(e.clientY-r.top)*cv.height/r.height]}
+function paint(p){const i=Math.round(Xi(p[0])/PI*M),v=Math.max(-1,Math.min(1,Yi(p[1])));
+ if(prev){const[j,w]=prev;const a=Math.min(i,j),c=Math.max(i,j);for(let k=a;k<=c;k++){const s=c===a?1:(k-j)/(i-j);f[k]=w+(v-w)*(isFinite(s)?s:1)}}else f[i]=v;prev=[i,v];f[0]=f[M]=0}
+cv.addEventListener("pointerdown",e=>{drawing=true;playing=false;$("play").textContent="▶ 松手，让它振动";t=0;prev=null;cv.setPointerCapture(e.pointerId);paint(pos(e));setPressed(null);draw()});
+cv.addEventListener("pointermove",e=>{if(!drawing)return;paint(pos(e));cx.clearRect(0,0,cv.width,cv.height);draw()});
+const endDraw=()=>{if(drawing){drawing=false;prev=null;compute()}};
+["pointerup","pointercancel","lostpointercapture"].forEach(ev=>cv.addEventListener(ev,endDraw));window.addEventListener("pointerup",endDraw);window.addEventListener("mouseup",endDraw);
+function setPressed(p){document.querySelectorAll("[data-p]").forEach(x=>x.setAttribute("aria-pressed",x.dataset.p===p))}
+document.querySelectorAll("[data-p]").forEach(btn=>btn.onclick=()=>{setPressed(btn.dataset.p);playing=false;$("play").textContent="▶ 松手，让它振动";load(btn.dataset.p)});
+$("N").oninput=()=>{stats();draw()};
+$("reset").onclick=()=>{t=0;draw()};
+$("play").onclick=()=>{playing=!playing;$("play").textContent=playing?"⏸ 暂停":"▶ 继续振动";last=null;if(playing)requestAnimationFrame(step)};
+function step(ts){if(!playing)return;if(last!==null)t=(t+(ts-last)/1000*0.8)%(2*PI);last=ts;draw();requestAnimationFrame(step)}
+load("pluck");
+</script>
+</body>
+</html>

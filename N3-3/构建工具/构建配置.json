@@ -1,0 +1,154 @@
+{
+  "mode": "sources",
+  "cells": [
+    {
+      "id": "opening",
+      "cell_type": "markdown",
+      "path": "源稿/00-opening.md"
+    },
+    {
+      "id": "prepare",
+      "cell_type": "code",
+      "path": "源稿/01-prepare.py",
+      "metadata": {
+        "jupyter": {
+          "source_hidden": true
+        }
+      }
+    },
+    {
+      "id": "newton",
+      "cell_type": "markdown",
+      "path": "源稿/10-newton.md"
+    },
+    {
+      "id": "N01",
+      "cell_type": "code",
+      "path": "源稿/11-N01.py"
+    },
+    {
+      "id": "newton-after",
+      "cell_type": "markdown",
+      "path": "源稿/12-newton-after.md"
+    },
+    {
+      "id": "taylor",
+      "cell_type": "markdown",
+      "path": "源稿/20-taylor.md"
+    },
+    {
+      "id": "N02",
+      "cell_type": "code",
+      "path": "源稿/21-N02.py"
+    },
+    {
+      "id": "taylor-after",
+      "cell_type": "markdown",
+      "path": "源稿/22-taylor-after.md"
+    },
+    {
+      "id": "remainder",
+      "cell_type": "markdown",
+      "path": "源稿/30-remainder.md"
+    },
+    {
+      "id": "N03",
+      "cell_type": "code",
+      "path": "源稿/31-N03.py"
+    },
+    {
+      "id": "remainder-after",
+      "cell_type": "markdown",
+      "path": "源稿/32-remainder-after.md"
+    },
+    {
+      "id": "accuracy",
+      "cell_type": "markdown",
+      "path": "源稿/40-accuracy.md"
+    },
+    {
+      "id": "N04",
+      "cell_type": "code",
+      "path": "源稿/41-N04.py"
+    },
+    {
+      "id": "accuracy-after",
+      "cell_type": "markdown",
+      "path": "源稿/42-accuracy-after.md"
+    },
+    {
+      "id": "peano",
+      "cell_type": "markdown",
+      "path": "源稿/50-peano.md"
+    },
+    {
+      "id": "N05",
+      "cell_type": "code",
+      "path": "源稿/51-N05.py"
+    },
+    {
+      "id": "peano-after",
+      "cell_type": "markdown",
+      "path": "源稿/52-peano-after.md"
+    },
+    {
+      "id": "flat",
+      "cell_type": "markdown",
+      "path": "源稿/60-flat.md"
+    },
+    {
+      "id": "N06",
+      "cell_type": "code",
+      "path": "源稿/61-N06.py"
+    },
+    {
+      "id": "flat-after",
+      "cell_type": "markdown",
+      "path": "源稿/62-flat-after.md"
+    },
+    {
+      "id": "completion",
+      "cell_type": "code",
+      "path": "源稿/70-completion.py"
+    },
+    {
+      "id": "frontier",
+      "cell_type": "markdown",
+      "path": "源稿/80-frontier.md"
+    },
+    {
+      "id": "P1",
+      "cell_type": "markdown",
+      "path": "源稿/81-P1.md"
+    },
+    {
+      "id": "P2",
+      "cell_type": "markdown",
+      "path": "源稿/82-P2.md"
+    },
+    {
+      "id": "P3",
+      "cell_type": "markdown",
+      "path": "源稿/83-P3.md"
+    },
+    {
+      "id": "references",
+      "cell_type": "markdown",
+      "path": "源稿/90-references.md"
+    }
+  ],
+  "metadata": {
+    "kernelspec": {
+      "display_name": "Python 3",
+      "language": "python",
+      "name": "python3"
+    },
+    "language_info": {
+      "name": "python",
+      "version": "3.12"
+    },
+    "unit": "N3-3",
+    "revision": "2026-12-04",
+    "title": "泰勒与多项式近似"
+  }
+}

@@ -1,0 +1,4 @@
+MathJax 3.2.2，Apache License 2.0。文件来自官方npm分发的固定版本，经jsDelivr CDN下载。
+https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js
+https://cdn.jsdelivr.net/npm/mathjax@3.2.2/LICENSE
+核查2026-12-03。本地SVG渲染无需外部字体或远程脚本。

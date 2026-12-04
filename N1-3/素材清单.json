@@ -139,37 +139,37 @@
       "id": "F05",
       "type": "image",
       "required": true,
-      "status": "verified",
+      "status": "produced",
       "storage": "url",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F05.png",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F05.png",
       "cell_id": "modern-definition",
       "problem_ids": [],
-      "purpose": "输出误差横带与输入范围竖带，中心点排除",
+      "purpose": "给定误差要求后选半径，区分中心函数值与极限判断",
       "origin": "self-drawn",
       "checks": {
         "functional": true,
-        "frontend": true
+        "frontend": false
       },
-      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F05.png"
+      "evidence": "制作材料/证据/GitHub_润色版_前端核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F05.png"
     },
     {
       "id": "F06",
       "type": "image",
       "required": true,
-      "status": "verified",
+      "status": "produced",
       "storage": "url",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F06.png",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F06.png",
       "cell_id": "small",
       "problem_ids": [],
       "purpose": "同一个平方函数，在0附近与2附近比较",
       "origin": "self-drawn",
       "checks": {
         "functional": true,
-        "frontend": true
+        "frontend": false
       },
-      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F06.png"
+      "evidence": "制作材料/证据/GitHub_润色版_前端核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F06.png"
     },
     {
       "id": "F07",
@@ -193,19 +193,19 @@
       "id": "F07-wave",
       "type": "image",
       "required": true,
-      "status": "verified",
+      "status": "produced",
       "storage": "url",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F07-wave.png",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F07-wave.png",
       "cell_id": "x07-task",
       "problem_ids": [],
-      "purpose": "图上的大值能保证以后全部大吗？",
+      "purpose": "用正负门槛带表达绝对值要求，有限图形与一般构造分开",
       "origin": "self-drawn",
       "checks": {
         "functional": true,
-        "frontend": true
+        "frontend": false
       },
-      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F07-wave.png"
+      "evidence": "制作材料/证据/GitHub_润色版_前端核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F07-wave.png"
     },
     {
       "id": "F08",
@@ -247,18 +247,18 @@
       "id": "F-app",
       "type": "image",
       "required": true,
-      "status": "verified",
+      "status": "produced",
       "storage": "url",
       "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F-app.png",
-      "cell_id": "application",
+      "cell_id": "application-help",
       "problem_ids": [],
-      "purpose": "用误差要求检验中心与边界步长",
+      "purpose": "折叠完整解答中的全部合格步长图",
       "origin": "self-drawn",
       "checks": {
         "functional": true,
-        "frontend": true
+        "frontend": false
       },
-      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "evidence": "制作材料/证据/GitHub_润色版_前端核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F-app.png"
     },
     {
@@ -283,20 +283,20 @@
       "id": "F-genealogy",
       "type": "image",
       "required": true,
-      "status": "verified",
+      "status": "produced",
       "storage": "url",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F-genealogy.png",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F-genealogy.png",
       "cell_id": "robinson",
       "problem_ids": [],
       "purpose": "回看每种方法回应的具体问题",
       "origin": "self-drawn",
       "checks": {
         "functional": true,
-        "frontend": true
+        "frontend": false
       },
-      "evidence": "制作材料/证据/素材与前端核验.json；问题图总览.png；运行图总览.png",
+      "evidence": "制作材料/证据/GitHub_润色版_前端核验.json",
       "role": "genealogy",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F-genealogy.png"
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F-genealogy.png"
     },
     {
       "id": "FP1",
@@ -628,6 +628,27 @@
       },
       "evidence": "制作材料/证据/润色格式_前端核验.json；规范格式_题首图总览.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/FE8-context.png"
+    },
+    {
+      "id": "F-app-context",
+      "type": "image",
+      "required": true,
+      "status": "produced",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F-app-context.png",
+      "cell_id": "application",
+      "problem_ids": [
+        "N1-3-A1",
+        "1-3-J1"
+      ],
+      "purpose": "按数值比例列出三个待判断步长，不先标出答案",
+      "origin": "self-drawn",
+      "checks": {
+        "functional": true,
+        "frontend": false
+      },
+      "evidence": "制作材料/证据/GitHub_润色版_前端核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F-app-context.png"
     }
   ],
   "learning_design": {
@@ -925,7 +946,7 @@
       "cell_id": "modern-definition",
       "position": 2,
       "image_id": "F05",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F05.png",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F05.png",
       "explains": "输出误差横带与输入范围竖带，中心点排除"
     },
     {
@@ -939,7 +960,7 @@
       "cell_id": "x05-task",
       "position": 1,
       "image_id": "F05",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F05.png",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F05.png",
       "explains": "怎样保证范围内全部输入合格？"
     },
     {
@@ -953,14 +974,14 @@
       "cell_id": "small",
       "position": 2,
       "image_id": "F06",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F06.png",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F06.png",
       "explains": "同一个平方函数，在0附近与2附近比较"
     },
     {
       "cell_id": "x06-task",
       "position": 1,
       "image_id": "F06",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F06.png",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F06.png",
       "explains": "缩小视窗就能让一切看起来趋零吗？"
     },
     {
@@ -995,7 +1016,7 @@
       "cell_id": "x07-task",
       "position": 1,
       "image_id": "F07-wave",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F07-wave.png",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F07-wave.png",
       "explains": "图上的大值能保证以后全部大吗？"
     },
     {
@@ -1029,9 +1050,9 @@
     {
       "cell_id": "application",
       "position": 1,
-      "image_id": "F-app",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F-app.png",
-      "explains": "用误差要求检验中心与边界步长"
+      "image_id": "F-app-context",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F-app-context.png",
+      "explains": "给定误差要求和待判断步长，不给出范围答案"
     },
     {
       "cell_id": "robinson",
@@ -1044,7 +1065,7 @@
       "cell_id": "robinson",
       "position": 2,
       "image_id": "F-genealogy",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-3/%E5%9B%BE%E7%A4%BA/F-genealogy.png",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/e6840126b34b363980a9fbd86af50a1f80ae6952/N1-3/%E5%9B%BE%E7%A4%BA/F-genealogy.png",
       "explains": "回看每种方法回应的具体问题"
     },
     {
@@ -1211,7 +1232,8 @@
     "repository": "https://github.com/chengqian212/xin-gaoshu-yuanliu",
     "branch": "main",
     "unit_path": "N1-3",
-    "resource_links": "图片/视频为GitHub Raw，HTML和公式库为GitHub Pages；计算输出保留Notebook原生内嵌图",
-    "production_evidence": "制作材料中的历史核验文件保留本地，不上传。发布访问实测另记于本地唯一单元记录。"
+    "resource_links": "图片/视频使用GitHub Raw；本轮五张更新图片固定素材提交；阅读页、交互页和公式库使用GitHub Pages；计算图保留Notebook原生输出。",
+    "production_evidence": "制作材料中的历史核验文件保留本地，不上传。发布访问实测另记于本地唯一单元记录。",
+    "asset_commit": "e6840126b34b363980a9fbd86af50a1f80ae6952"
   }
 }

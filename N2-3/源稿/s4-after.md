@@ -12,6 +12,8 @@ $$x=\frac{3au^2}{1+u^3},\qquad y=\frac{3au}{1+u^3}.$$
 
 ![切线方法的谱系](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-3/%E5%9B%BE%E7%A4%BA/F_%E8%B0%B1%E7%B3%BB.png)
 
+<video controls preload="metadata" width="720" style="max-width:100%" src="https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-3/%E8%A7%86%E9%A2%91/V2-3a.mp4"></video>
+
 看[方向变化短片](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-3/%E8%A7%86%E9%A2%91/V2-3a.mp4)时，在竖直点暂停，比较两个坐标的变化。随后看两套参数怎样分别走向原点。短片中的 $a=1$，各坐标轴采用相同尺度。
 
 <details><summary>提示 1 · 方向</summary>

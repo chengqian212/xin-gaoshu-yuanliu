@@ -1,0 +1,409 @@
+{
+  "unit": "N3-4_酒桶与极值",
+  "notebook": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N3-4/notebook/N3-4_%E9%85%92%E6%A1%B6%E4%B8%8E%E6%9E%81%E5%80%BC.ipynb",
+  "resources": [
+    {
+      "id": "F3-4-1",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-4/%E5%9B%BE%E7%A4%BA/F3-4-1.png",
+      "cell_id": "s1",
+      "status": "produced"
+    },
+    {
+      "id": "F3-4-2",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-4/%E5%9B%BE%E7%A4%BA/F3-4-2.png",
+      "cell_id": "s2",
+      "status": "produced"
+    },
+    {
+      "id": "F3-4-3",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-4/%E5%9B%BE%E7%A4%BA/F3-4-3.png",
+      "cell_id": "s3",
+      "status": "produced"
+    },
+    {
+      "id": "F3-4-4",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-4/%E5%9B%BE%E7%A4%BA/F3-4-4.png",
+      "cell_id": "s4",
+      "status": "produced"
+    },
+    {
+      "id": "F3-4-5",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-4/%E5%9B%BE%E7%A4%BA/F3-4-5.png",
+      "cell_id": "s5",
+      "status": "produced"
+    },
+    {
+      "id": "F3-4-6",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-4/%E5%9B%BE%E7%A4%BA/F3-4-6.png",
+      "cell_id": "s6",
+      "status": "produced"
+    },
+    {
+      "id": "F3-4-7",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-4/%E5%9B%BE%E7%A4%BA/F3-4-7.png",
+      "cell_id": "s7",
+      "status": "produced"
+    },
+    {
+      "id": "F3-4-P1",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-4/%E5%9B%BE%E7%A4%BA/F3-4-P1.png",
+      "cell_id": "p1",
+      "status": "produced"
+    },
+    {
+      "id": "F3-4-P2",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-4/%E5%9B%BE%E7%A4%BA/F3-4-P2.png",
+      "cell_id": "p2",
+      "status": "produced"
+    },
+    {
+      "id": "F3-4-P3",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-4/%E5%9B%BE%E7%A4%BA/F3-4-P3.png",
+      "cell_id": "p3",
+      "status": "produced"
+    },
+    {
+      "id": "F3-4-genealogy",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-4/%E5%9B%BE%E7%A4%BA/F3-4-genealogy.png",
+      "cell_id": "return",
+      "role": "genealogy",
+      "status": "produced"
+    },
+    {
+      "id": "H3-4a",
+      "type": "interactive",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-4/%E4%BA%A4%E4%BA%92/H3-4a.html",
+      "cell_id": "s1",
+      "role": "entry_model",
+      "status": "produced"
+    },
+    {
+      "id": "H3-4b",
+      "type": "interactive",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-4/%E4%BA%A4%E4%BA%92/H3-4b.html",
+      "cell_id": "s5",
+      "role": "deep_model",
+      "status": "produced"
+    },
+    {
+      "id": "H3-4c",
+      "type": "interactive",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-4/%E4%BA%A4%E4%BA%92/H3-4c.html",
+      "cell_id": "s6",
+      "role": "deep_model",
+      "status": "produced"
+    },
+    {
+      "id": "V3-4a",
+      "type": "video",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-4/%E8%A7%86%E9%A2%91/V3-4a.mp4",
+      "cell_id": "a4",
+      "status": "produced"
+    },
+    {
+      "id": "F3-4-Y3",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-4/%E5%9B%BE%E7%A4%BA/F3-4-Y3.png",
+      "cell_id": "s6",
+      "status": "produced"
+    }
+  ],
+  "requirements": {
+    "video_count": 1
+  },
+  "components": {
+    "opening": [
+      "opening",
+      "s1"
+    ],
+    "story": [
+      "s1",
+      "s3"
+    ],
+    "thought_experiment": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
+    ],
+    "prediction": [
+      "s1",
+      "s5",
+      "s6"
+    ],
+    "core_calculation": [
+      "s2",
+      "s5"
+    ],
+    "loophole": [
+      "s4"
+    ],
+    "modern_comparison": [
+      "a2",
+      "a4",
+      "a5",
+      "a6",
+      "a7"
+    ],
+    "explanation": [
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6",
+      "a7"
+    ],
+    "completion": [
+      "completion",
+      "summary"
+    ],
+    "frontier_cards": [
+      "p1",
+      "p2",
+      "p3"
+    ]
+  },
+  "learning_design": {
+    "experiments": [
+      {
+        "id": "N3-4-1",
+        "task_cells": [
+          "s1"
+        ],
+        "code_cells": [
+          "e01"
+        ],
+        "after_cells": [
+          "a1"
+        ]
+      },
+      {
+        "id": "N3-4-2",
+        "task_cells": [
+          "s2"
+        ],
+        "code_cells": [
+          "e02"
+        ],
+        "after_cells": [
+          "a2"
+        ]
+      },
+      {
+        "id": "N3-4-3",
+        "task_cells": [
+          "s3"
+        ],
+        "code_cells": [
+          "e03"
+        ],
+        "after_cells": [
+          "a3"
+        ]
+      },
+      {
+        "id": "N3-4-4",
+        "task_cells": [
+          "s4"
+        ],
+        "code_cells": [
+          "e04"
+        ],
+        "after_cells": [
+          "a4"
+        ]
+      },
+      {
+        "id": "N3-4-5",
+        "task_cells": [
+          "s5"
+        ],
+        "code_cells": [
+          "e05"
+        ],
+        "after_cells": [
+          "a5"
+        ]
+      },
+      {
+        "id": "N3-4-6",
+        "task_cells": [
+          "s6"
+        ],
+        "code_cells": [
+          "e06"
+        ],
+        "after_cells": [
+          "a6"
+        ]
+      },
+      {
+        "id": "N3-4-7",
+        "task_cells": [
+          "s7"
+        ],
+        "code_cells": [
+          "e07"
+        ],
+        "after_cells": [
+          "a7"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "id": "part1",
+        "cell_ids": [
+          "s1",
+          "a1",
+          "opening"
+        ],
+        "experiment_ids": [
+          "N3-4-1"
+        ]
+      },
+      {
+        "id": "part2",
+        "cell_ids": [
+          "s2",
+          "a2"
+        ],
+        "experiment_ids": [
+          "N3-4-2"
+        ]
+      },
+      {
+        "id": "part3",
+        "cell_ids": [
+          "s3",
+          "a3"
+        ],
+        "experiment_ids": [
+          "N3-4-3"
+        ]
+      },
+      {
+        "id": "part4",
+        "cell_ids": [
+          "s4",
+          "a4"
+        ],
+        "experiment_ids": [
+          "N3-4-4"
+        ]
+      },
+      {
+        "id": "part5",
+        "cell_ids": [
+          "s5",
+          "a5"
+        ],
+        "experiment_ids": [
+          "N3-4-5"
+        ]
+      },
+      {
+        "id": "part6",
+        "cell_ids": [
+          "s6",
+          "a6"
+        ],
+        "experiment_ids": [
+          "N3-4-6"
+        ]
+      },
+      {
+        "id": "part7",
+        "cell_ids": [
+          "s7",
+          "a7"
+        ],
+        "experiment_ids": [
+          "N3-4-7"
+        ]
+      }
+    ]
+  },
+  "task_overrides": {
+    "code_count": "用户2026-12-04要求每个原稿部分只留一个关键代码实验；保留原稿七部分，正文共七实验，不沿用项目默认9至11个。"
+  },
+  "opening_images": {
+    "s1": [
+      "F3-4-1"
+    ],
+    "s2": [
+      "F3-4-2"
+    ],
+    "s3": [
+      "F3-4-3"
+    ],
+    "s4": [
+      "F3-4-4"
+    ],
+    "s5": [
+      "F3-4-5"
+    ],
+    "s6": [
+      "F3-4-6"
+    ],
+    "s7": [
+      "F3-4-7"
+    ],
+    "p1": [
+      "F3-4-P1"
+    ],
+    "p2": [
+      "F3-4-P2"
+    ],
+    "p3": [
+      "F3-4-P3"
+    ],
+    "3-4-Y1": [
+      "F3-4-1"
+    ],
+    "3-4-Y2": [
+      "F3-4-5"
+    ],
+    "3-4-Y3": [
+      "F3-4-Y3"
+    ]
+  },
+  "publication": {
+    "repository": "https://github.com/chengqian212/xin-gaoshu-yuanliu",
+    "branch": "main",
+    "unit_path": "N3-4",
+    "reader": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-4/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html",
+    "asset_links": "GitHub Raw images; GitHub Pages interactive pages and video"
+  }
+}

@@ -7,6 +7,6 @@
 - [使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N2-1/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
 - [问题索引](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E9%97%AE%E9%A2%98%E8%BD%A8%E9%81%93/problems.json)
 - 交互实验：[割线怎样靠近切线](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-1/%E4%BA%A4%E4%BA%92/I2-1b.html) · [同时接上高度与方向](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-1/%E4%BA%A4%E4%BA%92/G2-1a.html)
-- [观看40秒视频](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E8%A7%86%E9%A2%91/V2-1a.mp4)
+- [观看40秒视频](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-1/%E8%A7%86%E9%A2%91/V2-1a.mp4)
 
 正文有7个代码实验、7个思维实验、2道交互预测题及3张前沿问题卡。素材使用GitHub Raw与GitHub Pages链接，访问时需要联网；计算代码与已有输出保留，可下载Notebook后运行。

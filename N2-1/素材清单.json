@@ -211,7 +211,7 @@
     {
       "id": "V2-1a",
       "type": "video",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E8%A7%86%E9%A2%91/V2-1a.mp4",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-1/%E8%A7%86%E9%A2%91/V2-1a.mp4",
       "cell_id": "fermat",
       "storage": "url",
       "status": "verified",
@@ -777,7 +777,7 @@
     "unit_path": "N2-1",
     "reading_url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-1/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html",
     "notebook_url": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N2-1/notebook/N2-1_%E7%9E%AC%E6%97%B6%E9%80%9F%E5%BA%A6%E7%9A%84%E6%82%96%E8%AE%BA.ipynb",
-    "resource_mode": "图片与视频使用GitHub Raw；交互及依赖使用GitHub Pages；附带文件供编辑与重制。",
+    "resource_mode": "图片使用GitHub Raw；视频、交互及依赖使用GitHub Pages；附带文件供编辑与重制。",
     "assets_commit": "08a7e439861828350bfa9978067e0ef3bf99f0e6"
   }
 }

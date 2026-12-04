@@ -1,0 +1,783 @@
+{
+  "notebook": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N2-1/notebook/N2-1_%E7%9E%AC%E6%97%B6%E9%80%9F%E5%BA%A6%E7%9A%84%E6%82%96%E8%AE%BA.ipynb",
+  "resources": [
+    {
+      "id": "F01",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/F01.png",
+      "cell_id": "opening",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "purpose": "照片与运动",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/F01.png"
+    },
+    {
+      "id": "F02",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/F02.png",
+      "cell_id": "galileo",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "purpose": "平均与瞬时速度",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/F02.png"
+    },
+    {
+      "id": "F03",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/F03.png",
+      "cell_id": "tangent",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "purpose": "割线切线与邻近比较",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/F03.png"
+    },
+    {
+      "id": "F04",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/F04.png",
+      "cell_id": "definition",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "purpose": "导数与导函数",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/F04.png"
+    },
+    {
+      "id": "F05",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/F05.png",
+      "cell_id": "sides",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "purpose": "左右与有限条件",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/F05.png"
+    },
+    {
+      "id": "F06",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/F06.png",
+      "cell_id": "continuity",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "purpose": "连续与拼接",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/F06.png"
+    },
+    {
+      "id": "F07",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/F07.png",
+      "cell_id": "return",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "purpose": "回到飞矢",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/F07.png"
+    },
+    {
+      "id": "P01",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/P01.png",
+      "cell_id": "frontier-P1",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "purpose": "前沿问题卡配图",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/P01.png"
+    },
+    {
+      "id": "P02",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/P02.png",
+      "cell_id": "frontier-P2",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "purpose": "前沿问题卡配图",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/P02.png"
+    },
+    {
+      "id": "P03",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/P03.png",
+      "cell_id": "frontier-P3",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "purpose": "前沿问题卡配图",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/P03.png"
+    },
+    {
+      "id": "F2-1谱系",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/F2-1%E8%B0%B1%E7%B3%BB.png",
+      "cell_id": "genealogy",
+      "role": "genealogy",
+      "storage": "url",
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/F2-1谱系.png"
+    },
+    {
+      "id": "I2-1b",
+      "type": "interactive",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-1/%E4%BA%A4%E4%BA%92/I2-1b.html",
+      "cell_id": "tangent",
+      "role": "entry_model",
+      "storage": "url",
+      "status": "verified",
+      "purpose": "连续拖动观察两侧割线",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 本轮浏览器实测默认、显示数值、指定变参和重置；与预测题和核心计算对应。",
+      "local_path": "交互/I2-1b.html"
+    },
+    {
+      "id": "G2-1a",
+      "type": "interactive",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-1/%E4%BA%A4%E4%BA%92/G2-1a.html",
+      "cell_id": "continuity",
+      "role": "deep_model",
+      "storage": "url",
+      "status": "verified",
+      "purpose": "分开操作拼接高度和方向",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 本轮浏览器实测默认、显示数值、指定变参和重置；与预测题和核心计算对应。",
+      "local_path": "交互/G2-1a.html"
+    },
+    {
+      "id": "V2-1a",
+      "type": "video",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E8%A7%86%E9%A2%91/V2-1a.mp4",
+      "cell_id": "fermat",
+      "storage": "url",
+      "status": "verified",
+      "purpose": "两个增量一起缩小的动态过程",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 浏览器经Notebook链接打开，40秒视频实际载入播放；文件与既有成品相同。",
+      "local_path": "视频/V2-1a.mp4"
+    },
+    {
+      "id": "P01a",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/P01a.png",
+      "cell_id": "frontier-P1",
+      "problem_ids": [
+        "2-1-P1"
+      ],
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "purpose": "比较两条计算路径",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/P01a.png"
+    },
+    {
+      "id": "P01b",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/P01b.png",
+      "cell_id": "frontier-P1",
+      "problem_ids": [
+        "2-1-P1"
+      ],
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "purpose": "改变h存储精度",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/P01b.png"
+    },
+    {
+      "id": "P02a",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/P02a.png",
+      "cell_id": "frontier-P2",
+      "problem_ids": [
+        "2-1-P2"
+      ],
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "purpose": "两次有界读数误差",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/P02a.png"
+    },
+    {
+      "id": "P02b",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/P02b.png",
+      "cell_id": "frontier-P2",
+      "problem_ids": [
+        "2-1-P2"
+      ],
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "purpose": "反转误差方向",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/P02b.png"
+    },
+    {
+      "id": "P03a",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/P03a.png",
+      "cell_id": "frontier-P3",
+      "problem_ids": [
+        "2-1-P3"
+      ],
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "purpose": "固定点差商与高度",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/P03a.png"
+    },
+    {
+      "id": "P03b",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/P03b.png",
+      "cell_id": "frontier-P3",
+      "problem_ids": [
+        "2-1-P3"
+      ],
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "purpose": "固定观察点和移动观察点",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/P03b.png"
+    },
+    {
+      "id": "Y01",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/Y01.png",
+      "cell_id": "tangent",
+      "problem_ids": [
+        "2-1-Y1"
+      ],
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "purpose": "预测题的条件图，不标预测答案",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/Y01.png"
+    },
+    {
+      "id": "Y02",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N2-1/%E5%9B%BE%E7%A4%BA/Y02.png",
+      "cell_id": "continuity",
+      "problem_ids": [
+        "2-1-Y2"
+      ],
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "purpose": "预测题的条件图，不标预测答案",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "2026-12-04 PNG及图中对象核对；本轮HTML阅读预览全部图片加载，新修订题图无裁切或答案提前揭晓。",
+      "local_path": "图示/Y02.png"
+    }
+  ],
+  "components": {
+    "opening": [
+      "opening"
+    ],
+    "story": [
+      "galileo",
+      "fermat"
+    ],
+    "thought_experiment": [
+      "opening",
+      "galileo",
+      "tangent",
+      "definition",
+      "sides",
+      "continuity",
+      "return"
+    ],
+    "prediction": [
+      "tangent",
+      "continuity"
+    ],
+    "core_calculation": [
+      "C1-task",
+      "C2-task",
+      "C3-task"
+    ],
+    "loophole": [
+      "C2-task"
+    ],
+    "modern_comparison": [
+      "definition",
+      "sides",
+      "continuity"
+    ],
+    "explanation": [
+      "J1-task",
+      "J1-explain"
+    ],
+    "completion": [
+      "J1-code",
+      "closing"
+    ],
+    "frontier_cards": [
+      "frontier-P1",
+      "frontier-P2",
+      "frontier-P3"
+    ]
+  },
+  "learning_design": {
+    "experiments": [
+      {
+        "id": "E1",
+        "task_cells": [
+          "opening",
+          "E1-task"
+        ],
+        "code_cells": [
+          "E1-code"
+        ]
+      },
+      {
+        "id": "C1",
+        "task_cells": [
+          "galileo",
+          "C1-task"
+        ],
+        "code_cells": [
+          "C1-code"
+        ]
+      },
+      {
+        "id": "C2",
+        "task_cells": [
+          "tangent",
+          "C2-task"
+        ],
+        "code_cells": [
+          "C2-code"
+        ]
+      },
+      {
+        "id": "E5",
+        "task_cells": [
+          "definition",
+          "E5-task"
+        ],
+        "code_cells": [
+          "E5-code"
+        ]
+      },
+      {
+        "id": "E6",
+        "task_cells": [
+          "sides",
+          "E6-task"
+        ],
+        "code_cells": [
+          "E6-code"
+        ]
+      },
+      {
+        "id": "C3",
+        "task_cells": [
+          "continuity",
+          "C3-task"
+        ],
+        "code_cells": [
+          "C3-code"
+        ]
+      },
+      {
+        "id": "J1",
+        "task_cells": [
+          "return",
+          "J1-task"
+        ],
+        "code_cells": [
+          "J1-code"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "id": "照片与运动",
+        "cell_ids": [
+          "opening",
+          "E1-task",
+          "E1-code",
+          "E1-explain"
+        ],
+        "experiment_ids": [
+          "E1"
+        ],
+        "opening_image_id": "F01"
+      },
+      {
+        "id": "平均与瞬时速度",
+        "cell_ids": [
+          "galileo",
+          "C1-task",
+          "C1-code",
+          "C1-explain",
+          "velocity-conclusion"
+        ],
+        "experiment_ids": [
+          "C1"
+        ],
+        "opening_image_id": "F02"
+      },
+      {
+        "id": "割线切线与邻近比较",
+        "cell_ids": [
+          "tangent",
+          "C2-task",
+          "C2-code",
+          "C2-explain",
+          "fermat"
+        ],
+        "experiment_ids": [
+          "C2"
+        ],
+        "opening_image_id": "F03"
+      },
+      {
+        "id": "导数与导函数",
+        "cell_ids": [
+          "definition",
+          "E5-task",
+          "E5-code",
+          "E5-explain"
+        ],
+        "experiment_ids": [
+          "E5"
+        ],
+        "opening_image_id": "F04"
+      },
+      {
+        "id": "左右与有限条件",
+        "cell_ids": [
+          "sides",
+          "E6-task",
+          "E6-code",
+          "E6-explain"
+        ],
+        "experiment_ids": [
+          "E6"
+        ],
+        "opening_image_id": "F05"
+      },
+      {
+        "id": "连续与拼接",
+        "cell_ids": [
+          "continuity",
+          "C3-task",
+          "C3-code",
+          "C3-explain"
+        ],
+        "experiment_ids": [
+          "C3"
+        ],
+        "opening_image_id": "F06"
+      },
+      {
+        "id": "回到飞矢",
+        "cell_ids": [
+          "return",
+          "J1-task",
+          "J1-code",
+          "J1-explain",
+          "closing"
+        ],
+        "experiment_ids": [
+          "J1"
+        ],
+        "opening_image_id": "F07"
+      }
+    ],
+    "frontier_reuse": {
+      "P1": [
+        "C1"
+      ],
+      "P2": [
+        "C1"
+      ],
+      "P3": [
+        "E6"
+      ]
+    },
+    "thought_experiments": [
+      {
+        "cell_id": "opening",
+        "problem_id": "2-1-E1",
+        "before_tools": true,
+        "after_background": true
+      },
+      {
+        "cell_id": "galileo",
+        "problem_id": "Q2-1-01",
+        "before_tools": true,
+        "after_background": true
+      },
+      {
+        "cell_id": "tangent",
+        "problem_id": "Q2-1-02",
+        "before_tools": true,
+        "after_background": true
+      },
+      {
+        "cell_id": "definition",
+        "problem_id": "2-1-E5",
+        "before_tools": true,
+        "after_background": true
+      },
+      {
+        "cell_id": "sides",
+        "problem_id": "2-1-E6",
+        "before_tools": true,
+        "after_background": true
+      },
+      {
+        "cell_id": "continuity",
+        "problem_id": "Q2-1-03",
+        "before_tools": true,
+        "after_background": true
+      },
+      {
+        "cell_id": "return",
+        "problem_id": "2-1-J1",
+        "before_tools": true,
+        "after_background": true
+      }
+    ],
+    "predictions": [
+      {
+        "problem_id": "2-1-Y1",
+        "cell_id": "tangent",
+        "html_id": "I2-1b",
+        "reference_cell_id": "C2-explain",
+        "image_id": "Y01"
+      },
+      {
+        "problem_id": "2-1-Y2",
+        "cell_id": "continuity",
+        "html_id": "G2-1a",
+        "reference_cell_id": "C3-explain",
+        "image_id": "Y02"
+      }
+    ],
+    "frontier_explorations": [
+      {
+        "problem_id": "2-1-P1",
+        "cell_id": "frontier-P1",
+        "reuse_code_cells": [
+          "C1-code"
+        ],
+        "step_image_ids": [
+          "P01a",
+          "P01b"
+        ]
+      },
+      {
+        "problem_id": "2-1-P2",
+        "cell_id": "frontier-P2",
+        "reuse_code_cells": [
+          "C1-code"
+        ],
+        "step_image_ids": [
+          "P02a",
+          "P02b"
+        ]
+      },
+      {
+        "problem_id": "2-1-P3",
+        "cell_id": "frontier-P3",
+        "reuse_code_cells": [
+          "E6-code"
+        ],
+        "step_image_ids": [
+          "P03a",
+          "P03b"
+        ]
+      }
+    ]
+  },
+  "requirements": {
+    "body_section_count": 7,
+    "body_experiment_count": 7,
+    "html_count": 2,
+    "video_count": 1,
+    "image_count": 19,
+    "count_basis": "按用户约定保留原稿7部分，每部分一个关键代码实验；前沿卡复用正文实验；思维实验在背景之后，题型格式保留既有稳定ID。",
+    "thought_experiment_count": 7,
+    "prediction_count": 2
+  },
+  "revision_date": "2026-12-04",
+  "frontier_sources": [
+    {
+      "id": "S-P1",
+      "author": "David Goldberg",
+      "title": "What Every Computer Scientist Should Know About Floating-Point Arithmetic",
+      "year": 1991,
+      "url": "https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html",
+      "location": "Rounding Error开头；Cancellation节平方差例子",
+      "supports": "有限表示、输入舍入、相近量相减与改写公式；不提供本卡最佳步长定理",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "S-P2",
+      "authors": "Floris van Breugel; J. Nathan Kutz; Bingni W. Brunton",
+      "title": "Numerical differentiation of noisy data: A unifying multi-objective optimization framework",
+      "year": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7899139/",
+      "location": "Introduction式(1)、图1及其后参数选择讨论；II节开头",
+      "supports": "噪声放大、平滑偏差与多目标参数选择；论文引言高斯噪声不同于课堂有界误差模型",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "S-P3",
+      "author": "Sholom Schechtman",
+      "title": "The gradient’s limit of a definable family of functions admits a variational stratification",
+      "version": "arXiv:2402.08272v4, 2026-02-15",
+      "url": "https://arxiv.org/html/2402.08272v4",
+      "status_url": "https://arxiv.org/abs/2402.08272",
+      "location": "Abstract；Introduction式(1)；Theorem1.1及其后说明",
+      "supports": "可定义函数族与联合函数值收敛下的斜率极限几何结果；arXiv条目标注被SIAM Journal on Optimization接受；不宣称任意平滑恢复经典导数",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "history_sources": [
+    {
+      "id": "H1",
+      "url": "https://plato.stanford.edu/entries/paradox-zeno/#Arr",
+      "location": "§3.3 The Arrow；开头的传述来源说明",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "H2",
+      "url": "https://galileoandeinstein.phys.virginia.edu/tns_draft/tns_160to243.html",
+      "location": "Naturally Accelerated Motion；Theorem II及Corollary I；斜面实验段",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "H3",
+      "url": "https://arxiv.org/html/1210.7750v1",
+      "location": "§4首个矩形面积问题；§4.1抛物线切线",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "H4",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/",
+      "location": "Newton 1666 fluxions；Leibniz段",
+      "checked_on": "2026-12-04"
+    }
+  ],
+  "notebook_file": "notebook/N2-1_瞬时速度的悖论.ipynb",
+  "publication": {
+    "repository": "https://github.com/chengqian212/xin-gaoshu-yuanliu",
+    "branch": "main",
+    "unit_path": "N2-1",
+    "reading_url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-1/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html",
+    "notebook_url": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N2-1/notebook/N2-1_%E7%9E%AC%E6%97%B6%E9%80%9F%E5%BA%A6%E7%9A%84%E6%82%96%E8%AE%BA.ipynb",
+    "resource_mode": "图片与视频使用GitHub Raw；交互及依赖使用GitHub Pages；附带文件供编辑与重制。",
+    "assets_commit": "08a7e439861828350bfa9978067e0ef3bf99f0e6"
+  }
+}

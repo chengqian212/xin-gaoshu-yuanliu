@@ -82,3 +82,10 @@
 - [Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N2-2/notebook/N2-2_%E8%AE%B0%E5%8F%B7%E7%9A%84%E5%8A%9B%E9%87%8F.ipynb)
 - [在线阅读](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-2/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
 - [完整单元与素材](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N2-2)
+
+## N2-1 · 瞬时速度的悖论
+
+- [阅读教材](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-1/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
+- [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N2-1/notebook/N2-1_%E7%9E%AC%E6%97%B6%E9%80%9F%E5%BA%A6%E7%9A%84%E6%82%96%E8%AE%BA.ipynb)
+- [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N2-1)
+- 交互实验：[割线怎样靠近切线](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-1/%E4%BA%A4%E4%BA%92/I2-1b.html) · [同时接上高度与方向](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-1/%E4%BA%A4%E4%BA%92/G2-1a.html)

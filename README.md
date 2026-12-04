@@ -82,3 +82,9 @@
 - [Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N2-2/notebook/N2-2_%E8%AE%B0%E5%8F%B7%E7%9A%84%E5%8A%9B%E9%87%8F.ipynb)
 - [在线阅读](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-2/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
 - [完整单元与素材](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N2-2)
+
+## N1-6 · 实数里的“洞”
+
+- [在线阅读](https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-6/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
+- [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-6/notebook/N1-6_%E5%AE%9E%E6%95%B0%E9%87%8C%E7%9A%84%E2%80%9C%E6%B4%9E%E2%80%9D.ipynb)
+- [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N1-6)

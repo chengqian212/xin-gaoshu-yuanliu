@@ -1,0 +1,841 @@
+{
+  "unit": "N1-6",
+  "version": "N1-6-story-before-thought-20261204",
+  "requirements": {
+    "video_count": 1
+  },
+  "resources": [
+    {
+      "id": "F-bisection",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-bisection.png",
+      "cell_ids": [
+        "bolzano",
+        "exp02-task",
+        "core-task"
+      ],
+      "status": "verified",
+      "role": "opening_image",
+      "cell_id": "bolzano",
+      "required": true,
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验.json（本轮发布访问实测）；原本地数学与素材证据保留。",
+      "problem_ids": [],
+      "local_path": "../图示/F-bisection.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-bisection.png"
+    },
+    {
+      "id": "F-cut",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-cut.png",
+      "cell_ids": [
+        "dedekind",
+        "q01"
+      ],
+      "status": "verified",
+      "role": "opening_image",
+      "cell_id": "dedekind",
+      "required": true,
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验.json（本轮发布访问实测）；原本地数学与素材证据保留。",
+      "problem_ids": [],
+      "local_path": "../图示/F-cut.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-cut.png"
+    },
+    {
+      "id": "F-extreme",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-extreme.png",
+      "cell_ids": [
+        "extreme",
+        "q04"
+      ],
+      "status": "verified",
+      "role": "opening_image",
+      "cell_id": "extreme",
+      "required": true,
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验.json（本轮发布访问实测）；原本地数学与素材证据保留。",
+      "problem_ids": [],
+      "local_path": "../图示/F-extreme.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-extreme.png"
+    },
+    {
+      "id": "F-genealogy",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-genealogy.png",
+      "cell_ids": [
+        "genealogy"
+      ],
+      "status": "verified",
+      "role": "genealogy",
+      "cell_id": "genealogy",
+      "required": true,
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验.json（本轮发布访问实测）；原本地数学与素材证据保留。",
+      "problem_ids": [],
+      "local_path": "../图示/F-genealogy.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-genealogy.png"
+    },
+    {
+      "id": "F-nested",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-nested.png",
+      "cell_ids": [
+        "completeness",
+        "exp08-task"
+      ],
+      "status": "verified",
+      "role": "opening_image",
+      "cell_id": "completeness",
+      "required": true,
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验.json（本轮发布访问实测）；原本地数学与素材证据保留。",
+      "problem_ids": [],
+      "local_path": "../图示/F-nested.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-nested.png"
+    },
+    {
+      "id": "F-opening",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-opening.png",
+      "cell_ids": [
+        "opening",
+        "rational-root",
+        "exp01-task"
+      ],
+      "status": "verified",
+      "role": "opening_image",
+      "cell_id": "opening",
+      "required": true,
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验.json（本轮发布访问实测）；原本地数学与素材证据保留。",
+      "problem_ids": [],
+      "local_path": "../图示/F-opening.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-opening.png"
+    },
+    {
+      "id": "F-P1",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-P1.png",
+      "cell_ids": [
+        "frontier-p1"
+      ],
+      "status": "verified",
+      "role": "opening_image",
+      "cell_id": "frontier-p1",
+      "required": true,
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验.json（本轮发布访问实测）；原本地数学与素材证据保留。",
+      "problem_ids": [
+        "1-6-P1"
+      ],
+      "local_path": "../图示/F-P1.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-P1.png"
+    },
+    {
+      "id": "F-P2",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-P2.png",
+      "cell_ids": [
+        "frontier-p2"
+      ],
+      "status": "verified",
+      "role": "opening_image",
+      "cell_id": "frontier-p2",
+      "required": true,
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验.json（本轮发布访问实测）；原本地数学与素材证据保留。",
+      "problem_ids": [
+        "1-6-P2"
+      ],
+      "local_path": "../图示/F-P2.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-P2.png"
+    },
+    {
+      "id": "F-P3",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-P3.png",
+      "cell_ids": [
+        "frontier-p3"
+      ],
+      "status": "verified",
+      "role": "opening_image",
+      "cell_id": "frontier-p3",
+      "required": true,
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验.json（本轮发布访问实测）；原本地数学与素材证据保留。",
+      "problem_ids": [
+        "1-6-P3"
+      ],
+      "local_path": "../图示/F-P3.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-P3.png"
+    },
+    {
+      "id": "F-range",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-range.png",
+      "cell_ids": [
+        "close",
+        "exp15-task"
+      ],
+      "status": "verified",
+      "role": "opening_image",
+      "cell_id": "close",
+      "required": true,
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验.json（本轮发布访问实测）；原本地数学与素材证据保留。",
+      "problem_ids": [],
+      "local_path": "../图示/F-range.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-range.png"
+    },
+    {
+      "id": "F-target",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-target.png",
+      "cell_ids": [
+        "intermediate",
+        "q03"
+      ],
+      "status": "verified",
+      "role": "opening_image",
+      "cell_id": "intermediate",
+      "required": true,
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验.json（本轮发布访问实测）；原本地数学与素材证据保留。",
+      "problem_ids": [],
+      "local_path": "../图示/F-target.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-target.png"
+    },
+    {
+      "id": "F-zero",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-zero.png",
+      "cell_ids": [
+        "zero-theorem",
+        "exp09-task"
+      ],
+      "status": "verified",
+      "role": "opening_image",
+      "cell_id": "zero-theorem",
+      "required": true,
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验.json（本轮发布访问实测）；原本地数学与素材证据保留。",
+      "problem_ids": [],
+      "local_path": "../图示/F-zero.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-6/%E5%9B%BE%E7%A4%BA/F-zero.png"
+    },
+    {
+      "id": "I1-6a",
+      "type": "interactive",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-6/%E4%BA%A4%E4%BA%92/I1-6a.html",
+      "role": "entry_model",
+      "cell_ids": [
+        "exp02-task"
+      ],
+      "scope": "body",
+      "status": "verified",
+      "cell_id": "exp02-task",
+      "required": true,
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验.json（本轮发布访问实测）；原本地数学与素材证据保留。",
+      "problem_ids": [
+        "1-6-E2",
+        "GSYL-1-6-Q02",
+        "1-6-Y2"
+      ],
+      "local_path": "../交互/I1-6a.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-6/%E4%BA%A4%E4%BA%92/I1-6a.html"
+    },
+    {
+      "id": "I1-6b",
+      "type": "interactive",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-6/%E4%BA%A4%E4%BA%92/I1-6b.html",
+      "role": "deep_model",
+      "cell_ids": [
+        "q01"
+      ],
+      "scope": "body",
+      "status": "verified",
+      "cell_id": "q01",
+      "required": true,
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验.json（本轮发布访问实测）；原本地数学与素材证据保留。",
+      "problem_ids": [
+        "GSYL-1-6-Q01",
+        "1-6-Q1",
+        "1-6-Y3"
+      ],
+      "local_path": "../交互/I1-6b.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-6/%E4%BA%A4%E4%BA%92/I1-6b.html"
+    },
+    {
+      "id": "I1-6c",
+      "type": "interactive",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-6/%E4%BA%A4%E4%BA%92/I1-6c.html",
+      "role": "deep_model",
+      "cell_ids": [
+        "q03"
+      ],
+      "scope": "body",
+      "status": "verified",
+      "cell_id": "q03",
+      "required": true,
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验.json（本轮发布访问实测）；原本地数学与素材证据保留。",
+      "problem_ids": [
+        "GSYL-1-6-Q03",
+        "1-6-Y4"
+      ],
+      "local_path": "../交互/I1-6c.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-6/%E4%BA%A4%E4%BA%92/I1-6c.html"
+    },
+    {
+      "id": "V1-6a",
+      "type": "video",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-6/%E8%A7%86%E9%A2%91/V1-6a.mp4",
+      "cell_ids": [
+        "video-caption"
+      ],
+      "scope": "body",
+      "status": "verified",
+      "cell_id": "video-caption",
+      "required": true,
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验.json（本轮发布访问实测）；原本地数学与素材证据保留。",
+      "problem_ids": [],
+      "local_path": "../视频/V1-6a.mp4",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-6/%E8%A7%86%E9%A2%91/V1-6a.mp4"
+    }
+  ],
+  "components": {
+    "opening": [
+      "opening"
+    ],
+    "story": [
+      "bolzano",
+      "dedekind"
+    ],
+    "thought_experiment": [
+      "opening",
+      "bolzano",
+      "dedekind",
+      "completeness",
+      "zero-theorem",
+      "intermediate",
+      "extreme",
+      "close",
+      "exp01-task",
+      "exp02-task",
+      "q01",
+      "exp08-task",
+      "exp09-task",
+      "q03",
+      "q04"
+    ],
+    "prediction": [
+      "exp01-task",
+      "exp02-task",
+      "q01",
+      "q03"
+    ],
+    "core_calculation": [
+      "core-task"
+    ],
+    "loophole": [
+      "exp08-task",
+      "q04"
+    ],
+    "modern_comparison": [
+      "completeness",
+      "zero-theorem",
+      "intermediate",
+      "extreme"
+    ],
+    "explanation": [
+      "exp15-explain"
+    ],
+    "completion": [
+      "completion"
+    ],
+    "frontier_cards": [
+      "frontier-p1",
+      "frontier-p2",
+      "frontier-p3"
+    ]
+  },
+  "learning_design": {
+    "experiments": [
+      {
+        "id": "exp01",
+        "task_cells": [
+          "exp01-task"
+        ],
+        "code_cells": [
+          "exp01"
+        ],
+        "scope": "body"
+      },
+      {
+        "id": "exp02",
+        "task_cells": [
+          "exp02-task"
+        ],
+        "code_cells": [
+          "exp02"
+        ],
+        "scope": "body"
+      },
+      {
+        "id": "answer-q01",
+        "task_cells": [
+          "q01"
+        ],
+        "code_cells": [
+          "answer-q01"
+        ],
+        "scope": "body"
+      },
+      {
+        "id": "exp08",
+        "task_cells": [
+          "exp08-task"
+        ],
+        "code_cells": [
+          "exp08"
+        ],
+        "scope": "body"
+      },
+      {
+        "id": "exp09",
+        "task_cells": [
+          "exp09-task"
+        ],
+        "code_cells": [
+          "exp09"
+        ],
+        "scope": "body"
+      },
+      {
+        "id": "core-calculation",
+        "task_cells": [
+          "core-task"
+        ],
+        "code_cells": [
+          "core-calculation"
+        ],
+        "scope": "body"
+      },
+      {
+        "id": "answer-q03",
+        "task_cells": [
+          "q03"
+        ],
+        "code_cells": [
+          "answer-q03"
+        ],
+        "scope": "body"
+      },
+      {
+        "id": "exp13",
+        "task_cells": [
+          "q04"
+        ],
+        "code_cells": [
+          "exp13"
+        ],
+        "scope": "body"
+      },
+      {
+        "id": "exp15",
+        "task_cells": [
+          "exp15-task"
+        ],
+        "code_cells": [
+          "exp15"
+        ],
+        "scope": "body"
+      },
+      {
+        "id": "frontier-p1-code",
+        "task_cells": [
+          "frontier-p1"
+        ],
+        "code_cells": [
+          "frontier-p1-code"
+        ],
+        "scope": "frontier"
+      },
+      {
+        "id": "frontier-p2-code",
+        "task_cells": [
+          "frontier-p2"
+        ],
+        "code_cells": [
+          "frontier-p2-code"
+        ],
+        "scope": "frontier"
+      }
+    ],
+    "steps": [
+      {
+        "id": "opening",
+        "cell_ids": [
+          "opening",
+          "exp01-task",
+          "rational-root"
+        ],
+        "experiment_ids": [
+          "exp01"
+        ]
+      },
+      {
+        "id": "bolzano",
+        "cell_ids": [
+          "bolzano",
+          "exp02-task"
+        ],
+        "experiment_ids": [
+          "exp02"
+        ]
+      },
+      {
+        "id": "dedekind",
+        "cell_ids": [
+          "dedekind",
+          "q01"
+        ],
+        "experiment_ids": [
+          "answer-q01"
+        ]
+      },
+      {
+        "id": "completeness",
+        "cell_ids": [
+          "completeness",
+          "exp08-task"
+        ],
+        "experiment_ids": [
+          "exp08"
+        ]
+      },
+      {
+        "id": "zero-theorem",
+        "cell_ids": [
+          "zero-theorem",
+          "exp09-task",
+          "core-task"
+        ],
+        "experiment_ids": [
+          "exp09",
+          "core-calculation"
+        ]
+      },
+      {
+        "id": "intermediate",
+        "cell_ids": [
+          "intermediate",
+          "q03"
+        ],
+        "experiment_ids": [
+          "answer-q03"
+        ]
+      },
+      {
+        "id": "extreme",
+        "cell_ids": [
+          "extreme",
+          "q04"
+        ],
+        "experiment_ids": [
+          "exp13"
+        ]
+      },
+      {
+        "id": "close",
+        "cell_ids": [
+          "close",
+          "exp15-task",
+          "exp15-explain"
+        ],
+        "experiment_ids": [
+          "exp15"
+        ]
+      }
+    ]
+  },
+  "opening_images": [
+    {
+      "cell_id": "opening",
+      "image_ids": [
+        "F-opening"
+      ]
+    },
+    {
+      "cell_id": "rational-root",
+      "image_ids": [
+        "F-opening"
+      ]
+    },
+    {
+      "cell_id": "exp01-task",
+      "image_ids": [
+        "F-opening"
+      ]
+    },
+    {
+      "cell_id": "bolzano",
+      "image_ids": [
+        "F-bisection"
+      ]
+    },
+    {
+      "cell_id": "exp02-task",
+      "image_ids": [
+        "F-bisection"
+      ]
+    },
+    {
+      "cell_id": "dedekind",
+      "image_ids": [
+        "F-cut"
+      ]
+    },
+    {
+      "cell_id": "q01",
+      "image_ids": [
+        "F-cut"
+      ]
+    },
+    {
+      "cell_id": "completeness",
+      "image_ids": [
+        "F-nested"
+      ]
+    },
+    {
+      "cell_id": "exp08-task",
+      "image_ids": [
+        "F-nested"
+      ]
+    },
+    {
+      "cell_id": "zero-theorem",
+      "image_ids": [
+        "F-zero"
+      ]
+    },
+    {
+      "cell_id": "exp09-task",
+      "image_ids": [
+        "F-zero"
+      ]
+    },
+    {
+      "cell_id": "core-task",
+      "image_ids": [
+        "F-bisection"
+      ]
+    },
+    {
+      "cell_id": "intermediate",
+      "image_ids": [
+        "F-target"
+      ]
+    },
+    {
+      "cell_id": "q03",
+      "image_ids": [
+        "F-target"
+      ]
+    },
+    {
+      "cell_id": "extreme",
+      "image_ids": [
+        "F-extreme"
+      ]
+    },
+    {
+      "cell_id": "q04",
+      "image_ids": [
+        "F-extreme"
+      ]
+    },
+    {
+      "cell_id": "close",
+      "image_ids": [
+        "F-range"
+      ]
+    },
+    {
+      "cell_id": "exp15-task",
+      "image_ids": [
+        "F-range"
+      ]
+    },
+    {
+      "cell_id": "genealogy",
+      "image_ids": [
+        "F-genealogy"
+      ]
+    },
+    {
+      "cell_id": "frontier-p1",
+      "image_ids": [
+        "F-P1"
+      ]
+    },
+    {
+      "cell_id": "frontier-p2",
+      "image_ids": [
+        "F-P2"
+      ]
+    },
+    {
+      "cell_id": "frontier-p3",
+      "image_ids": [
+        "F-P3"
+      ]
+    }
+  ],
+  "notebook": "notebook/N1-6_实数里的“洞”.ipynb",
+  "thought_first_design": [
+    {
+      "part": "opening",
+      "thought_id": "1-6-E1",
+      "scenario_before_image_and_method": true,
+      "tools_stage": "折叠讲解之后的原计算活动",
+      "background_before_thought": true,
+      "learning_order": "背景正文→思维实验→作答后图与分析→原计算核对"
+    },
+    {
+      "part": "bolzano",
+      "thought_id": "1-6-E2",
+      "scenario_before_image_and_method": true,
+      "tools_stage": "折叠讲解之后的原计算活动",
+      "background_before_thought": true,
+      "learning_order": "背景正文→思维实验→作答后图与分析→原计算核对"
+    },
+    {
+      "part": "dedekind",
+      "thought_id": "1-6-E11",
+      "scenario_before_image_and_method": true,
+      "tools_stage": "折叠讲解之后的原计算活动",
+      "background_before_thought": true,
+      "learning_order": "背景正文→思维实验→作答后图与分析→原计算核对"
+    },
+    {
+      "part": "completeness",
+      "thought_id": "1-6-E7",
+      "scenario_before_image_and_method": true,
+      "tools_stage": "折叠讲解之后的原计算活动",
+      "background_before_thought": true,
+      "learning_order": "背景正文→思维实验→作答后图与分析→原计算核对"
+    },
+    {
+      "part": "zero-theorem",
+      "thought_id": "1-6-E8",
+      "scenario_before_image_and_method": true,
+      "tools_stage": "折叠讲解之后的原计算活动",
+      "background_before_thought": true,
+      "learning_order": "背景正文→思维实验→作答后图与分析→原计算核对"
+    },
+    {
+      "part": "intermediate",
+      "thought_id": "1-6-E12",
+      "scenario_before_image_and_method": true,
+      "tools_stage": "折叠讲解之后的原计算活动",
+      "background_before_thought": true,
+      "learning_order": "背景正文→思维实验→作答后图与分析→原计算核对"
+    },
+    {
+      "part": "extreme",
+      "thought_id": "1-6-E13",
+      "scenario_before_image_and_method": true,
+      "tools_stage": "折叠讲解之后的原计算活动",
+      "background_before_thought": true,
+      "learning_order": "背景正文→思维实验→作答后图与分析→原计算核对"
+    },
+    {
+      "part": "close",
+      "thought_id": "1-6-E10",
+      "scenario_before_image_and_method": true,
+      "tools_stage": "折叠讲解之后的原计算活动",
+      "background_before_thought": true,
+      "learning_order": "背景正文→思维实验→作答后图与分析→原计算核对"
+    }
+  ],
+  "publication": {
+    "repository": "https://github.com/chengqian212/xin-gaoshu-yuanliu",
+    "branch": "main",
+    "unit_path": "N1-6",
+    "notebook_url": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-6/notebook/N1-6_%E5%AE%9E%E6%95%B0%E9%87%8C%E7%9A%84%E2%80%9C%E6%B4%9E%E2%80%9D.ipynb",
+    "reading_url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-6/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html",
+    "resources": "PNG采用GitHub Raw；交互页/脚本/样式/视频采用GitHub Pages；读取素材需联网。",
+    "production_records": "制作材料仅保留本地，不上传。"
+  }
+}

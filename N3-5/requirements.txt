@@ -1,0 +1,4 @@
+numpy>=1.24
+matplotlib>=3.7
+ipython>=8
+# 重新制作视频时另需 Manim Community；运行 Notebook 不需要 Manim。

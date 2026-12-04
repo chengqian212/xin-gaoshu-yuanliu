@@ -1,0 +1,348 @@
+{
+  "notebook": "notebook/N3-5_牛顿法.ipynb",
+  "requirements": {
+    "video_count": 1
+  },
+  "resources": [
+    {
+      "id": "开场",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E5%BC%80%E5%9C%BA.png",
+      "cell_id": "opening",
+      "status": "produced",
+      "local_path": "../图示/开场.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E5%BC%80%E5%9C%BA.png"
+    },
+    {
+      "id": "小量修正",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E5%B0%8F%E9%87%8F%E4%BF%AE%E6%AD%A3.png",
+      "cell_id": "history",
+      "status": "produced",
+      "local_path": "../图示/小量修正.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E5%B0%8F%E9%87%8F%E4%BF%AE%E6%AD%A3.png"
+    },
+    {
+      "id": "切线问题",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E5%88%87%E7%BA%BF%E9%97%AE%E9%A2%98.png",
+      "cell_id": "tangent",
+      "status": "produced",
+      "local_path": "../图示/切线问题.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E5%88%87%E7%BA%BF%E9%97%AE%E9%A2%98.png"
+    },
+    {
+      "id": "收敛问题",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E6%94%B6%E6%95%9B%E9%97%AE%E9%A2%98.png",
+      "cell_id": "convergence",
+      "status": "produced",
+      "local_path": "../图示/收敛问题.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E6%94%B6%E6%95%9B%E9%97%AE%E9%A2%98.png"
+    },
+    {
+      "id": "失败问题",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E5%A4%B1%E8%B4%A5%E9%97%AE%E9%A2%98.png",
+      "cell_id": "failure",
+      "status": "produced",
+      "local_path": "../图示/失败问题.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E5%A4%B1%E8%B4%A5%E9%97%AE%E9%A2%98.png"
+    },
+    {
+      "id": "保护问题",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E4%BF%9D%E6%8A%A4%E9%97%AE%E9%A2%98.png",
+      "cell_id": "safeguard",
+      "status": "produced",
+      "local_path": "../图示/保护问题.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E4%BF%9D%E6%8A%A4%E9%97%AE%E9%A2%98.png"
+    },
+    {
+      "id": "初值问题",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E5%88%9D%E5%80%BC%E9%97%AE%E9%A2%98.png",
+      "cell_id": "complex",
+      "status": "produced",
+      "local_path": "../图示/初值问题.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E5%88%9D%E5%80%BC%E9%97%AE%E9%A2%98.png"
+    },
+    {
+      "id": "F3-5谱系",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/F3-5%E8%B0%B1%E7%B3%BB.png",
+      "cell_id": "lookback",
+      "status": "produced",
+      "role": "genealogy",
+      "local_path": "../图示/F3-5谱系.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/F3-5%E8%B0%B1%E7%B3%BB.png"
+    },
+    {
+      "id": "认证问题",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E8%AE%A4%E8%AF%81%E9%97%AE%E9%A2%98.png",
+      "cell_id": "frontier-p1",
+      "status": "produced",
+      "local_path": "../图示/认证问题.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E8%AE%A4%E8%AF%81%E9%97%AE%E9%A2%98.png"
+    },
+    {
+      "id": "舍入问题",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E8%88%8D%E5%85%A5%E9%97%AE%E9%A2%98.png",
+      "cell_id": "frontier-p2",
+      "status": "produced",
+      "local_path": "../图示/舍入问题.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E8%88%8D%E5%85%A5%E9%97%AE%E9%A2%98.png"
+    },
+    {
+      "id": "漏根问题",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E6%BC%8F%E6%A0%B9%E9%97%AE%E9%A2%98.png",
+      "cell_id": "frontier-p3",
+      "status": "produced",
+      "local_path": "../图示/漏根问题.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E5%9B%BE%E7%A4%BA/%E6%BC%8F%E6%A0%B9%E9%97%AE%E9%A2%98.png"
+    },
+    {
+      "id": "H3-5a",
+      "type": "interactive",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-5/%E4%BA%A4%E4%BA%92/%E5%88%87%E7%BA%BF%E5%AE%9E%E9%AA%8C.html",
+      "cell_id": "tangent",
+      "status": "produced",
+      "required": true,
+      "role": "entry_model",
+      "local_path": "../交互/切线实验.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-5/%E4%BA%A4%E4%BA%92/%E5%88%87%E7%BA%BF%E5%AE%9E%E9%AA%8C.html"
+    },
+    {
+      "id": "H3-5b",
+      "type": "interactive",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-5/%E4%BA%A4%E4%BA%92/%E4%BF%9D%E6%8A%A4%E8%BF%AD%E4%BB%A3.html",
+      "cell_id": "safeguard",
+      "status": "produced",
+      "required": true,
+      "role": "deep_model",
+      "local_path": "../交互/保护迭代.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-5/%E4%BA%A4%E4%BA%92/%E4%BF%9D%E6%8A%A4%E8%BF%AD%E4%BB%A3.html"
+    },
+    {
+      "id": "H3-5c",
+      "type": "interactive",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-5/%E4%BA%A4%E4%BA%92/%E5%88%9D%E5%80%BC%E5%B9%B3%E9%9D%A2.html",
+      "cell_id": "complex",
+      "status": "produced",
+      "required": true,
+      "role": "deep_model",
+      "local_path": "../交互/初值平面.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-5/%E4%BA%A4%E4%BA%92/%E5%88%9D%E5%80%BC%E5%B9%B3%E9%9D%A2.html"
+    },
+    {
+      "id": "V3-5a",
+      "type": "video",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E8%A7%86%E9%A2%91/V3-5a.mp4",
+      "cell_id": "tangent-after",
+      "status": "produced",
+      "required": true,
+      "local_path": "../视频/V3-5a.mp4",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E8%A7%86%E9%A2%91/V3-5a.mp4"
+    }
+  ],
+  "components": {
+    "opening": [
+      "opening"
+    ],
+    "story": [
+      "history"
+    ],
+    "thought_experiment": [
+      "history",
+      "tangent",
+      "convergence",
+      "failure",
+      "safeguard",
+      "complex"
+    ],
+    "prediction": [
+      "tangent",
+      "safeguard",
+      "complex"
+    ],
+    "core_calculation": [
+      "e02-task"
+    ],
+    "loophole": [
+      "failure-after"
+    ],
+    "modern_comparison": [
+      "convergence-after",
+      "safeguard-after"
+    ],
+    "explanation": [
+      "lookback"
+    ],
+    "completion": [
+      "completion-task",
+      "completion"
+    ],
+    "frontier_cards": [
+      "frontier-p1",
+      "frontier-p2",
+      "frontier-p3"
+    ]
+  },
+  "learning_design": {
+    "experiments": [
+      {
+        "id": "E01",
+        "task_cells": [
+          "history",
+          "e01-task"
+        ],
+        "code_cells": [
+          "e01"
+        ]
+      },
+      {
+        "id": "E02",
+        "task_cells": [
+          "tangent",
+          "e02-task"
+        ],
+        "code_cells": [
+          "e02"
+        ]
+      },
+      {
+        "id": "E03",
+        "task_cells": [
+          "convergence",
+          "e03-task"
+        ],
+        "code_cells": [
+          "e03"
+        ]
+      },
+      {
+        "id": "E04",
+        "task_cells": [
+          "failure",
+          "e04-task"
+        ],
+        "code_cells": [
+          "e04"
+        ]
+      },
+      {
+        "id": "E05",
+        "task_cells": [
+          "safeguard",
+          "e05-task"
+        ],
+        "code_cells": [
+          "e05"
+        ]
+      },
+      {
+        "id": "E06",
+        "task_cells": [
+          "complex",
+          "e06-task"
+        ],
+        "code_cells": [
+          "e06"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "id": "S1",
+        "cell_ids": [
+          "history",
+          "e01-task",
+          "history-after",
+          "opening"
+        ],
+        "experiment_ids": [
+          "E01"
+        ]
+      },
+      {
+        "id": "S2",
+        "cell_ids": [
+          "tangent",
+          "e02-task",
+          "tangent-after"
+        ],
+        "experiment_ids": [
+          "E02"
+        ]
+      },
+      {
+        "id": "S3",
+        "cell_ids": [
+          "convergence",
+          "e03-task",
+          "convergence-after"
+        ],
+        "experiment_ids": [
+          "E03"
+        ]
+      },
+      {
+        "id": "S4",
+        "cell_ids": [
+          "failure",
+          "e04-task",
+          "failure-after"
+        ],
+        "experiment_ids": [
+          "E04"
+        ]
+      },
+      {
+        "id": "S5",
+        "cell_ids": [
+          "safeguard",
+          "e05-task",
+          "safeguard-after"
+        ],
+        "experiment_ids": [
+          "E05"
+        ]
+      },
+      {
+        "id": "S6",
+        "cell_ids": [
+          "complex",
+          "e06-task",
+          "complex-after",
+          "lookback"
+        ],
+        "experiment_ids": [
+          "E06"
+        ]
+      }
+    ]
+  },
+  "publication": {
+    "repository": "https://github.com/chengqian212/xin-gaoshu-yuanliu",
+    "branch": "main",
+    "directory": "N3-5"
+  }
+}

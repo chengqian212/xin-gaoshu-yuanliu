@@ -155,12 +155,12 @@
       "id": "V3-5a",
       "type": "video",
       "storage": "url",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E8%A7%86%E9%A2%91/V3-5a.mp4",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-5/%E8%A7%86%E9%A2%91/V3-5a.mp4",
       "cell_id": "tangent-after",
       "status": "produced",
       "required": true,
       "local_path": "../视频/V3-5a.mp4",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-5/%E8%A7%86%E9%A2%91/V3-5a.mp4"
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-5/%E8%A7%86%E9%A2%91/V3-5a.mp4"
     }
   ],
   "components": {

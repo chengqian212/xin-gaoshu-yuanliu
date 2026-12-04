@@ -1,0 +1,10 @@
+numpy>=1.26
+matplotlib>=3.8
+ipython>=8
+ipykernel>=6
+jupyterlab>=4
+nbformat>=5.10
+nbclient>=0.10
+nbconvert>=7
+# 仅重制唯一视频时使用
+manim>=0.19

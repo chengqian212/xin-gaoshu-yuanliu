@@ -75,3 +75,10 @@
 - [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N3-4)
 - [下载完整资源包](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N3-4_%E9%85%92%E6%A1%B6%E4%B8%8E%E6%9E%81%E5%80%BC_%E5%AE%8C%E6%95%B4%E8%B5%84%E6%BA%90%E5%8C%85.zip)
 
+## N2-2 记号的力量
+
+从牛顿的流数到莱布尼茨的微分记号，讨论乘积、商、复合函数与高阶导数。正文五部分各保留一个代码实验，配有十幅图、两页先猜后看的交互、一个视频和三张前沿问题卡。
+
+- [Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N2-2/notebook/N2-2_%E8%AE%B0%E5%8F%B7%E7%9A%84%E5%8A%9B%E9%87%8F.ipynb)
+- [在线阅读](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-2/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
+- [完整单元与素材](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N2-2)

@@ -1,0 +1,7 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>乘积增量台</title><link rel="stylesheet" href="https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-2/%E4%BA%A4%E4%BA%92/%E5%AE%9E%E9%AA%8C%E6%A0%B7%E5%BC%8F.css"></head>
+<body data-model="product"><h1>乘积增量台</h1><p>2-2-Y1。原矩形长 2、宽 1，两边在时间 h 内分别改变 h 与 2h。</p>
+<section class="prediction"><p>h 从 0.2 缩为 0.02，角块面积与角块除以 h 的贡献分别缩小多少倍？</p>
+<label for="guess">先选一个预测</label><select id="guess"><option value="">请选择</option><option value="A">A　两者都缩小100倍</option><option value="B">B　面积缩小100倍，贡献缩小10倍</option><option value="C">C　两者都缩小10倍</option></select>
+<button id="reveal" disabled>揭晓并开始观察</button><button id="reset" class="secondary">重置</button><p id="feedback" aria-live="polite"></p></section>
+<section id="results" class="stage" hidden><div><svg id="diagram" viewBox="0 0 520 285" role="img" aria-label="两条带、角块与改变后的矩形"></svg></div><div><label for="h">时间增量 h <output id="hLabel"></output></label><input id="h" type="range" min="-0.2" max="0.2" step="0.01" value="0.2"><dl id="numbers"></dl><p id="interpretation"></p></div></section>
+<footer>观察角块的面积和它对差商的贡献，二者要分开。2-2-Y1 的理由在 Notebook 中自查。h=0 时不能计算有限差商；这里可以查看两侧邻近值。</footer><script src="https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-2/%E4%BA%A4%E4%BA%92/%E5%AE%9E%E9%AA%8C%E9%80%BB%E8%BE%91.js"></script></body></html>

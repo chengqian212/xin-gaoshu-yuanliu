@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>N1-2 · 查看原图</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; height: 100vh; height: 100dvh; display: flex; flex-direction: column;
+      font: 16px/1.5 "Microsoft YaHei", sans-serif; color: #183c56; background: #f5f8fa; }
+    header { padding: 12px 16px; border-bottom: 1px solid #d4dfe5; background: white; }
+    .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    a { color: #087c80; text-underline-offset: 3px; }
+    select { min-width: 0; max-width: 100%; padding: 6px; font: inherit; }
+    button { padding: 7px 10px; border: 1px solid #8ca7b5; border-radius: 5px;
+      font: inherit; background: white; color: #183c56; cursor: pointer; }
+    button:hover { background: #e9f3f3; }
+    button:focus-visible, select:focus-visible, a:focus-visible { outline: 3px solid #bd6127; outline-offset: 2px; }
+    #caption { margin: 8px 0; max-width: 80ch; }
+    #status { min-width: 4ch; font-variant-numeric: tabular-nums; }
+    #stage { flex: 1; min-height: 0; overflow: auto; padding: 16px; touch-action: pan-x pan-y pinch-zoom; }
+    #figure { display: block; max-width: none; height: auto; background: white; }
+    .help { font-size: 14px; color: #536c7a; margin: 8px 0 0; }
+    @media (max-width: 500px) { header { padding: 10px; } button { font-size: 15px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="row"><a href="https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-2/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html?v=b97ee6f">返回阅读稿</a><label for="choice">配图</label><select id="choice"></select></div>
+    <p id="caption"></p>
+    <div class="row">
+      <button id="fit" type="button">适合屏幕</button><button id="natural" type="button">原始大小</button>
+      <button id="zoom-in" type="button">放大</button><button id="zoom-out" type="button">缩小</button>
+      <output id="status" aria-live="polite"></output>
+    </div>
+    <p class="help">字小时可选“原始大小”或“放大”，再左右、上下滑动查看；浏览器后退可回到刚才的位置。</p>
+  </header>
+  <main id="stage" aria-label="可滚动的原图区域" tabindex="0"><img id="figure" alt=""></main>
+  <script>
+    const figures = [{"file": "F-open.png", "caption": "一份报告给近似小数，另一份给包围区间，怎样比较它们的依据"}, {"file": "F-arch.png", "caption": "同一个单位圆与两种边数的多边形，轮廓比较还能提供哪些信息"}, {"file": "F-scale.png", "caption": "同一单位圆和24边形只改变画面大小，预测数学上的面积区间是否变化"}, {"file": "F1-2a.png", "caption": "把内外多边形分成三角形，用相同半径比较面积"}, {"file": "F-rate.png", "caption": "比较24边与48边的区间宽度，先预测两者的比值"}, {"file": "F-budget.png", "caption": "允许的边数只有六种，比较哪一项首先满足误差要求"}, {"file": "F-cauchy.png", "caption": "同一圆外的两种多边形，比较正在减小的面积与保持不变的圆面积"}, {"file": "F-paths.png", "caption": "甲乙丙各以2为目标，先看清项值与目标之间要比较的关系"}, {"file": "F-reading-log.png", "caption": "报告只记下归零的几次读数，未记下的位置还可能出现什么"}, {"file": "F1-2c.png", "caption": "对照项值与距离两幅图，辨认误差0.2、位置14和首个后项15"}, {"file": "F-tail-bound.png", "caption": "从首个后项的最大距离出发，以同一条上界控制整个尾部"}, {"file": "F-bisection.png", "caption": "中点3/2的平方大于2，第一步保留含根的左半区间"}, {"file": "F1-2-lineage.png", "caption": "从问题到方法与文献，沿图回看上下界、距离与整个尾部的保证"}, {"file": "F-properties.png", "caption": "关于目标、范围、符号与抽取项的四个问题，都可回到同一尾部保证"}, {"file": "F-unique.png", "caption": "两个目标相距d，各取半径d/3的区间，比较它们能否相交"}, {"file": "F-bounded.png", "caption": "前三项与后面的收敛尾部，都位于负9到9之间"}, {"file": "F-sign.png", "caption": "正目标与零之间有一段距离，思考误差半径多小时能避开零"}, {"file": "F-subsequence.png", "caption": "以偶数子列为例，对照新序号k与原位置2k"}, {"file": "F-frontiers.png", "caption": "从包围区间继续追问计算中的误差、可作出的判断与保证的核验"}, {"file": "F-P1.png", "caption": "用中点和半径标出运算前后的端点，结果半径需容纳输入及舍入影响"}, {"file": "F-rounding.png", "caption": "准确左右端点与两种舍入方向，先判断怎样避免缩掉原区间"}, {"file": "F-P2.png", "caption": "连续函数有零点的存在保证，中点函数值的近似区间却可能仍跨零"}, {"file": "F-interval.png", "caption": "以中心为零或小正数的区间逐次缩小，先预测预算是否足够"}, {"file": "F-finite-budget.png", "caption": "比较中心0与极小正中心，两个过程只检查同样多次区间"}, {"file": "F-P3.png", "caption": "按同一输入比较实数运算与浮点运算，追问两者差距的保证从哪里来"}, {"file": "F-float.png", "caption": "直接开方相减与共轭变形两条路径，先预测小输入时的结果"}, {"file": "F-proof-chain.png", "caption": "样本计算、覆盖全部输入的上界与独立证明检查，分别需要什么依据"}];
+    const choice = document.getElementById('choice');
+    const picture = document.getElementById('figure');
+    const stage = document.getElementById('stage');
+    const status = document.getElementById('status');
+    let scale = 1;
+    let fitMode = true;
+    for (const item of figures) {
+      const option = document.createElement('option');
+      option.value = item.file;
+      option.textContent = item.file.replace('.png', '');
+      choice.appendChild(option);
+    }
+    function applyScale(next) {
+      if (!picture.naturalWidth) return;
+      scale = Math.max(.05, Math.min(4, next));
+      picture.style.width = Math.round(picture.naturalWidth * scale) + 'px';
+      status.textContent = Math.round(scale * 100) + '%';
+    }
+    function fit() { fitMode = true; applyScale((stage.clientWidth - 32) / picture.naturalWidth); }
+    function show(file) {
+      const item = figures.find(entry => entry.file === file) || figures[0];
+      choice.value = item.file;
+      document.getElementById('caption').textContent = item.caption;
+      picture.alt = item.caption;
+      picture.src = "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/b97ee6f25ea00090c7ad32a97ee585c4f123da94/N1-2/%E5%9B%BE%E7%A4%BA/" + encodeURIComponent(item.file);
+      stage.scrollTop = 0; stage.scrollLeft = 0;
+      const url = new URL(location.href);
+      url.searchParams.set('fig', item.file);
+      history.replaceState(null, '', url);
+    }
+    picture.addEventListener('load', () => fitMode ? fit() : applyScale(scale));
+    picture.addEventListener('error', () => { status.textContent = '图片未能加载'; });
+    choice.addEventListener('change', () => show(choice.value));
+    document.getElementById('fit').addEventListener('click', fit);
+    document.getElementById('natural').addEventListener('click', () => { fitMode = false; applyScale(1); });
+    document.getElementById('zoom-in').addEventListener('click', () => { fitMode = false; applyScale(scale * 1.25); });
+    document.getElementById('zoom-out').addEventListener('click', () => { fitMode = false; applyScale(scale / 1.25); });
+    window.addEventListener('resize', () => { if (fitMode && picture.complete) fit(); });
+    show(new URLSearchParams(location.search).get('fig'));
+  </script>
+</body>
+</html>

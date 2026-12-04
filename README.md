@@ -11,3 +11,10 @@
 所有单元素材链接均使用本仓库的 GitHub、原文件或 GitHub Pages 绝对地址。交互页可直接打开运行；Notebook 可下载后运行，需要 Python、NumPy 和 Matplotlib。
 
 正文保留原 Notebook 的练习、提示、答案与已有输出；未填写练习产生的检查提示也保持原样。“本节智能笔记”未随原单元提供，因此不设失效链接。
+
+## N1-2 · “无限接近”怎么说清
+
+- [阅读教材](https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-2/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
+- [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-2/notebook/N1-2_%E6%97%A0%E9%99%90%E6%8E%A5%E8%BF%91%E6%80%8E%E4%B9%88%E8%AF%B4%E6%B8%85.ipynb)
+- [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N1-2)
+- 交互实验：[割圆](https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-2/%E4%BA%A4%E4%BA%92/H1-2a_%E5%89%B2%E5%9C%86.html) · [尾部](https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-2/%E4%BA%A4%E4%BA%92/H1-2b_%E5%B0%BE%E9%83%A8.html)

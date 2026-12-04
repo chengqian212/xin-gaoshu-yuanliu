@@ -1,0 +1,9 @@
+'use strict';let shown=false,timer=null;
+function bounds(m){return [m/2*Math.sin(2*Math.PI/m),m*Math.tan(Math.PI/m)]}
+function draw(){if(!shown)return cover();const ctx=canvasBase(),m=Number($('edges').value),r=Number($('scale').value),digits=Number($('digits').value);const cx=330,cy=235;ctx.beginPath();ctx.strokeStyle='#71889b';ctx.lineWidth=3;ctx.arc(cx,cy,r,0,2*Math.PI);ctx.stroke();for(const outer of [false,true]){const R=outer?r/Math.cos(Math.PI/m):r;ctx.beginPath();for(let k=0;k<=m;k++){const t=k*2*Math.PI/m+(outer?Math.PI/m:0),x=cx+R*Math.cos(t),y=cy-R*Math.sin(t);k?ctx.lineTo(x,y):ctx.moveTo(x,y)}ctx.strokeStyle=outer?'#bc641d':'#087c80';ctx.lineWidth=3;ctx.stroke()}label(ctx,`${m} 边形，同一单位圆`,40,40);label(ctx,'蓝色为内接',620,180,'#087c80');label(ctx,'橙色为外切',620,230,'#bc641d');const [lo,hi]=bounds(m);$('values').textContent=`边数 ${m}　内接面积 ${lo.toFixed(digits)}　外切面积 ${hi.toFixed(digits)}　区间宽 ${(hi-lo).toPrecision(10)}`}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='连续翻倍'}
+function next(){if(!shown)return status('先选择预测并显示图形。');const m=Number($('edges').value);if(m>=192){stop();return status('已到本模型的192边上限，可以重置比较。')}$('edges').value=String(m*2);draw()}
+$('reveal').onclick=()=>{if($('prediction').value==='')return status('请先选择一项预测。','error');shown=true;status($('prediction').value==='0'?'缩放只改变画面。接着比较边数和显示位数各自的作用。':'先保留这个判断，移动画布大小滑块，检查面积数值是否变化。');draw()};
+for(const id of ['scale','digits','edges'])$(id).oninput=()=>{stop();draw()};
+$('double').onclick=next;$('play').onclick=()=>{if(!shown)return status('先选择预测并显示图形。');if(timer)return stop();$('play').textContent='暂停';timer=setInterval(next,800)};
+$('reset').onclick=()=>{stop();shown=false;$('prediction').value='';$('edges').value='24';$('scale').value='140';$('digits').value='8';$('values').textContent='结果尚未显示。';status('先留下预测，再显示图形。');draw()};$('reset').click();

@@ -1,0 +1,8 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>两条记录的共同时间</title><link rel="stylesheet" href="https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-1/%E4%BA%A4%E4%BA%92/%E4%BA%A4%E4%BA%92.css"><body data-model="cauchy">
+<h1>两条记录的共同时间</h1><section id="prediction"><p>F(t)=t²、f(t)=t³，两条长度记录共享同一个时间t，区间从1 s到b s。横纵坐标必须同步取值。</p>
+<h3>预测题 <code>3-1-Y4</code></h3><p>分别匹配f、分别匹配F、共同匹配导数比，三种要求得到的时间会重合吗？</p>
+<label for="guess">你的预测 <select id="guess"><option value="">先选一个判断</option><option value="same">三种时间必定相同</option><option value="different">分别匹配与共同匹配可以不同</option><option value="none">找不到共同匹配时间</option></select></label></section>
+<button id="reveal">揭晓并观察</button><button id="reset">重新预测</button><p id="feedback" aria-live="polite"></p>
+<section id="experiment" hidden><div class="controls"><label>右端点 b <input id="b" type="range" min="1.1" max="3" step="0.1" value="2"><output id="bLabel">2.0 s</output></label><label>同一时刻 t <input id="time" type="range" min="0" max="1000" step="1" value="500"><output id="timeLabel">1.500 s</output></label></div>
+<canvas id="plot" aria-label="参数曲线与同一时刻导数比"></canvas><p class="result" id="numbers" aria-live="polite"></p><p>左图的点为(F(t),f(t))；橙线是端点连线，红线是当前点的切线。右图每个比值的两个导数都取在同一个t。</p></section>
+<footer><strong>必须观察的关系</strong><p><code>Q3-1-04</code> 先拖动t，寻找导数比接近端点增量比的位置；再改b，比较三个标记时间。图上斜率接近只作观察，确切时间与一般保证请回Notebook计算、证明。</p><a href="https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N3-1/notebook/N3-1_%E5%8C%BA%E9%97%B4%E6%B5%8B%E9%80%9F.ipynb">返回Notebook文件</a></footer><script src="https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-1/%E4%BA%A4%E4%BA%92/%E4%BA%A4%E4%BA%92.js"></script></body></html>

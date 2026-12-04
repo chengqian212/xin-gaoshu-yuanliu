@@ -1,0 +1,8 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>两车与平均速度</title><link rel="stylesheet" href="https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-1/%E4%BA%A4%E4%BA%92/%E4%BA%A4%E4%BA%92.css"><body data-model="speed">
+<h1>两车与平均速度</h1><section id="prediction"><p>两种行程的起终点相同，都是0 min从0 km出发，5 min到达10 km。参照车始终以2 km/min前进。先作判断，再查看同步图。</p>
+<h3>预测题 <code>3-1-Y3</code></h3><p>二次与三次行程中，速度等于平均值的时刻会都在正中间吗？</p>
+<label for="guess">你的预测 <select id="guess"><option value="">先选一个判断</option><option value="same">都会在2.5 min</option><option value="different">可以落在不同位置</option><option value="none">都找不到匹配点</option></select></label></section>
+<button id="reveal">揭晓并观察</button><button id="reset">重新预测</button><p id="feedback" aria-live="polite"></p>
+<section id="experiment" hidden><div class="controls"><label>行程模型 <select id="model"><option value="quad">二次行程</option><option value="cubic" selected>三次行程</option></select></label><label>同一时刻 t <input id="time" type="range" min="0" max="5" step="0.01" value="2.5"><output id="timeLabel">2.50 min</output></label></div>
+<canvas id="plot" aria-label="同一时刻的位置和速度对照图"></canvas><p class="result" id="numbers" aria-live="polite"></p><p>二次行程 s=2t+0.2t(t−5)，三次行程 s=2t+0.04t(t−5)(t−2.5)。位置单位km，时间单位min。图形帮助观察这两个模型，一般结论仍需证明。</p></section>
+<footer><strong>必须观察的关系</strong><p><code>Q3-1-01</code> 拖动同一个时刻，比较位置差和速度差。两车同速时是否必须处在同一位置？切换模型，检查匹配点是否仍在正中。一般存在性依据请回到Notebook的减直线证明。</p><a href="https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N3-1/notebook/N3-1_%E5%8C%BA%E9%97%B4%E6%B5%8B%E9%80%9F.ipynb">返回Notebook文件</a></footer><script src="https://chengqian212.github.io/xin-gaoshu-yuanliu/N3-1/%E4%BA%A4%E4%BA%92/%E4%BA%A4%E4%BA%92.js"></script></body></html>

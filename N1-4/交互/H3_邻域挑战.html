@@ -1,0 +1,31 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>邻域挑战</title><link rel="stylesheet" href="https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-4/%E4%BA%A4%E4%BA%92/panel.css"></head><body><main>
+<h1>选好范围，再在里面挑一个角度</h1>
+<p>先预测当前 δ 能否在指定误差内控制整段输入，再改 ε 或 δ。接着移动具体的 x，比较单个点的误差与整段的充分保证。</p>
+<div class="controls"><label>允许误差 ε<select id="eps"><option value="0.1">0.1</option><option value="0.01" selected>0.01</option><option value="0.0001">0.0001</option><option value="0.03125">0.03125</option></select></label><label>候选 δ / 弧度<input id="delta" type="number" min="0.00000001" max="1" step="any" value="0.1"></label><label>范围内的输入 <output id="xout"></output><input id="position" type="range" min="-100" max="100" step="1" value="70"></label><button id="reset">恢复初始值</button></div>
+<p id="error" class="error" aria-live="polite"></p><div id="status" class="status" aria-live="polite"></div>
+<div class="workspace"><section><div id="graph"></div><p class="note">蓝线为有限样本误差，橙线为 x²/2，红线为 ε。曲线相近时也要按公式判断。</p></section><section><h2>具体输入与整段范围</h2><div id="values"></div></section></div>
+<details><summary>观察以后再展开</summary><p>当 0 &lt; δ ≤ 1 且 δ² ≤ 2ε 时，对每个 0 &lt; |x| &lt; δ 都有误差 ≤ x²/2 &lt; δ²/2 ≤ ε。严格小于号来自输入不含端点。证书未通过时，只表示这份充分条件不适用，不能单凭它断言候选范围失败。滑块在中央时 x=0，原比值无定义。</p></details>
+<p class="foot">1-4-C1　先试 ε=0.01、δ=0.1，再只把 ε 收紧到 0.0001。分别观察具体点和整段保证怎样变化。</p>
+</main><script src="https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-4/%E4%BA%A4%E4%BA%92/common.js"></script><script>
+function render(){
+ const raw=$('delta').value,d=Number(raw),eps=Number($('eps').value);
+ if(!raw||!Number.isFinite(d)||d<=0||d>1){$('error').textContent='δ 请输入不超过 1 的正数。';$('status').className='status';$('status').textContent='当前输入尚未形成有效范围。';$('values').innerHTML='';$('graph').innerHTML='';return;}
+ $('error').textContent='';const ok=certified(raw,$('eps').value),x=d*Number($('position').value)/101;
+ $('status').className=ok?'status good':'status';
+ $('status').textContent=ok?'二次界已经保证整段非零输入合格。':'此充分条件未能保证整段；仍可比较具体输入。';
+ $('xout').textContent=x.toPrecision(5)+' rad';
+ const err=x===0?null:Math.abs(1-sinc(x));
+ $('values').innerHTML=`<table><tr><th>δ²/2</th><td>${fmt(d*d/2,10)}</td></tr><tr><th>ε</th><td>${fmt(eps,10)}</td></tr><tr><th>x</th><td>${x.toPrecision(7)}</td></tr><tr><th>所选点误差</th><td>${err===null?'x=0，原比值无定义':err.toPrecision(7)}</td></tr></table><p>${err===null?'请移开零点再比较。':err<eps?'当前这个点的数值误差小于 ε。':'当前这个点的数值误差未小于 ε。'}</p>`;
+ const maxY=Math.max(eps*1.2,d*d*.6),X=v=>55+(v+d)/(2*d)*490,Y=v=>265-v/maxY*220;
+ let g='<svg viewBox="0 0 600 320" role="img" aria-label="邻域中的样本误差和理论上界"><path d="M55 35V265H555" fill="none" stroke="#8197a3"/>';
+ for(const [fn,color] of [[v=>Math.abs(1-sinc(v)),'#287b9a'],[v=>v*v/2,'#ca802e']]){
+   const points=Array.from({length:201},(_,j)=>{const v=d*(j-100)/101;return `${X(v)},${Y(fn(v))}`;}).join(' ');
+   g+=`<polyline points="${points}" fill="none" stroke="${color}" stroke-width="2.5"/>`;
+ }
+ g+=`<path d="M55 ${Y(eps)}H555" stroke="#bd4b43" stroke-dasharray="6 4"/><text x="565" y="${Y(eps)+5}">ε</text>`;
+ if(err!==null)g+=`<circle cx="${X(x)}" cy="${Y(err)}" r="5" fill="#163e53"/>`;
+ g+=`<circle cx="${X(0)}" cy="${Y(0)}" r="4" fill="white" stroke="#287b9a"/><text x="45" y="291">−δ</text><text x="298" y="291">0</text><text x="545" y="291">δ</text><text x="260" y="315">x / 弧度</text><text x="60" y="23">比值的绝对误差</text></svg>`;$('graph').innerHTML=g;
+}
+for(const id of ['eps','delta','position'])$(id).addEventListener('input',render);
+$('reset').addEventListener('click',()=>{$('eps').value='0.01';$('delta').value='0.1';$('position').value=70;render();});render();
+</script></body></html>

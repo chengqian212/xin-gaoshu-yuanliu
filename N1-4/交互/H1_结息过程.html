@@ -1,0 +1,30 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>结息过程</title><link rel="stylesheet" href="https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-4/%E4%BA%A4%E4%BA%92/panel.css"></head><body><main>
+<h1>同一年里，利息何时加入本金？</h1>
+<p>固定本金 1、名义年利率 100% 和期限 1 年。先预测半年时，两种安排分别已经结息几次，再拖动时间滑块。</p>
+<div class="controls"><label>每年结息次数 n <output id="nout">4</output><input id="n" type="range" min="1" max="48" step="1" value="4"></label><label>经过的时间 <output id="tout">0.25 年</output><input id="time" type="range" min="0" max="100" step="1" value="25"></label><button id="reset">恢复初始值</button></div>
+<div class="workspace"><section><div id="graph"></div><p class="note"><span style="color:#227e87">蓝绿线为 n 次</span>，<span style="color:#cf792d">橙线为 2n 次</span>。只有结息时金额才跳升，圆点表示当前时刻。</p></section><section><h2>这一时刻的金额</h2><div id="values"></div><p>每段利率分别为 1/n 和 1/(2n)。时间推进时，本金和年利率都没有改变。</p></section></div>
+<details><summary>观察以后再展开</summary><p>更早结出的利息会参加下一段增长，因此要同时看结息时刻和每段利率。有限段数仍是离散安排；金额存在有限极限的依据见正文的一般证明。</p></details>
+<p class="foot">1-4-E1　观察时间为 0、0.5、1 年时已发生的结息次数，再回到 Notebook 比较年末增量。</p>
+</main><script src="https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-4/%E4%BA%A4%E4%BA%92/common.js"></script><script>
+function render(){
+ const n=Number($('n').value),t=Number($('time').value)/100;
+ $('nout').textContent=n;$('tout').textContent=t.toFixed(2)+' 年';
+ const X=s=>55+510*s,Y=v=>285-(v-1)*110;
+ let drawing='<svg viewBox="0 0 620 330" role="img" aria-label="n 与 2n 次结息的金额阶梯图">';
+ drawing+='<path d="M55 35V285H575" fill="none" stroke="#8199a5"/>';
+ for(const v of [1,2,3])drawing+=`<text x="25" y="${Y(v)+5}">${v}</text>`;
+ for(const v of [0,.5,1])drawing+=`<text x="${X(v)-8}" y="310">${v}</text>`;
+ for(const [count,color] of [[n,'#227e87'],[2*n,'#cf792d']]){
+   let path=`M${X(0)} ${Y(1)}`;
+   for(let j=1;j<=count;j++)path+=`H${X(j/count)}V${Y((1+1/count)**j)}`;
+   const current=(1+1/count)**Math.min(count,Math.floor(count*t+1e-10));
+   drawing+=`<path d="${path}" fill="none" stroke="${color}" stroke-width="2.5"/><circle cx="${X(t)}" cy="${Y(current)}" r="5" fill="${color}"/>`;
+ }
+ drawing+=`<path d="M${X(t)} 35V285" stroke="#536b7a" stroke-dasharray="4 5"/><text x="270" y="327">时间 / 年</text><text x="58" y="24">金额 / 初始本金</text></svg>`;
+ $('graph').innerHTML=drawing;
+ const row=count=>{const settled=Math.min(count,Math.floor(count*t+1e-10));return `<tr><td>${count} 次</td><td>${settled}</td><td>${fmt((1+1/count)**settled)}</td></tr>`;};
+ $('values').innerHTML='<table><tr><th>安排</th><th>已结息次数</th><th>当前金额</th></tr>'+row(n)+row(2*n)+'</table>';
+}
+$('n').addEventListener('input',render);$('time').addEventListener('input',render);
+$('reset').addEventListener('click',()=>{$('n').value=4;$('time').value=25;render();});render();
+</script></body></html>

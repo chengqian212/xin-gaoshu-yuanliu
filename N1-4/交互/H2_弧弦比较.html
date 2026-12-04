@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>弧弦比较</title><link rel="stylesheet" href="https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-4/%E4%BA%A4%E4%BA%92/panel.css"></head><body><main>
+<h1>缩小角，分清弧、弦与竖直线段</h1>
+<p>先预测角减半以后，BC/弧长与整弦/弧长的变化，再拖动 B。单位圆的半径和左侧绘图比例保持不变。</p>
+<div class="controls"><label>角 x / 弧度 <output id="xout">0.80</output><input id="x" type="range" min="0.02" max="1.20" step="0.01" value="0.80"></label><button id="half">角减半</button><button id="reset">恢复初始值</button></div>
+<div class="workspace"><section><div id="graph"></div><p class="note">橙色为弧，深蓝虚线为整条弦，蓝色竖线为 BC，紫色竖线为切线段 AD。</p></section><section><h2>同一角度下的比较</h2><div id="values"></div></section></div>
+<details><summary>观察以后再展开</summary><p>BC 与整条弦端点不同。面积包含关系给出 cos(x) &lt; sin(x)/x &lt; 1，整弦/弧长则是 sin(x/2)/(x/2)。把角缩小后再按半角代入，才能接回整弦。一般极限由正文的夹逼与误差界证明。</p></details>
+<p class="foot">1-4-E5　必须观察线段的端点以及两种比值的分母。这里一直使用弧度与 0 &lt; x &lt; π/2。</p>
+</main><script src="https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-4/%E4%BA%A4%E4%BA%92/common.js"></script><script>
+function render(){
+ const x=Number($('x').value),c=Math.cos(x),s=Math.sin(x),t=Math.tan(x);
+ $('xout').textContent=x.toFixed(2);
+ const X=v=>60+120*v,Y=v=>345-120*v;
+ let g='<svg viewBox="0 0 500 405" role="img" aria-label="固定比例单位圆中的弧弦面积关系">';
+ g+=`<path d="M${X(0)} ${Y(0)}L${X(1)} ${Y(0)}L${X(1)} ${Y(t)}Z" fill="#ede5f5" stroke="#9471ad"/>`;
+ g+=`<path d="M${X(0)} ${Y(0)}L${X(1)} ${Y(0)}A120 120 0 0 0 ${X(c)} ${Y(s)}Z" fill="#ffe4bf"/>`;
+ g+=`<path d="M${X(0)} ${Y(0)}L${X(1)} ${Y(0)}L${X(c)} ${Y(s)}Z" fill="#c4e2e0"/>`;
+ g+=`<path d="M${X(1)} ${Y(0)}A120 120 0 0 0 ${X(c)} ${Y(s)}" fill="none" stroke="#ce7b24" stroke-width="4"/>`;
+ g+=`<path d="M${X(c)} ${Y(s)}V${Y(0)}" stroke="#337bad" stroke-width="3"/><path d="M${X(1)} ${Y(0)}V${Y(t)}" stroke="#895da5" stroke-width="3"/>`;
+ g+=`<path d="M${X(1)} ${Y(0)}L${X(c)} ${Y(s)}" stroke="#173b50" stroke-width="2" stroke-dasharray="4 4"/>`;
+ g+=`<circle cx="${X(c)}" cy="${Y(s)}" r="4" fill="#173b50"/><path d="M${X(c)} ${Y(s)}L300 190" stroke="#8096a1"/>`;
+ g+=`<text x="38" y="367">O</text><text x="194" y="349">A</text><text x="302" y="186">B</text><text x="${X(c)-6}" y="390">C</text><text x="196" y="${Math.max(20,Y(t)-8)}">D</text>`;
+ g+='<text x="255" y="18">相同的 0 至 1 比值尺</text>';
+ for(const [label,value,y,color] of [['cos(x)',c,60,'#25857d'],['BC / 弧',s/x,110,'#337bad'],['整弦 / 弧',sinc(x/2),160,'#ce7b24']]){
+   g+=`<text x="255" y="${y-15}">${label}</text><path d="M260 ${y}H460" stroke="#b2c5ce"/><circle cx="${260+200*value}" cy="${y}" r="4" fill="${color}"/>`;
+ }
+ g+='<text x="280" y="265">OA = OB = 1</text><text x="280" y="295">弧长 = x</text><text x="280" y="325">整弦 = 2sin(x/2)</text></svg>';
+ $('graph').innerHTML=g;
+ const rows=[['内三角形面积',s/2],['扇形面积',x/2],['外三角形面积',t/2],['cos(x)',c],['BC / 弧长',s/x],['整弦 / 弧长',sinc(x/2)]];
+ $('values').innerHTML='<table>'+rows.map(([name,v])=>`<tr><th>${name}</th><td>${fmt(v)}</td></tr>`).join('')+'</table><p class="formula">cos(x) &lt; sin(x)/x &lt; 1</p>';
+}
+$('x').addEventListener('input',render);$('half').addEventListener('click',()=>{$('x').value=Math.max(.02,Number($('x').value)/2);render();});
+$('reset').addEventListener('click',()=>{$('x').value='.80';render();});render();
+</script></body></html>

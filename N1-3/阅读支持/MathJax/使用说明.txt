@@ -1,0 +1,1 @@
+MathJax 2.7.9，来自npm官方mathjax包。用于本地阅读预览的公式排版。Apache-2.0许可见LICENSE。保留目录关系。

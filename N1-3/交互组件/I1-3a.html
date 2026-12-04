@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>I1-3a · 给定精度，选择输入半径</title><style>
+:root{color-scheme:light;--ink:#19304b;--blue:#166fa7;--orange:#a94d13;--green:#176d51}
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:var(--ink);font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:920px;margin:auto;padding:22px}h1{font-size:clamp(23px,4vw,32px);line-height:1.35;margin:0 0 12px}h2{font-size:20px;margin:18px 0 10px}p{margin:10px 0}.tag{color:var(--blue);font-size:14px;letter-spacing:.06em}
+section{background:#fff;padding:18px;margin:16px 0;border-radius:12px}.row{display:flex;gap:18px;flex-wrap:wrap;align-items:center}label{display:block;flex:1;min-width:170px}input,select,textarea,button{font:inherit;max-width:100%}input[type=number],select,textarea{width:100%;padding:8px;border:1px solid #8a9bb0;border-radius:6px}input[type=range]{width:100%;min-height:44px}textarea{min-height:76px;resize:vertical}button{min-height:44px;padding:8px 16px;border:0;border-radius:7px;background:var(--blue);color:#fff;cursor:pointer}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #dd8e39;outline-offset:3px}
+canvas{display:block;width:100%;height:290px;margin:14px 0}output{display:block;white-space:pre-line;background:#edf5fa;padding:14px;border-left:4px solid var(--blue);overflow-wrap:anywhere}.hint{font-size:14px;color:#52657b}summary{cursor:pointer;min-height:44px;padding:8px 0}.error{color:#a32a20}[hidden]{display:none!important}fieldset{border:0;padding:0;margin:0}small{font-size:14px}@media(max-width:480px){main{padding:12px}section{padding:12px}.row{gap:10px}canvas{height:260px}}
+main{max-width:1100px;padding:14px}h1{font-size:25px}section{margin:10px 0;padding:12px}h2{margin:0 0 8px}canvas{height:240px;margin:6px 0}output{padding:9px}.workgrid{display:grid;grid-template-columns:1.5fr 1fr;gap:14px;align-items:start}.workgrid section{min-width:0}textarea{min-height:90px} @media(max-width:700px){.workgrid{grid-template-columns:1fr}canvas{height:260px}} </style></head><body><main>
+<div class="tag">高数源流 · 1.3 · I1-3a</div><h1>给定精度，选择输入半径</h1><p>f(x)=2x+1，x₀=1，A=3。先给定 ε>0，再选择 δ>0，要求全部 0<|x−1|<δ 都满足 |f(x)−3|<ε。</p>
+<section><h3>预测题 <code>1-3-Y2</code>　同样大小的输入半径够用吗？</h3><label for="prediction">先猜 δ=ε 是否合格？找到一个合格输入，够不够？</label><select id="prediction"><option value="">先选择预测</option><option value="no">不能保证</option><option value="yes">能够保证</option><option value="depends">需要区分方向或条件</option></select><p id="guessError" class="error" role="alert"></p><button id="reveal">选好预测，开始观察</button></section>
+<div class="workgrid"><section id="activity" hidden><h2>调整与观察</h2><details><summary>参数范围</summary><p>参数均无单位。ε：0.1–2，默认 1；δ：0.05–2，默认 1。</p></details><div class="row"><label>精度 ε <input id="eps" type="range" min="1" max="20" value="10"><span id="ev"></span></label><label>输入半径 δ <input id="delta" type="range" min="1" max="40" value="20"><span id="dv"></span></label></div><button id="same">尝试 δ=ε</button><p>蓝色横带：|y−3|&lt;ε；橙色竖带：0&lt;|x−1|&lt;δ。空心点为排除的中心或边界。</p><canvas id="graph" role="img" aria-label="参数控制的函数图像，详细关系见下方文字结果"></canvas><output id="result" aria-live="polite"></output><p class="hint">曲线是有限视窗中的浮点采样示意；下方判定依据解析关系，采样不代替全称证明。</p></section>
+<section id="followup" hidden><h2>回到定义 · I1-3a-Q</h2><label for="explanation">为什么 δ=ε/2 的开区间仍满足严格误差要求？中心点算不算？</label><p id="explanation">把理由写在Notebook本题旁，再展开解释核对。</p><details><summary>预测题解析</summary><p>不等式来自 |x−1|<δ，因此 2|x−1|<2δ=ε；半径的边界不包含在内。条件 0<|x−1| 排除了中心点。一个合格样本无法证明全部输入合格。</p></details></section>
+</div><button id="reset">重新预测</button>
+<p id="observationNote" class="hint" hidden>必须观察的关系是半径能否控制全部输入。观察题 <code>I1-3a-Q</code>，解释中心与边界为何不计入。</p></main><script>
+const $=id=>document.getElementById(id);
+function plot(draw){const c=$('graph'),r=c.getBoundingClientRect(),d=devicePixelRatio||1;c.width=r.width*d;c.height=r.height*d;const ctx=c.getContext('2d');ctx.scale(d,d);draw(ctx,r.width,r.height);}
+function chart(ctx,w,h,x0,x1,y0,y1){const pad=38,X=x=>pad+(x-x0)/(x1-x0)*(w-2*pad),Y=y=>h-pad-(y-y0)/(y1-y0)*(h-2*pad);ctx.font='13px system-ui';ctx.lineWidth=1;ctx.strokeStyle='#a3b0bf';ctx.fillStyle='#19304b';ctx.beginPath();ctx.moveTo(pad,pad);ctx.lineTo(pad,h-pad);ctx.lineTo(w-pad,h-pad);ctx.stroke();for(let i=0;i<=4;i++){let x=x0+(x1-x0)*i/4,y=y0+(y1-y0)*i/4;const fmt=v=>Math.abs(v)>=1000?v.toExponential(1):v.toFixed(1);if(w>450||i%2===0)ctx.fillText(fmt(x),Math.min(w-48,Math.max(2,X(x)-14)),h-14);if(w>450||i%2===0)ctx.fillText(fmt(y),1,Y(y)+4);}return {X,Y,pad};}
+function line(ctx,pts,color='#166fa7',dash=[]){ctx.strokeStyle=color;ctx.lineWidth=2;ctx.setLineDash(dash);ctx.beginPath();pts.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.stroke();ctx.setLineDash([]);}
+function dot(ctx,x,y,color='#a94d13',open=false){ctx.beginPath();ctx.arc(x,y,5,0,2*Math.PI);ctx.fillStyle=open?'#fff':color;ctx.strokeStyle=color;ctx.fill();ctx.stroke();}
+function reveal(){if(!$('prediction').value.trim()){$('guessError').textContent='请先选择预测，再查看。';$('prediction').focus();return;}$('guessError').textContent='';$('activity').hidden=false;$('followup').hidden=false;$('observationNote').hidden=false;update();$('reveal').closest('section').hidden=true;}
+$('reveal').addEventListener('click',reveal);window.addEventListener('resize',()=>{if(!$('activity').hidden)update();});
+
+
+function update(){const E=+$('eps').value,D=+$('delta').value,e=E/10,d=D/20;
+$('ev').textContent=e.toFixed(2);$('dv').textContent=d.toFixed(2);
+const ok=D<=E;
+let message=`解析判定 δ ${ok?'≤':'>'} ε/2，${ok?'全部输入合格':'不能保证全部输入'}。\n`;
+if(ok)message+='任意 0<|x−1|<δ，有 |f(x)−3|=2|x−1|<2δ≤ε。中心 x=1 不计入。边界不属于开区间，因此 δ=ε/2 也合格。';
+else {const distance=(E+D)/40,x=1+distance;message+=`解析反例 取 x=1+(ε/2+δ)/2=${x.toFixed(4)}。其距离 ${distance.toFixed(4)}<δ，但误差 ${(2*distance).toFixed(4)}>ε。`;}
+$('result').textContent=message;
+plot((ctx,w,h)=>{const {X,Y,pad}=chart(ctx,w,h,-1.2,3.2,-2,8);ctx.fillStyle='#166fa71c';ctx.fillRect(pad,Y(3+e),w-2*pad,Y(3-e)-Y(3+e));ctx.fillStyle='#a94d131c';ctx.fillRect(X(1-d),pad,X(1+d)-X(1-d),h-2*pad);line(ctx,[[X(-1.2),Y(-1.4)],[X(3.2),Y(7.4)]]);[3-e,3+e].forEach(y=>line(ctx,[[pad,Y(y)],[w-pad,Y(y)]],'#166fa7',[5,4]));[1-d,1+d].forEach(x=>{line(ctx,[[X(x),pad],[X(x),h-pad]],'#a94d13',[5,4]);dot(ctx,X(x),Y(2*x+1),'#a94d13',true);});dot(ctx,X(1),Y(3),'#19304b',true);if(!ok){const x=1+(E+D)/40;dot(ctx,X(x),Y(2*x+1),'#a32a20');}});
+}
+['eps','delta'].forEach(id=>$(id).addEventListener('input',update));$('same').onclick=()=>{$('delta').value=2*+$('eps').value;update();};
+$('reset').onclick=()=>{$('prediction').value='';$('guessError').textContent='';$('activity').hidden=true;$('followup').hidden=true;$('observationNote').hidden=true;$('reveal').closest('section').hidden=false;document.querySelectorAll('details').forEach(e=>e.open=false);};
+</script></body></html>

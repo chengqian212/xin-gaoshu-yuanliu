@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>N1-1 前沿问题卡｜函数的五稿，接到今天</title>
+<style>
+    :root{color-scheme:light}*{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;background:#f3f5f4;color:#25343a;font:17px/1.85 system-ui,"Microsoft YaHei",sans-serif}
+    main{max-width:1020px;margin:auto;padding:38px 48px 70px;background:white;min-height:100vh}
+    h1,h2{line-height:1.5;color:#174b50}h1{font-size:1.8rem}h2{font-size:1.3rem;margin-top:2.1em;scroll-margin-top:20px}
+    a{color:#087c82;overflow-wrap:anywhere}a:hover{text-decoration-thickness:2px}
+    nav{padding:14px 18px;background:#edf6f5;border-radius:8px;display:flex;flex-wrap:wrap;gap:12px 22px;margin:24px 0}
+    blockquote{margin:18px 0;padding:8px 20px;background:#f0f7f7;border-left:4px solid #90bcb8}
+    hr{border:0;border-top:1px solid #dce5e2;margin:36px 0}
+    table{border-collapse:collapse;width:100%;font-size:.94rem}th,td{border:1px solid #d5dfdb;padding:10px 14px;vertical-align:top;text-align:left}th{background:#edf4f1}
+    .table-scroll{overflow-x:auto}code{font-size:.92em;background:#f0f3f2;padding:2px 5px;border-radius:3px}li{margin:8px 0}
+    mjx-container{max-width:100%}mjx-container[display="true"]{overflow:auto}
+    @media(max-width:640px){body{font-size:16px}main{padding:22px 18px 44px}h1{font-size:1.5rem}h2{font-size:1.18rem}th,td{padding:8px}table{min-width:580px}}
+    </style>
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head><body><main><h1>1-1 前沿问题卡｜函数的五稿，接到今天</h1><nav aria-label="问题卡导航"><a href="#p1">1-1-P1</a><a href="#p2">1-1-P2</a><a href="#p3">1-1-P3</a><a href="#p4">1-1-P4</a></nav>
+<blockquote>
+<p>配套 <a href="https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-1_%E5%87%BD%E6%95%B0%E7%9A%84%E4%BA%94%E7%A8%BF.ipynb">N1-1 函数的五稿</a>。每张卡讲一件事：这个问题从本节历史的哪一处长出来，今天走到了哪里，以及<strong>你现在就能做的一小步</strong>。
+难度：🟢 学完本节即可上手　🟡 需要查资料或写较多代码　🔴 研究级，只读懂问题本身</p>
+</blockquote>
+<hr />
+<h2 id="p1"><code>1-1-P1</code>　傅里叶说"任意函数都能展开"，到底对不对？　🟡</h2>
+<p><strong>从哪一幕长出来</strong>：第三幕。傅里叶 1807 年的断言没有证明；狄利克雷 1829 年只证明了"足够好"的函数可以。</p>
+<p><strong>一百五十年的接力</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>年份</th>
+<th>人物</th>
+<th>进展</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1829</td>
+<td>狄利克雷</td>
+<td>分段单调、有限个间断点的函数，傅里叶级数收敛</td>
+</tr>
+<tr>
+<td>1873</td>
+<td>杜布瓦–雷蒙</td>
+<td>构造出<strong>连续</strong>函数，其傅里叶级数在某点发散。连续还不够</td>
+</tr>
+<tr>
+<td>1915</td>
+<td>卢津</td>
+<td>猜想：平方可积函数的傅里叶级数<strong>几乎处处</strong>收敛</td>
+</tr>
+<tr>
+<td>1923 / 1926</td>
+<td>柯尔莫哥洛夫</td>
+<td>构造出可积函数，其傅里叶级数几乎处处（后来是处处）发散</td>
+</tr>
+<tr>
+<td>1966</td>
+<td>卡尔松</td>
+<td>证明卢津猜想（卡尔松定理）。证明极其艰深</td>
+</tr>
+<tr>
+<td>2025 前后</td>
+<td>van Doorn 等（17 位主要贡献者）</td>
+<td>在 Lean 中完成<strong>广义卡尔松定理</strong>的形式化，每一步都由计算机检查</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>状态</strong>：已解决，并且刚刚被机器完整验证。这是"AI 与形式化数学"时代最有代表性的大型项目之一。</p>
+<p><strong>你能做的一小步</strong></p>
+<ol>
+<li>打开项目蓝图（blueprint），找到经典卡尔松定理的陈述，用中文复述。它的假设里，"函数"指的是哪一类函数？</li>
+<li>对照本节的终稿定义：形式化时，"几乎处处"和"定义域"是怎样写进去的？</li>
+<li>（🟡）用 N1-1 的代码，对 $f(x)=|x|$ 和方波分别算 $S_N(0.5)$，观察两者收敛的快慢。</li>
+</ol>
+<p><strong>链接</strong>：项目主页 <a href="https://reservoir.lean-lang.org/@fpvandoorn/carleson">https://reservoir.lean-lang.org/@fpvandoorn/carleson</a> ；蓝图 <a href="https://florisvandoorn.com/carleson/blueprint/">https://florisvandoorn.com/carleson/blueprint/</a></p>
+<hr />
+<h2 id="p2"><code>1-1-P2</code>　吉布斯现象：机器画错了，还是数学本来如此？　🟢</h2>
+<p><strong>从哪一幕长出来</strong>：第三幕，预测题 Y2。</p>
+<p><strong>历史线</strong>：威尔布拉罕（1848）最早分析，无人注意 → 迈克耳孙的谐波分析仪与《自然》上的通信（1898）→ 吉布斯在《自然》上的更正（1899）→ 博谢完整分析并命名（1906）→ 卡斯洛（1925）指出发现权应归威尔布拉罕。</p>
+<p><strong>今天</strong>：只要用有限个频率去表示有跳跃的信号，就会出现吉布斯尖角。图像压缩中边缘附近的"振铃"、磁共振成像重建中的环状伪影，都和它有关。如何在保持边缘的同时抑制尖角，至今仍是数值分析和信号处理中的研究方向（例如用滤波、Fejér 平均或非线性重建）。</p>
+<p><strong>你能做的一小步</strong></p>
+<ol>
+<li>（🟢）把方波的部分和换成 <strong>Fejér 平均</strong>（前 $N$ 个部分和的平均），尖角还在吗？最大值变成多少？</li>
+<li>（🟡）读威尔布拉罕 1848 年的论文首页（链接见下），他是怎样发现这个现象的？</li>
+<li>讨论：为什么"机器出错"在当时是一个合理的猜测？如果今天你的程序画出了尖角，你会怎样判断是 bug 还是数学？</li>
+</ol>
+<p><strong>链接</strong>：历史综述 <a href="https://en.wikipedia.org/wiki/Gibbs_phenomenon">https://en.wikipedia.org/wiki/Gibbs_phenomenon</a> ；Encyclopedia of Mathematics <a href="https://encyclopediaofmath.org/wiki/Gibbs_phenomenon">https://encyclopediaofmath.org/wiki/Gibbs_phenomenon</a></p>
+<hr />
+<h2 id="p3"><code>1-1-P3</code>　Mathlib 为什么规定 $\log 0 = 0$？　🟢</h2>
+<p><strong>从哪一幕长出来</strong>：第五幕，思维实验 E4 与核心计算 C4。</p>
+<p><strong>问题</strong>：在 Lean 的数学库 Mathlib 里，<code>Real.log</code> 定义在整个实数轴上：$\log 0=0$，$\log(-x)=\log x$。于是定理 <code>Real.log_pow</code> 写作 $\log(x^n)=n\log x$，<strong>不带任何条件</strong>，而同济习题 1—1 第 2 题说 $\lg x^2$ 与 $2\lg x$ 不是同一个函数。类似地，Mathlib 中 $x/0=0$。</p>
+<p><strong>为什么这样做</strong>：如果每个函数都只在"有意义"的地方定义，每用一次 log 或除法就得附上一个"$x&gt;0$"或"$y\neq0$"的证明，形式化会极其繁琐。把函数扩充到整个定义域、在"无意义"处放一个约定值（俗称垃圾值），再把条件放到<strong>需要它的定理</strong>里，是形式化数学社区的主流做法。这一选择至今仍有讨论。</p>
+<p><strong>状态</strong>：设计选择，不是对错问题。它恰好是本节"定义域是函数身份的一部分"的现代注脚。</p>
+<p><strong>你能做的一小步</strong></p>
+<ol>
+<li>（🟢）列出 Mathlib 的 log 与同济的 $\lg$ 的全部差异：定义域、在负数和 0 处的取值、底数。</li>
+<li>（🟢）找出一条<strong>仍然需要</strong> $x&gt;0$ 条件的 log 定理（提示：$\log$ 的单调性、$\exp(\log x)=x$）。为什么它离不开这个条件？</li>
+<li>（🟡）在 Lean 4 网页版中输入 <code>example : Real.log 0 = 0 := Real.log_zero</code> 等语句，亲自验证这些约定 ⚠（具体定理名以当前 Mathlib 为准）。</li>
+</ol>
+<p><strong>链接</strong>：Mathlib 文档 <code>Mathlib/Analysis/SpecialFunctions/Log/Basic</code>：<a href="https://florisvandoorn.com/LeanCourse24/docs/Mathlib/Analysis/SpecialFunctions/Log/Basic.html">https://florisvandoorn.com/LeanCourse24/docs/Mathlib/Analysis/SpecialFunctions/Log/Basic.html</a> ；Kevin Buzzard 关于除以零的博客（Xena Project，2020）⚠</p>
+<hr />
+<h2 id="p4"><code>1-1-P4</code>　薛定谔方程的卡尔松问题　🔴</h2>
+<p><strong>从哪一幕长出来</strong>：P1 的"逐点收敛"问题，换一个方程再问一次。</p>
+<p><strong>问题</strong>：自由薛定谔方程的解 $u(x,t)$ 由初值 $f$ 决定。问：当 $t\to0$ 时，$u(x,t)$ 是否<strong>几乎处处</strong>收敛到 $f(x)$？初值需要"多光滑"（用索伯列夫指数 $s$ 衡量）？这个问题由卡尔松在 1980 年前后提出，一维情形当时就已解决（$s\ge 1/4$）⚠。</p>
+<p><strong>进展</strong>：二维由 Du–Guth–Li（<em>Annals</em> 2017）解决；高维由 <strong>Du 和 Zhang（张瑞祥）</strong> 在 <em>Annals of Mathematics</em> 189 (2019) 中证明：$s&gt;\frac{n}{2(n+1)}$ 即可。由于 Bourgain 的反例，这个结果除端点外是最优的。证明用到多线性挂谷估计、decoupling 和尺度归纳。</p>
+<p><strong>状态</strong>：除端点情形外已解决。端点和相关的"发散集维数"问题仍在研究中。</p>
+<p><strong>你能做的一小步</strong></p>
+<ol>
+<li>（🟡）在一维用快速傅里叶变换数值求解自由薛定谔方程：取一个有跳跃的初值（例如方波），画出 $t=10^{-1},10^{-2},10^{-3}$ 时的 $|u(x,t)|$。在跳跃点附近，你看到了什么？和吉布斯尖角像吗？</li>
+<li>（🔴）读 Du–Zhang 论文的摘要和引言第一页，说出"$s$"衡量的是什么，以及为什么维数 $n$ 越高，要求的 $s$ 越大。</li>
+</ol>
+<p><strong>链接</strong>：Annals 页面 <a href="https://annals.math.princeton.edu/2019/189-3/p04">https://annals.math.princeton.edu/2019/189-3/p04</a> ；预印本 <a href="https://arxiv.org/abs/1805.02775">https://arxiv.org/abs/1805.02775</a></p>
+<hr />
+<h2>附：本节可以延伸的更多真实问题</h2>
+<ul>
+<li><strong>可计算分析</strong>：计算机能否判断两个实数相等？（与 Y3"计算机画不出 $D(x)$"相连）</li>
+<li><strong>魏尔斯特拉斯函数</strong>：处处连续、处处不可导的函数，其图像的豪斯多夫维数，由沈维孝在 <em>Math. Z.</em> 289 (2018) 中对经典情形完全解决。放在第二章「导数」的源流中展开。</li>
+</ul></main></body></html>

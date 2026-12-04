@@ -4,7 +4,7 @@
 - [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-1_%E5%87%BD%E6%95%B0%E7%9A%84%E4%BA%94%E7%A8%BF.ipynb)
 - 交互实验：[五稿判定机](https://chengqian212.github.io/xin-gaoshu-yuanliu/H1-1c_%E4%BA%94%E7%A8%BF%E5%88%A4%E5%AE%9A%E6%9C%BA.html) · [拨弦实验室](https://chengqian212.github.io/xin-gaoshu-yuanliu/H1-1a_%E6%8B%A8%E5%BC%A6%E5%AE%9E%E9%AA%8C%E5%AE%A4.html) · [狄利克雷显微镜](https://chengqian212.github.io/xin-gaoshu-yuanliu/H1-1b_%E7%8B%84%E5%88%A9%E5%85%8B%E9%9B%B7%E6%98%BE%E5%BE%AE%E9%95%9C.html)
 - [视频：方波是怎样长出来的](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/V1-1_%E6%96%B9%E6%B3%A2%E6%98%AF%E6%80%8E%E6%A0%B7%E9%95%BF%E5%87%BA%E6%9D%A5%E7%9A%84.mp4)
-- [前沿问题卡](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/1-1_%E5%89%8D%E6%B2%BF%E9%97%AE%E9%A2%98%E5%8D%A1.md)
+- [前沿问题卡](https://chengqian212.github.io/xin-gaoshu-yuanliu/1-1_%E5%89%8D%E6%B2%BF%E9%97%AE%E9%A2%98%E5%8D%A1.html)
 - 图片：[函数定义五稿](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/F1-1a_%E5%87%BD%E6%95%B0%E5%AE%9A%E4%B9%89%E4%BA%94%E7%A8%BF.png) · [傅里叶方波](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/F1-1b_%E5%82%85%E9%87%8C%E5%8F%B6%E6%96%B9%E6%B3%A2.png)
 - [问题索引](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/problems.json) · [Manim 源码](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/scenes_1_1.py)
 
@@ -82,10 +82,3 @@
 - [Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N2-2/notebook/N2-2_%E8%AE%B0%E5%8F%B7%E7%9A%84%E5%8A%9B%E9%87%8F.ipynb)
 - [在线阅读](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-2/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
 - [完整单元与素材](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N2-2)
-
-## N2-1 · 瞬时速度的悖论
-
-- [阅读教材](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-1/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
-- [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N2-1/notebook/N2-1_%E7%9E%AC%E6%97%B6%E9%80%9F%E5%BA%A6%E7%9A%84%E6%82%96%E8%AE%BA.ipynb)
-- [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N2-1)
-- 交互实验：[割线怎样靠近切线](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-1/%E4%BA%A4%E4%BA%92/I2-1b.html) · [同时接上高度与方向](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-1/%E4%BA%A4%E4%BA%92/G2-1a.html)

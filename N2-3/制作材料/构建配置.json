@@ -1,0 +1,152 @@
+{
+  "mode": "sources",
+  "metadata": {
+    "kernelspec": {
+      "display_name": "Python 3",
+      "language": "python",
+      "name": "python3"
+    },
+    "language_info": {
+      "name": "python",
+      "version": "3.12"
+    },
+    "revision": "2026-12-04-prose-format"
+  },
+  "cells": [
+    {
+      "id": "opening",
+      "cell_type": "markdown",
+      "path": "源稿/opening.md"
+    },
+    {
+      "id": "code-setup",
+      "cell_type": "code",
+      "path": "源稿/code-setup.py"
+    },
+    {
+      "id": "s1",
+      "cell_type": "markdown",
+      "path": "源稿/s1.md"
+    },
+    {
+      "id": "code-exp1",
+      "cell_type": "code",
+      "path": "源稿/code-exp1.py"
+    },
+    {
+      "id": "s1-after",
+      "cell_type": "markdown",
+      "path": "源稿/s1-after.md"
+    },
+    {
+      "id": "s2",
+      "cell_type": "markdown",
+      "path": "源稿/s2.md"
+    },
+    {
+      "id": "code-exp2",
+      "cell_type": "code",
+      "path": "源稿/code-exp2.py"
+    },
+    {
+      "id": "s2-after",
+      "cell_type": "markdown",
+      "path": "源稿/s2-after.md"
+    },
+    {
+      "id": "s3",
+      "cell_type": "markdown",
+      "path": "源稿/s3.md"
+    },
+    {
+      "id": "code-exp3",
+      "cell_type": "code",
+      "path": "源稿/code-exp3.py"
+    },
+    {
+      "id": "s3-after",
+      "cell_type": "markdown",
+      "path": "源稿/s3-after.md"
+    },
+    {
+      "id": "s4",
+      "cell_type": "markdown",
+      "path": "源稿/s4.md"
+    },
+    {
+      "id": "code-exp4",
+      "cell_type": "code",
+      "path": "源稿/code-exp4.py"
+    },
+    {
+      "id": "s4-after",
+      "cell_type": "markdown",
+      "path": "源稿/s4-after.md"
+    },
+    {
+      "id": "s5",
+      "cell_type": "markdown",
+      "path": "源稿/s5.md"
+    },
+    {
+      "id": "code-exp5",
+      "cell_type": "code",
+      "path": "源稿/code-exp5.py"
+    },
+    {
+      "id": "s5-after",
+      "cell_type": "markdown",
+      "path": "源稿/s5-after.md"
+    },
+    {
+      "id": "s6",
+      "cell_type": "markdown",
+      "path": "源稿/s6.md"
+    },
+    {
+      "id": "code-exp6",
+      "cell_type": "code",
+      "path": "源稿/code-exp6.py"
+    },
+    {
+      "id": "s6-after",
+      "cell_type": "markdown",
+      "path": "源稿/s6-after.md"
+    },
+    {
+      "id": "completion",
+      "cell_type": "markdown",
+      "path": "源稿/completion.md"
+    },
+    {
+      "id": "code-completion",
+      "cell_type": "code",
+      "path": "源稿/code-completion.py"
+    },
+    {
+      "id": "frontier",
+      "cell_type": "markdown",
+      "path": "源稿/frontier.md"
+    },
+    {
+      "id": "p1",
+      "cell_type": "markdown",
+      "path": "源稿/p1.md"
+    },
+    {
+      "id": "p2",
+      "cell_type": "markdown",
+      "path": "源稿/p2.md"
+    },
+    {
+      "id": "p3",
+      "cell_type": "markdown",
+      "path": "源稿/p3.md"
+    },
+    {
+      "id": "references",
+      "cell_type": "markdown",
+      "path": "源稿/references.md"
+    }
+  ]
+}

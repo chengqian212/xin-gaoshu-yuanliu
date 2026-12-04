@@ -24,3 +24,10 @@
 - [阅读教材](https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-3/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
 - [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-3/notebook/N1-3_%E6%97%A0%E7%A9%B7%E5%B0%8F%E6%98%AF%E4%B8%8D%E6%98%AF0.ipynb)
 - [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N1-3/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
+
+## N2-3 · 隐函数与参数方程
+
+- [阅读教材](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-3/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
+- [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N2-3/notebook/N2-3_%E9%9A%90%E5%87%BD%E6%95%B0%E4%B8%8E%E5%8F%82%E6%95%B0%E6%96%B9%E7%A8%8B.ipynb)
+- 交互实验：[叶形线](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-3/%E4%BA%A4%E4%BA%92/H1_%E5%8F%B6%E5%BD%A2%E7%BA%BF.html) · [梯子模型](https://chengqian212.github.io/xin-gaoshu-yuanliu/N2-3/%E4%BA%A4%E4%BA%92/H2_%E6%A2%AF%E5%AD%90.html)
+- [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N2-3)

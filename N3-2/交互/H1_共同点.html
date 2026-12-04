@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>共同点观察台</title>
+<style>body{font:17px/1.6 system-ui,sans-serif;margin:0;color:#173747;background:#f6f8fa}main{max-width:1060px;margin:auto;padding:24px}h1{font-size:1.6em;margin-top:0}.grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(270px,1fr);gap:24px;align-items:start}.box{background:white;border:1px solid #d2dce2;border-radius:8px;padding:18px;min-width:0}label{display:block;margin:12px 0}select,button,input{font:inherit;max-width:100%}select{width:100%;padding:8px}input[type=range]{width:100%}button{padding:8px 15px;margin:8px 8px 8px 0;cursor:pointer}button:disabled{cursor:default}canvas{display:block;width:100%;height:310px}table{width:100%;border-collapse:collapse;font-size:16px}td,th{text-align:left;border-bottom:1px solid #ddd;padding:5px}summary{cursor:pointer}.note{font-size:15px;color:#456}#feedback{font-weight:600;margin:6px 0}#status{margin:6px 0;font-size:15px}#reason{font-size:15px;line-height:1.5;margin:6px 0} @media(max-width:720px){main{padding:12px}.grid{grid-template-columns:1fr}canvas{height:290px}h1{font-size:1.35em}}</style></head>
+<body><main><h1>共同点观察台</h1><p><code>3-2-Y1 / Q3-2-01</code>　f(t)=t²+αt³，g(t)=t²，0≤t≤x。先预测内部的共同位置，再查看切线。</p>
+<div class="grid"><section class="box"><canvas id="plot" aria-label="参数曲线及两端割线，揭晓后增加共同点切线"></canvas><p class="note">横坐标 u=g(t)/x²，纵坐标 v=f(t)/x²。蓝线是参数曲线，橙色虚线连接两端；两坐标同时缩放，保留平行关系。</p></section>
+<section class="box"><label>右端点 x <output id="xLabel"></output><input aria-label="右端点 x" id="x" type="range" min="0.05" max="0.5" step="0.01" value="0.5"></label>
+<label>系数 α <output id="aLabel"></output><input aria-label="系数 α" id="alpha" type="range" min="-2" max="2" step="0.25" value="1"></label>
+<label for="guess">用当前参数预测共同点的位置</label><select id="guess"><option value="">先选择一项</option><option value="A">必须在中点</option><option value="B">由函数决定，未必是中点</option><option value="C">任意内部点都可以</option></select>
+<button id="reveal" disabled>揭晓并比较</button><button id="reset">重置</button><p id="status" role="status">先作预测，结果暂不显示。</p>
+<div id="result" hidden><p id="feedback"></p><table><tbody id="numbers"></tbody></table><p id="reason"></p></div></section></div>
+<details><summary>提示 1 · 方向</summary><p>在同一个右端点比较两者，若已不同，就要另找位置。</p></details>
+<details><summary>提示 2 · 关键步骤</summary><p>Q(x)=1+αx，D(t)=1+3αt/2。解等式以后，检查点是否在内部。</p></details>
+<details><summary>预测题解析</summary><p>α≠0 时，这一组函数给出 ξ=2x/3；α=0 时两个函数相同，任意内部点都可用。一个例子的固定比例不能推广到任意函数。</p></details>
+<p>请留意 Q(x)=D(ξ)，而 Q(x) 与 D(x) 一般不同。<code>3-2-G1</code> 请比较 α=1 与 α=0，解释唯一性改变后，共同点定理仍然保证了什么。请回到 Notebook 对照解释自查。</p>
+</main><script>
+const $=id=>document.getElementById(id);let revealed=false;
+const p=()=>({x:Number($('x').value),a:Number($('alpha').value)});
+function lock(){revealed=false;$('guess').value='';$('reveal').disabled=true;$('result').hidden=true;$('status').textContent='参数已更新，请先作新的预测。';update();}
+function update(){const{x,a}=p();$('xLabel').textContent=x.toFixed(2);$('aLabel').textContent=a.toFixed(2);draw();}
+function draw(){const{x,a}=p(),c=$('plot'),w=c.clientWidth,h=c.clientHeight,d=devicePixelRatio||1;c.width=w*d;c.height=h*d;const ctx=c.getContext('2d');ctx.scale(d,d);ctx.clearRect(0,0,w,h);
+const X=u=>46+u*(w-65),Y=v=>h-38-(v+.18)*(h-65)/2.35;
+ctx.strokeStyle='#a6b7c0';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(X(0),Y(2.1));ctx.lineTo(X(0),Y(0));ctx.lineTo(X(1.04),Y(0));ctx.stroke();ctx.fillStyle='#173747';ctx.font='13px system-ui';ctx.fillText('u',w-18,Y(0)-5);ctx.fillText('v',30,18);ctx.fillText('0',X(0)-14,Y(0)+16);ctx.fillText('1',X(1)-4,Y(0)+16);
+ctx.strokeStyle='#177b9a';ctx.lineWidth=2;ctx.beginPath();for(let i=0;i<=180;i++){const s=i/180,u=s*s,v=u+a*x*s*s*s;i?ctx.lineTo(X(u),Y(v)):ctx.moveTo(X(u),Y(v));}ctx.stroke();
+ctx.strokeStyle='#bb7722';ctx.setLineDash([6,4]);ctx.beginPath();ctx.moveTo(X(0),Y(0));ctx.lineTo(X(1),Y(1+a*x));ctx.stroke();ctx.setLineDash([]);
+if(revealed){const u=4/9,v=4/9+a*x*8/27,q=1+a*x;ctx.strokeStyle='#9860aa';ctx.beginPath();ctx.moveTo(X(.08),Y(v+q*(.08-u)));ctx.lineTo(X(.85),Y(v+q*(.85-u)));ctx.stroke();ctx.fillStyle='#9860aa';ctx.beginPath();ctx.arc(X(u),Y(v),5,0,Math.PI*2);ctx.fill();ctx.fillText('t=ξ',X(u)+8,Y(v)-10);}}
+$('guess').addEventListener('change',()=>{revealed=false;$('result').hidden=true;$('reveal').disabled=!$('guess').value;$('status').textContent='已修改预测，点击揭晓再比较。';draw();});
+for(const id of ['x','alpha'])$(id).addEventListener('input',lock);
+$('reveal').onclick=()=>{if(!$('guess').value)return;revealed=true;const{x,a}=p(),q=1+a*x,xi=2*x/3,expected=a===0?'C':'B';$('result').hidden=false;$('status').textContent='已揭晓，可以比较数值和图形。';$('feedback').textContent=$('guess').value===expected?'这次预测与结果一致。':'结果与预测不同，请比较位置和条件。';$('numbers').innerHTML=[['原商 Q(x)',q],['端点导数商 D(x)',1+1.5*a*x],['图中选出的 ξ',xi],['内部导数商 D(ξ)',1+1.5*a*xi]].map(r=>'<tr><th>'+r[0]+'</th><td>'+r[1].toFixed(6)+'</td></tr>').join('');$('reason').textContent=a===0?'此时任意内部点都成立。图选2x/3展示，不表示只有这一个。':'此时共同点为2x/3，随x一起向零移动；两个导数在同一个位置比较。';draw();};
+$('reset').onclick=()=>{$('x').value=.5;$('alpha').value=1;lock();$('status').textContent='已重置，先作预测，结果暂不显示。';};
+new ResizeObserver(draw).observe($('plot'));update();
+</script></body></html>

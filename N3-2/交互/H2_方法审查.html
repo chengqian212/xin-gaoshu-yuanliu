@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>方法审查台</title>
+<style>body{font:17px/1.65 system-ui,sans-serif;background:#f6f8fa;color:#173747;margin:0}main{max-width:1060px;margin:auto;padding:24px}h1{font-size:1.6em;margin-top:0}.grid{display:grid;grid-template-columns:minmax(260px,1fr) minmax(0,1.3fr);gap:24px}.box{background:white;border:1px solid #d2dce2;border-radius:8px;padding:18px;min-width:0}label{display:block;margin:10px 0}select,button{font:inherit;padding:8px;max-width:100%}select{width:100%}button{margin:12px 8px 4px 0;cursor:pointer}#expression{font-size:1.2em;font-weight:600;min-height:3em}canvas{width:100%;height:260px;display:block}#reason{padding-left:1.3em}summary{cursor:pointer}#feedback{font-weight:600}@media(max-width:720px){main{padding:12px}.grid{grid-template-columns:1fr}h1{font-size:1.35em}}</style></head>
+<body><main><h1>方法审查台</h1><p><code>3-2-Y2 / Q3-2-03</code>　先预测，再核对原量、适用条件和停止位置。每次换题都重新隐藏结论。</p>
+<div class="grid"><section class="box"><label for="case">选择情形</label><select id="case"><option value="0">多项式比</option><option value="1">分母趋于非零</option><option value="2">导数商振荡</option><option value="3">对数乘积</option><option value="4">正底数的幂</option><option value="5">两个根式的差</option></select><p id="expression"></p>
+<label for="guess">你预测原极限是多少</label><select id="guess"></select><button id="reveal" disabled>揭晓推理</button><button id="reset">重置</button><p id="status" role="status">先作预测，结果暂不显示。</p>
+<details><summary>提示 1 · 方向</summary><p>先分别检查各部分的趋近，再决定是否需要变形。</p></details><details><summary>提示 2 · 关键步骤</summary><p>普通非零分母可以直接取极限，乘积和幂先整理成可以比较的量。</p></details></section>
+<section id="result" class="box" hidden><p id="feedback"></p><canvas id="plot" aria-label="当前原量在所选位置的数值趋势"></canvas><ol id="reason"></ol><p>图中只展示有限点，结论由上面的条件与推理支持。</p></section></div>
+<p><code>3-2-G2</code> 挑一道与预测不同的题，解释改用的方法及其条件。请在 Notebook 中写下理由，再对照解释自查。</p>
+</main><script>
+const $=id=>document.getElementById(id);
+const cases=[
+{expr:'(x⁴−4x+3)/(x³−3x+2)，x→1',options:['1','2','4'],answer:'2',why:['原分子、分母同时趋零，第一轮仍为0/0。','第二轮为12x²/(6x)，可直接取2。两次分母导数分别在1附近去心邻域非零、在1附近非零。','至此停止，再求导已经没有未定式前提。也可约分为(x²+2x+3)/(x+2)。'],value:x=>(x*x+2*x+3)/(x+2),type:'near1'},
+{expr:'(2+x)/(3+x)，x→0',options:['0','2/3','1'],answer:'2/3',why:['分子趋2，分母趋3，直接相除得2/3。','原量没有未定式前提，分别求导所得1不能替换原极限。'],value:x=>(2+x)/(3+x),type:'near0'},
+{expr:'x³ sin(1/x) / x²，x→0',options:['−1','0','1'],answer:'0',why:['原商为x sin(1/x)，绝对值不超过|x|，夹逼给出0。','导数商为(3/2)x sin(1/x)−(1/2)cos(1/x)，沿两列点分别取−1/2和1/2。','导数商没有极限，法则无结论；原商仍已有夹逼证明。'],value:x=>x*Math.sin(1/x),type:'near0'},
+{expr:'x² ln x，x→0⁺',options:['−∞','0','1'],answer:'0',why:['改写为ln x/(1/x²)，分子趋负无穷，分母趋正无穷。','在x>0可导且分母导数非零，导数商为−x²/2，趋于0。'],value:x=>x*x*Math.log(x),type:'near0'},
+{expr:'x^(2x)，x→0⁺',options:['0','1','+∞'],answer:'1',why:['正底数允许取对数，ln y=2x ln x趋于0。','用指数函数连续性还原，y趋于1；0^0本身不能决定结果。'],value:x=>Math.exp(2*x*Math.log(x)),type:'near0'},
+{expr:'√(x+4)−√x，x→+∞',options:['0','2','+∞'],answer:'0',why:['先有理化，原式等于4/(√(x+4)+√x)。','分母趋于正无穷，所以比值趋于0，无需求导。'],value:x=>4/(Math.sqrt(x+4)+Math.sqrt(x)),type:'large'}];
+let shown=false;
+function current(){return cases[Number($('case').value)];}
+function load(){const c=current();shown=false;$('expression').textContent=c.expr;$('guess').innerHTML='<option value="">先选择一项</option>'+c.options.map(v=>'<option>'+v+'</option>').join('');$('reveal').disabled=true;$('result').hidden=true;$('status').textContent='先作预测，结果暂不显示。';}
+function draw(){if(!shown)return;const c=current(),canvas=$('plot'),w=canvas.clientWidth,h=canvas.clientHeight,d=devicePixelRatio||1;canvas.width=w*d;canvas.height=h*d;const ctx=canvas.getContext('2d');ctx.scale(d,d);let xs=Array.from({length:90},(_,i)=>c.type==='near1'?.9+.2*i/89:c.type==='near0'?Math.pow(10,-1-4*i/89):Math.pow(10,1+5*i/89)),ys=xs.map(c.value),mn=Math.min(...ys),mx=Math.max(...ys),pad=Math.max((mx-mn)*.18,.02);mn-=pad;mx+=pad;const X=i=>42+i*(w-60)/89,Y=y=>h-38-(y-mn)*(h-62)/(mx-mn);ctx.strokeStyle='#b5c3ca';ctx.beginPath();ctx.moveTo(42,18);ctx.lineTo(42,h-38);ctx.lineTo(w-10,h-38);ctx.stroke();ctx.strokeStyle='#177b9a';ctx.lineWidth=2;ctx.beginPath();ys.forEach((v,i)=>i?ctx.lineTo(X(i),Y(v)):ctx.moveTo(X(i),Y(v)));ctx.stroke();ctx.font='12px system-ui';ctx.fillStyle='#173747';ctx.fillText(ys[0].toPrecision(3),45,25);ctx.fillText(ys[89].toPrecision(3),w-65,Y(ys[89])-8);ctx.fillText(c.type==='near1'?'x从0.9到1.1':'按取点次序 '+(c.type==='near0'?'x逐渐趋零':'x逐渐增大'),45,h-9);}
+$('case').onchange=load;$('guess').onchange=()=>{shown=false;$('result').hidden=true;$('reveal').disabled=!$('guess').value;$('status').textContent='已修改预测，点击揭晓再比较。';};
+$('reveal').onclick=()=>{if(!$('guess').value)return;const c=current();shown=true;$('result').hidden=false;$('feedback').textContent=($('guess').value===c.answer?'预测一致。':'预测不同，请核对条件。')+' 原极限为 '+c.answer+'。';$('reason').innerHTML=c.why.map(s=>'<li>'+s+'</li>').join('');$('status').textContent='已揭晓，说明理由后再换下一题。';draw();};
+$('reset').onclick=()=>{$('case').value=0;load();};new ResizeObserver(draw).observe($('plot'));load();
+</script></body></html>

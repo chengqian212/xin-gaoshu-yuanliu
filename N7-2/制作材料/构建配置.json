@@ -1,0 +1,208 @@
+{
+  "mode": "sources",
+  "metadata": {
+    "kernelspec": {
+      "name": "python3",
+      "language": "python",
+      "display_name": "Python 3（高数源流）"
+    },
+    "language_info": {
+      "name": "python",
+      "version": "3.12"
+    },
+    "gaoshu_yuanliu": {
+      "unit": "7-2",
+      "title": "最速降线",
+      "revision_date": "2026-12-07",
+      "revision": "R4-GitHub",
+      "source_mode": "sources",
+      "resource_mode": "github"
+    }
+  },
+  "cells": [
+    {
+      "id": "c00",
+      "cell_type": "markdown",
+      "path": "源稿/00_开场.md",
+      "metadata": {}
+    },
+    {
+      "id": "c01",
+      "cell_type": "code",
+      "path": "源稿/01_准备.py",
+      "metadata": {
+        "jupyter": {
+          "source_hidden": true
+        }
+      }
+    },
+    {
+      "id": "c02",
+      "cell_type": "markdown",
+      "path": "源稿/02_路径.md",
+      "metadata": {}
+    },
+    {
+      "id": "c03",
+      "cell_type": "code",
+      "path": "源稿/03_E1.py",
+      "metadata": {}
+    },
+    {
+      "id": "c04",
+      "cell_type": "markdown",
+      "path": "源稿/04_E1解释.md",
+      "metadata": {}
+    },
+    {
+      "id": "c07",
+      "cell_type": "markdown",
+      "path": "源稿/07_折射.md",
+      "metadata": {}
+    },
+    {
+      "id": "c08",
+      "cell_type": "code",
+      "path": "源稿/08_E3.py",
+      "metadata": {}
+    },
+    {
+      "id": "c09",
+      "cell_type": "markdown",
+      "path": "源稿/09_E3解释.md",
+      "metadata": {}
+    },
+    {
+      "id": "c10",
+      "cell_type": "markdown",
+      "path": "源稿/10_旋轮线.md",
+      "metadata": {}
+    },
+    {
+      "id": "c11",
+      "cell_type": "code",
+      "path": "源稿/11_E4.py",
+      "metadata": {}
+    },
+    {
+      "id": "c14",
+      "cell_type": "markdown",
+      "path": "源稿/14_E5解释.md",
+      "metadata": {}
+    },
+    {
+      "id": "c15",
+      "cell_type": "markdown",
+      "path": "源稿/15_线性.md",
+      "metadata": {}
+    },
+    {
+      "id": "c18",
+      "cell_type": "code",
+      "path": "源稿/18_E7.py",
+      "metadata": {}
+    },
+    {
+      "id": "c19",
+      "cell_type": "markdown",
+      "path": "源稿/19_E7解释.md",
+      "metadata": {}
+    },
+    {
+      "id": "c20",
+      "cell_type": "markdown",
+      "path": "源稿/20_伯努利.md",
+      "metadata": {}
+    },
+    {
+      "id": "c21",
+      "cell_type": "code",
+      "path": "源稿/21_E8.py",
+      "metadata": {}
+    },
+    {
+      "id": "c24",
+      "cell_type": "markdown",
+      "path": "源稿/24_E9解释.md",
+      "metadata": {}
+    },
+    {
+      "id": "c25",
+      "cell_type": "markdown",
+      "path": "源稿/25_降阶.md",
+      "metadata": {}
+    },
+    {
+      "id": "c26",
+      "cell_type": "code",
+      "path": "源稿/26_E10.py",
+      "metadata": {}
+    },
+    {
+      "id": "c27",
+      "cell_type": "markdown",
+      "path": "源稿/27_E10解释.md",
+      "metadata": {}
+    },
+    {
+      "id": "c36",
+      "cell_type": "markdown",
+      "path": "源稿/36_完成.md",
+      "metadata": {}
+    },
+    {
+      "id": "c37",
+      "cell_type": "code",
+      "path": "源稿/37_完成.py",
+      "metadata": {}
+    },
+    {
+      "id": "c28",
+      "cell_type": "markdown",
+      "path": "源稿/28_前沿入口.md",
+      "metadata": {}
+    },
+    {
+      "id": "c29",
+      "cell_type": "markdown",
+      "path": "源稿/29_P1.md",
+      "metadata": {}
+    },
+    {
+      "id": "c30",
+      "cell_type": "code",
+      "path": "源稿/30_P1计算.py",
+      "metadata": {}
+    },
+    {
+      "id": "c31",
+      "cell_type": "markdown",
+      "path": "源稿/31_P2.md",
+      "metadata": {}
+    },
+    {
+      "id": "c32",
+      "cell_type": "code",
+      "path": "源稿/32_P2计算.py",
+      "metadata": {}
+    },
+    {
+      "id": "c33",
+      "cell_type": "markdown",
+      "path": "源稿/33_P3.md",
+      "metadata": {}
+    },
+    {
+      "id": "c34",
+      "cell_type": "code",
+      "path": "源稿/34_P3计算.py",
+      "metadata": {}
+    },
+    {
+      "id": "c35",
+      "cell_type": "markdown",
+      "path": "源稿/35_文献.md",
+      "metadata": {}
+    }
+  ]
+}

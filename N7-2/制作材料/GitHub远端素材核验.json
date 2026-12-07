@@ -1,0 +1,214 @@
+{
+  "version": "R4-GitHub",
+  "resources": [
+    {
+      "id": "F7-2_area",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_area.png",
+      "sha256": "04ffa41b1f57ee2dff7b8b8703c3392d06077de735adea1027cb859295f902fd",
+      "bytes": 58503,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_coast",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_coast.png",
+      "sha256": "ed06b8e2b97c3f15b95ad479c87b6091d5bba3bae15115385e5a68b3c1b4d62d",
+      "bytes": 21813,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_endpoint",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_endpoint.png",
+      "sha256": "a6155a6a1b4fb85216c45bea90259ee9ef607cd8c03ffcf1106c234f2a553f65",
+      "bytes": 51196,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_force",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_force.png",
+      "sha256": "3d1c4b06976768ab75825fee4849fc9ff72c2151286d1dab18b4de0846b35fb1",
+      "bytes": 14391,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_genealogy",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_genealogy.png",
+      "sha256": "7ce741b686c87e8745f5accdfc6825d0674c121ea93fe34afc4d98c03f7b0e7c",
+      "bytes": 73846,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_P1",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P1.png",
+      "sha256": "1a2f8d339e95b1b0d61c89b760c24a3ae368afed2e4e0d4eb68a04e1135b55b8",
+      "bytes": 60619,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_P1a",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P1a.png",
+      "sha256": "4d7dc8c9ebb72eceb5b9a3100f5b667a6b980672321ba958b41eec1e48d38680",
+      "bytes": 56449,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_P1b",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P1b.png",
+      "sha256": "9b392a9e2a86cb63123bfc1d567519b1a0295f06120616a6c53e3bfa85c9ad0c",
+      "bytes": 44759,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_P1c",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P1c.png",
+      "sha256": "cab6fc9e9fe3384ffc48a51d67c7e8a0530cfbc844bbf23e50c5b30093a9bc0b",
+      "bytes": 51956,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_P2",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P2.png",
+      "sha256": "07d66bf4d81d953ce5708a5cf28744deace3dd78a5fe8b17af969d0c308a4ee7",
+      "bytes": 55599,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_P2a",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P2a.png",
+      "sha256": "c00f7d40f2e3382d55ab2dc051f7e1aee39ebf67ea37c0a7e491a37ff9a0d09f",
+      "bytes": 46608,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_P2b",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P2b.png",
+      "sha256": "77648c1a52a058aa9445bb03ed71cde923b16b4c68a94d962a1b3d913a9c44d0",
+      "bytes": 30534,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_P2c",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P2c.png",
+      "sha256": "8a309d5e51a3462dc0774336e4289f1a829e258a0df9d010003d3bfbba0f3d46",
+      "bytes": 49626,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_P3",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P3.png",
+      "sha256": "9c54619d74af500e6e13a9f00a0fdca7586d9922939bdfcb9d7216fd655805f1",
+      "bytes": 46870,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_P3a",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P3a.png",
+      "sha256": "317f9c63762ab94e853f1b3be527218e41833594c2ae2e28901eec75ead645a8",
+      "bytes": 43572,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_P3b",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P3b.png",
+      "sha256": "4c4e215d26a9b0d29134579a39cced541164651d3f074b445851ae24df7c6a95",
+      "bytes": 49481,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_P3c",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P3c.png",
+      "sha256": "0b9cae430cb4a03c693d11c9c5ec9549f0e2ce695f7e1449afa7908b179e604a",
+      "bytes": 46620,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_path",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_path.png",
+      "sha256": "b74411aaf613416556b2cae6d5bcb71e80a8eae58f41459f7af4362648299cfd",
+      "bytes": 59609,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_signed",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_signed.png",
+      "sha256": "b1c72e5c5e122f7872bea40798f2e57260bde608392ccbbb9acb6bd408a2fe78",
+      "bytes": 28607,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2_terminal",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_terminal.png",
+      "sha256": "d43a40070d9c65cbfcf8f30b44fc6759cedd63b6dacaa6007d795ea982af07ef",
+      "bytes": 36749,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2b_两层折射",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2b_%E4%B8%A4%E5%B1%82%E6%8A%98%E5%B0%84.png",
+      "sha256": "fc0d0e699534ebfb3268009e87032c885c67ddb9d2fbe8e9ec4df116b8b489dc",
+      "bytes": 82333,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2d_计时三角形",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2d_%E8%AE%A1%E6%97%B6%E4%B8%89%E8%A7%92%E5%BD%A2.png",
+      "sha256": "f66f19d7a4443e70ef924b943c1309ff900ae65360452a36e8e423e3e3089efc",
+      "bytes": 48425,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "F7-2e_滚动圆投影",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2e_%E6%BB%9A%E5%8A%A8%E5%9C%86%E6%8A%95%E5%BD%B1.png",
+      "sha256": "ad901f776f0620b74b3db916b39b3c259cceb41347b2be0d8c0c97ca9d63775c",
+      "bytes": 60865,
+      "content_type": "image/png",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "H7-2a_同钟竞速",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E4%BA%A4%E4%BA%92/H7-2a_%E5%90%8C%E9%92%9F%E7%AB%9E%E9%80%9F.html",
+      "sha256": "c35b34157c432554e5ba2fde7dbf48f2c044134348eaa2db5c1c333957dcbe04",
+      "bytes": 4226,
+      "content_type": "text/html; charset=utf-8",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "H7-2b_移动过界点",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E4%BA%A4%E4%BA%92/H7-2b_%E7%A7%BB%E5%8A%A8%E8%BF%87%E7%95%8C%E7%82%B9.html",
+      "sha256": "573dff621425e5e7f62b6603f5548248ce24a3dcabdb5d94c4660c2f992cb5e6",
+      "bytes": 4150,
+      "content_type": "text/html; charset=utf-8",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    },
+    {
+      "id": "V7-2",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E8%A7%86%E9%A2%91/V7-2_%E5%B1%80%E9%83%A8%E9%80%9F%E5%BA%A6%E4%B8%8E%E6%80%BB%E6%97%B6%E9%97%B4.mp4",
+      "sha256": "9fb8e344754eacd4f64094032b0ad9a353b42220a7e792f487311450626e611c",
+      "bytes": 920381,
+      "content_type": "video/mp4",
+      "结果": "完整GET字节与本地一致；未替代远端浏览器操作测试"
+    }
+  ],
+  "frontend": "待验；当前浏览器插件缺少browser-client.mjs，不能将HTTP下载当作交互/播放实测"
+}

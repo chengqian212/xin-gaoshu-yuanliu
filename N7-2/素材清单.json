@@ -1,0 +1,785 @@
+{
+  "notebook": "notebook/N7-2_最速降线.ipynb",
+  "requirements": {
+    "video_count": 1,
+    "body_experiment_count": 6,
+    "experiment_count_authority": "用户本轮明确要求正文每部分只留一个关键代码实验，覆盖六部分，优先于项目默认9至11个"
+  },
+  "components": {
+    "opening": [
+      "c00"
+    ],
+    "story": [
+      "c02",
+      "c07",
+      "c10",
+      "c15",
+      "c20",
+      "c25"
+    ],
+    "thought_experiment": [
+      "c02",
+      "c07",
+      "c10",
+      "c15",
+      "c20",
+      "c25"
+    ],
+    "prediction": [
+      "c07",
+      "c10"
+    ],
+    "core_calculation": [
+      "c10",
+      "c15",
+      "c20"
+    ],
+    "loophole": [
+      "c04",
+      "c24"
+    ],
+    "modern_comparison": [
+      "c19",
+      "c24",
+      "c27"
+    ],
+    "explanation": [
+      "c04",
+      "c09",
+      "c14",
+      "c19",
+      "c24",
+      "c27"
+    ],
+    "completion": [
+      "c36",
+      "c37"
+    ],
+    "frontier_cards": [
+      "c29",
+      "c31",
+      "c33"
+    ]
+  },
+  "learning_design": {
+    "experiments": [
+      {
+        "id": "L01",
+        "task_cells": [
+          "c02"
+        ],
+        "code_cells": [
+          "c03"
+        ]
+      },
+      {
+        "id": "L02",
+        "task_cells": [
+          "c07"
+        ],
+        "code_cells": [
+          "c08"
+        ]
+      },
+      {
+        "id": "L03",
+        "task_cells": [
+          "c10"
+        ],
+        "code_cells": [
+          "c11"
+        ]
+      },
+      {
+        "id": "L04",
+        "task_cells": [
+          "c15"
+        ],
+        "code_cells": [
+          "c18"
+        ]
+      },
+      {
+        "id": "L05",
+        "task_cells": [
+          "c20"
+        ],
+        "code_cells": [
+          "c21"
+        ]
+      },
+      {
+        "id": "L06",
+        "task_cells": [
+          "c25"
+        ],
+        "code_cells": [
+          "c26"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "id": "path",
+        "cell_ids": [
+          "c00",
+          "c02",
+          "c04"
+        ],
+        "experiment_ids": [
+          "L01"
+        ]
+      },
+      {
+        "id": "refraction",
+        "cell_ids": [
+          "c07",
+          "c09"
+        ],
+        "experiment_ids": [
+          "L02"
+        ]
+      },
+      {
+        "id": "cycloid",
+        "cell_ids": [
+          "c10",
+          "c14"
+        ],
+        "experiment_ids": [
+          "L03"
+        ]
+      },
+      {
+        "id": "linear",
+        "cell_ids": [
+          "c15",
+          "c19"
+        ],
+        "experiment_ids": [
+          "L04"
+        ]
+      },
+      {
+        "id": "bernoulli",
+        "cell_ids": [
+          "c20",
+          "c24"
+        ],
+        "experiment_ids": [
+          "L05"
+        ]
+      },
+      {
+        "id": "reduction",
+        "cell_ids": [
+          "c25",
+          "c27"
+        ],
+        "experiment_ids": [
+          "L06"
+        ]
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "F7-2_area",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_area.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c25",
+      "cell_ids": [
+        "c25"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_area.png",
+      "repository_path": "N7-2/图示/F7-2_area.png",
+      "local_sha256": "04ffa41b1f57ee2dff7b8b8703c3392d06077de735adea1027cb859295f902fd",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_coast",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_coast.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c20",
+      "cell_ids": [
+        "c20"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_coast.png",
+      "repository_path": "N7-2/图示/F7-2_coast.png",
+      "local_sha256": "ed06b8e2b97c3f15b95ad479c87b6091d5bba3bae15115385e5a68b3c1b4d62d",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_endpoint",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_endpoint.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c14",
+      "cell_ids": [
+        "c14"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_endpoint.png",
+      "repository_path": "N7-2/图示/F7-2_endpoint.png",
+      "local_sha256": "a6155a6a1b4fb85216c45bea90259ee9ef607cd8c03ffcf1106c234f2a553f65",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_force",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_force.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c15",
+      "cell_ids": [
+        "c15"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_force.png",
+      "repository_path": "N7-2/图示/F7-2_force.png",
+      "local_sha256": "3d1c4b06976768ab75825fee4849fc9ff72c2151286d1dab18b4de0846b35fb1",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_genealogy",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_genealogy.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c27",
+      "cell_ids": [
+        "c27"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "role": "genealogy",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_genealogy.png",
+      "repository_path": "N7-2/图示/F7-2_genealogy.png",
+      "local_sha256": "7ce741b686c87e8745f5accdfc6825d0674c121ea93fe34afc4d98c03f7b0e7c",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_P1",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_P1.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c29",
+      "cell_ids": [
+        "c29"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P1.png",
+      "repository_path": "N7-2/图示/F7-2_P1.png",
+      "local_sha256": "1a2f8d339e95b1b0d61c89b760c24a3ae368afed2e4e0d4eb68a04e1135b55b8",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_P1a",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_P1a.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c29",
+      "cell_ids": [
+        "c29"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P1a.png",
+      "repository_path": "N7-2/图示/F7-2_P1a.png",
+      "local_sha256": "4d7dc8c9ebb72eceb5b9a3100f5b667a6b980672321ba958b41eec1e48d38680",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_P1b",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_P1b.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c29",
+      "cell_ids": [
+        "c29"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P1b.png",
+      "repository_path": "N7-2/图示/F7-2_P1b.png",
+      "local_sha256": "9b392a9e2a86cb63123bfc1d567519b1a0295f06120616a6c53e3bfa85c9ad0c",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_P1c",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_P1c.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c29",
+      "cell_ids": [
+        "c29"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P1c.png",
+      "repository_path": "N7-2/图示/F7-2_P1c.png",
+      "local_sha256": "cab6fc9e9fe3384ffc48a51d67c7e8a0530cfbc844bbf23e50c5b30093a9bc0b",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_P2",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_P2.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c31",
+      "cell_ids": [
+        "c31"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P2.png",
+      "repository_path": "N7-2/图示/F7-2_P2.png",
+      "local_sha256": "07d66bf4d81d953ce5708a5cf28744deace3dd78a5fe8b17af969d0c308a4ee7",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_P2a",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_P2a.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c31",
+      "cell_ids": [
+        "c31"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P2a.png",
+      "repository_path": "N7-2/图示/F7-2_P2a.png",
+      "local_sha256": "c00f7d40f2e3382d55ab2dc051f7e1aee39ebf67ea37c0a7e491a37ff9a0d09f",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_P2b",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_P2b.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c31",
+      "cell_ids": [
+        "c31"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P2b.png",
+      "repository_path": "N7-2/图示/F7-2_P2b.png",
+      "local_sha256": "77648c1a52a058aa9445bb03ed71cde923b16b4c68a94d962a1b3d913a9c44d0",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_P2c",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_P2c.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c31",
+      "cell_ids": [
+        "c31"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P2c.png",
+      "repository_path": "N7-2/图示/F7-2_P2c.png",
+      "local_sha256": "8a309d5e51a3462dc0774336e4289f1a829e258a0df9d010003d3bfbba0f3d46",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_P3",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_P3.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c33",
+      "cell_ids": [
+        "c33"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P3.png",
+      "repository_path": "N7-2/图示/F7-2_P3.png",
+      "local_sha256": "9c54619d74af500e6e13a9f00a0fdca7586d9922939bdfcb9d7216fd655805f1",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_P3a",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_P3a.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c33",
+      "cell_ids": [
+        "c33"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P3a.png",
+      "repository_path": "N7-2/图示/F7-2_P3a.png",
+      "local_sha256": "317f9c63762ab94e853f1b3be527218e41833594c2ae2e28901eec75ead645a8",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_P3b",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_P3b.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c33",
+      "cell_ids": [
+        "c33"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P3b.png",
+      "repository_path": "N7-2/图示/F7-2_P3b.png",
+      "local_sha256": "4c4e215d26a9b0d29134579a39cced541164651d3f074b445851ae24df7c6a95",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_P3c",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_P3c.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c33",
+      "cell_ids": [
+        "c33"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_P3c.png",
+      "repository_path": "N7-2/图示/F7-2_P3c.png",
+      "local_sha256": "0b9cae430cb4a03c693d11c9c5ec9549f0e2ce695f7e1449afa7908b179e604a",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_path",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_path.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c00",
+      "cell_ids": [
+        "c00",
+        "c02"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_path.png",
+      "repository_path": "N7-2/图示/F7-2_path.png",
+      "local_sha256": "b74411aaf613416556b2cae6d5bcb71e80a8eae58f41459f7af4362648299cfd",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_signed",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_signed.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c24",
+      "cell_ids": [
+        "c24"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_signed.png",
+      "repository_path": "N7-2/图示/F7-2_signed.png",
+      "local_sha256": "b1c72e5c5e122f7872bea40798f2e57260bde608392ccbbb9acb6bd408a2fe78",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2_terminal",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2_terminal.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c19",
+      "cell_ids": [
+        "c19"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_terminal.png",
+      "repository_path": "N7-2/图示/F7-2_terminal.png",
+      "local_sha256": "d43a40070d9c65cbfcf8f30b44fc6759cedd63b6dacaa6007d795ea982af07ef",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2b_两层折射",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2b_两层折射.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c07",
+      "cell_ids": [
+        "c07"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2b_%E4%B8%A4%E5%B1%82%E6%8A%98%E5%B0%84.png",
+      "repository_path": "N7-2/图示/F7-2b_两层折射.png",
+      "local_sha256": "fc0d0e699534ebfb3268009e87032c885c67ddb9d2fbe8e9ec4df116b8b489dc",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2d_计时三角形",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2d_计时三角形.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c02",
+      "cell_ids": [
+        "c02"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2d_%E8%AE%A1%E6%97%B6%E4%B8%89%E8%A7%92%E5%BD%A2.png",
+      "repository_path": "N7-2/图示/F7-2d_计时三角形.png",
+      "local_sha256": "f66f19d7a4443e70ef924b943c1309ff900ae65360452a36e8e423e3e3089efc",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "F7-2e_滚动圆投影",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F7-2e_滚动圆投影.png",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c10",
+      "cell_ids": [
+        "c10"
+      ],
+      "problem_ids": [],
+      "purpose": "解释相应问题的对象、条件或比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-2/%E5%9B%BE%E7%A4%BA/F7-2e_%E6%BB%9A%E5%8A%A8%E5%9C%86%E6%8A%95%E5%BD%B1.png",
+      "repository_path": "N7-2/图示/F7-2e_滚动圆投影.png",
+      "local_sha256": "ad901f776f0620b74b3db916b39b3c259cceb41347b2be0d8c0c97ca9d63775c",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "H7-2a_同钟竞速",
+      "type": "interactive",
+      "storage": "file",
+      "path": "../交互/H7-2a_同钟竞速.html",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c10",
+      "problem_ids": [
+        "7-2-Y2"
+      ],
+      "role": "entry_model",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E4%BA%A4%E4%BA%92/H7-2a_%E5%90%8C%E9%92%9F%E7%AB%9E%E9%80%9F.html",
+      "repository_path": "N7-2/交互/H7-2a_同钟竞速.html",
+      "local_sha256": "c35b34157c432554e5ba2fde7dbf48f2c044134348eaa2db5c1c333957dcbe04",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "H7-2b_移动过界点",
+      "type": "interactive",
+      "storage": "file",
+      "path": "../交互/H7-2b_移动过界点.html",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c07",
+      "problem_ids": [
+        "7-2-Y1"
+      ],
+      "role": "deep_model",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E4%BA%A4%E4%BA%92/H7-2b_%E7%A7%BB%E5%8A%A8%E8%BF%87%E7%95%8C%E7%82%B9.html",
+      "repository_path": "N7-2/交互/H7-2b_移动过界点.html",
+      "local_sha256": "573dff621425e5e7f62b6603f5548248ce24a3dcabdb5d94c4660c2f992cb5e6",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    },
+    {
+      "id": "V7-2",
+      "type": "video",
+      "storage": "file",
+      "path": "../视频/V7-2_局部速度与总时间.mp4",
+      "required": true,
+      "status": "verified",
+      "cell_id": "c14",
+      "problem_ids": [
+        "7-2-C1"
+      ],
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/单元记录.md#适用阶段与验收；制作材料/验收截图；制作材料/顺序执行核验.json",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E8%A7%86%E9%A2%91/V7-2_%E5%B1%80%E9%83%A8%E9%80%9F%E5%BA%A6%E4%B8%8E%E6%80%BB%E6%97%B6%E9%97%B4.mp4",
+      "repository_path": "N7-2/视频/V7-2_局部速度与总时间.mp4",
+      "local_sha256": "9fb8e344754eacd4f64094032b0ad9a353b42220a7e792f487311450626e611c",
+      "remote_access": "完整GET字节与本地一致；见制作材料/GitHub远端素材核验.json；远端前端待验"
+    }
+  ],
+  "reference_mode": "github",
+  "reference_authority": "用户2026-12-07明确要求本单元改用GitHub素材链接并同步本地；随包保留相同媒体作为可编辑原始资源"
+}

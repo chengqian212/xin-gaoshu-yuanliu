@@ -1,0 +1,8 @@
+-r requirements.txt
+scipy>=1.14,<2
+nbformat>=5.10,<6
+nbclient>=0.10,<1
+nbconvert>=7,<8
+beautifulsoup4>=4.12,<5
+# 重新制作视频另需 Manim 0.22.0、FFmpeg 和源文件指定的字体。
+# HTML数学核验使用本机Node.js，学生操作不需要Node.js。

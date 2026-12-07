@@ -1,0 +1,871 @@
+{
+  "notebook": "notebook/N7-3_振动与共振.ipynb",
+  "requirements": {
+    "video_count": 1
+  },
+  "components": {
+    "opening": [
+      "opening"
+    ],
+    "story": [
+      "opening",
+      "bridge"
+    ],
+    "thought_experiment": [
+      "model",
+      "free-solution",
+      "damping",
+      "forcing",
+      "damped-forcing",
+      "bridge"
+    ],
+    "prediction": [
+      "damping",
+      "forcing",
+      "damped-forcing"
+    ],
+    "core_calculation": [
+      "forcing",
+      "damped-forcing"
+    ],
+    "loophole": [
+      "damping",
+      "10-s3-after"
+    ],
+    "modern_comparison": [
+      "04-s1-after",
+      "07-s2-after",
+      "10-s3-after",
+      "13-s4-after",
+      "16-s5-after",
+      "19-s6-after"
+    ],
+    "explanation": [
+      "04-s1-after",
+      "07-s2-after",
+      "10-s3-after",
+      "13-s4-after",
+      "16-s5-after",
+      "19-s6-after"
+    ],
+    "completion": [
+      "20-completion",
+      "21-summary"
+    ],
+    "frontier_cards": [
+      "frontier",
+      "38-p2",
+      "41-p3"
+    ]
+  },
+  "learning_design": {
+    "experiments": [
+      {
+        "id": "X01",
+        "task_cells": [
+          "model"
+        ],
+        "code_cells": [
+          "03-x1"
+        ]
+      },
+      {
+        "id": "X02",
+        "task_cells": [
+          "free-solution"
+        ],
+        "code_cells": [
+          "06-x2"
+        ]
+      },
+      {
+        "id": "X03",
+        "task_cells": [
+          "damping"
+        ],
+        "code_cells": [
+          "09-x3"
+        ]
+      },
+      {
+        "id": "X04",
+        "task_cells": [
+          "forcing"
+        ],
+        "code_cells": [
+          "12-x4"
+        ]
+      },
+      {
+        "id": "X05",
+        "task_cells": [
+          "damped-forcing"
+        ],
+        "code_cells": [
+          "15-x5"
+        ]
+      },
+      {
+        "id": "X06",
+        "task_cells": [
+          "bridge"
+        ],
+        "code_cells": [
+          "18-x6"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "id": "S1",
+        "cell_ids": [
+          "opening",
+          "model",
+          "04-s1-after"
+        ],
+        "experiment_ids": [
+          "X01"
+        ]
+      },
+      {
+        "id": "S2",
+        "cell_ids": [
+          "free-solution",
+          "07-s2-after"
+        ],
+        "experiment_ids": [
+          "X02"
+        ]
+      },
+      {
+        "id": "S3",
+        "cell_ids": [
+          "damping",
+          "10-s3-after"
+        ],
+        "experiment_ids": [
+          "X03"
+        ]
+      },
+      {
+        "id": "S4",
+        "cell_ids": [
+          "forcing",
+          "13-s4-after"
+        ],
+        "experiment_ids": [
+          "X04"
+        ]
+      },
+      {
+        "id": "S5",
+        "cell_ids": [
+          "damped-forcing",
+          "16-s5-after"
+        ],
+        "experiment_ids": [
+          "X05"
+        ]
+      },
+      {
+        "id": "S6",
+        "cell_ids": [
+          "bridge",
+          "19-s6-after"
+        ],
+        "experiment_ids": [
+          "X06"
+        ]
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "7-3-R01",
+      "type": "interactive",
+      "required": true,
+      "storage": "github",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-3/%E4%BA%A4%E4%BA%92/H1_%E9%98%BB%E5%B0%BC%E4%B8%8E%E8%BF%94%E5%9B%9E.html",
+      "cell_id": "damping",
+      "cell_ids": [
+        "damping"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "role": "entry_model",
+      "local_path": "../交互/H1_阻尼与返回.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-3/%E4%BA%A4%E4%BA%92/H1_%E9%98%BB%E5%B0%BC%E4%B8%8E%E8%BF%94%E5%9B%9E.html"
+    },
+    {
+      "id": "7-3-R02",
+      "type": "interactive",
+      "required": true,
+      "storage": "github",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-3/%E4%BA%A4%E4%BA%92/H2_%E5%90%8C%E9%A2%91%E4%B8%8E%E8%BF%91%E9%A2%91.html",
+      "cell_id": "forcing",
+      "cell_ids": [
+        "forcing"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "role": "deep_model",
+      "local_path": "../交互/H2_同频与近频.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-3/%E4%BA%A4%E4%BA%92/H2_%E5%90%8C%E9%A2%91%E4%B8%8E%E8%BF%91%E9%A2%91.html"
+    },
+    {
+      "id": "7-3-R03",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/F00.png",
+      "cell_id": "opening",
+      "cell_ids": [
+        "opening"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/F00.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/F00.png"
+    },
+    {
+      "id": "7-3-R04",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/F02.png",
+      "cell_id": "free-solution",
+      "cell_ids": [
+        "free-solution"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/F02.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/F02.png"
+    },
+    {
+      "id": "7-3-R05",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/F03.png",
+      "cell_id": "damping",
+      "cell_ids": [
+        "damping"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/F03.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/F03.png"
+    },
+    {
+      "id": "7-3-R06",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/F04.png",
+      "cell_id": "forcing",
+      "cell_ids": [
+        "forcing"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/F04.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/F04.png"
+    },
+    {
+      "id": "7-3-R07",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/F06.png",
+      "cell_id": "bridge",
+      "cell_ids": [
+        "bridge"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/F06.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/F06.png"
+    },
+    {
+      "id": "7-3-R08",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP1.png",
+      "cell_id": "frontier",
+      "cell_ids": [
+        "frontier"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/FP1.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP1.png"
+    },
+    {
+      "id": "7-3-R09",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP1a.png",
+      "cell_id": "frontier",
+      "cell_ids": [
+        "frontier"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/FP1a.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP1a.png"
+    },
+    {
+      "id": "7-3-R10",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP1b.png",
+      "cell_id": "frontier",
+      "cell_ids": [
+        "frontier"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/FP1b.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP1b.png"
+    },
+    {
+      "id": "7-3-R11",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP1c.png",
+      "cell_id": "frontier",
+      "cell_ids": [
+        "frontier"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/FP1c.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP1c.png"
+    },
+    {
+      "id": "7-3-R12",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP2.png",
+      "cell_id": "38-p2",
+      "cell_ids": [
+        "38-p2"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/FP2.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP2.png"
+    },
+    {
+      "id": "7-3-R13",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP2a.png",
+      "cell_id": "38-p2",
+      "cell_ids": [
+        "38-p2"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/FP2a.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP2a.png"
+    },
+    {
+      "id": "7-3-R14",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP2b.png",
+      "cell_id": "38-p2",
+      "cell_ids": [
+        "38-p2"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/FP2b.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP2b.png"
+    },
+    {
+      "id": "7-3-R15",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP2c.png",
+      "cell_id": "38-p2",
+      "cell_ids": [
+        "38-p2"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/FP2c.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP2c.png"
+    },
+    {
+      "id": "7-3-R16",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP3.png",
+      "cell_id": "41-p3",
+      "cell_ids": [
+        "41-p3"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/FP3.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP3.png"
+    },
+    {
+      "id": "7-3-R17",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP3a.png",
+      "cell_id": "41-p3",
+      "cell_ids": [
+        "41-p3"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/FP3a.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP3a.png"
+    },
+    {
+      "id": "7-3-R18",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP3b.png",
+      "cell_id": "41-p3",
+      "cell_ids": [
+        "41-p3"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/FP3b.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP3b.png"
+    },
+    {
+      "id": "7-3-R19",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP3c.png",
+      "cell_id": "41-p3",
+      "cell_ids": [
+        "41-p3"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/FP3c.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP3c.png"
+    },
+    {
+      "id": "7-3-R20",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FX03.png",
+      "cell_id": "free-solution",
+      "cell_ids": [
+        "free-solution"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/FX03.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FX03.png"
+    },
+    {
+      "id": "7-3-R21",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FX06.png",
+      "cell_id": "damping",
+      "cell_ids": [
+        "damping"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/FX06.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FX06.png"
+    },
+    {
+      "id": "7-3-R22",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FX08.png",
+      "cell_id": "forcing",
+      "cell_ids": [
+        "forcing"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/FX08.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FX08.png"
+    },
+    {
+      "id": "7-3-R23",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FX10.png",
+      "cell_id": "damped-forcing",
+      "cell_ids": [
+        "damped-forcing"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/FX10.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FX10.png"
+    },
+    {
+      "id": "7-3-R24",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FX11.png",
+      "cell_id": "bridge",
+      "cell_ids": [
+        "bridge"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/FX11.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FX11.png"
+    },
+    {
+      "id": "7-3-R25",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/F_genealogy.png",
+      "cell_id": "19-s6-after",
+      "cell_ids": [
+        "19-s6-after"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "role": "genealogy",
+      "local_path": "../图示/F_genealogy.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/F_genealogy.png"
+    },
+    {
+      "id": "7-3-R26",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/R1_%E4%BD%8D%E7%BD%AE%E4%B8%8E%E9%80%9F%E5%BA%A6.png",
+      "cell_id": "model",
+      "cell_ids": [
+        "model"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/R1_位置与速度.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/R1_%E4%BD%8D%E7%BD%AE%E4%B8%8E%E9%80%9F%E5%BA%A6.png"
+    },
+    {
+      "id": "7-3-R27",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/R1_%E7%BB%8F%E8%BF%87%E4%B8%AD%E5%BF%83.png",
+      "cell_id": "model",
+      "cell_ids": [
+        "model"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/R1_经过中心.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/R1_%E7%BB%8F%E8%BF%87%E4%B8%AD%E5%BF%83.png"
+    },
+    {
+      "id": "7-3-R28",
+      "type": "image",
+      "required": true,
+      "storage": "github",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/R5_%E6%9A%82%E6%80%81%E4%B8%8E%E7%A8%B3%E6%80%81.png",
+      "cell_id": "damped-forcing",
+      "cell_ids": [
+        "damped-forcing"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../图示/R5_暂态与稳态.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/R5_%E6%9A%82%E6%80%81%E4%B8%8E%E7%A8%B3%E6%80%81.png"
+    },
+    {
+      "id": "7-3-R29",
+      "type": "game",
+      "required": true,
+      "storage": "github",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-3/%E6%B8%B8%E6%88%8F/H3_%E8%B0%83%E9%A2%91%E5%AF%B9%E6%8A%97.html",
+      "cell_id": "damped-forcing",
+      "cell_ids": [
+        "damped-forcing"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../游戏/H3_调频对抗.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-3/%E6%B8%B8%E6%88%8F/H3_%E8%B0%83%E9%A2%91%E5%AF%B9%E6%8A%97.html"
+    },
+    {
+      "id": "7-3-R30",
+      "type": "video",
+      "required": true,
+      "storage": "github",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-3/%E8%A7%86%E9%A2%91/V7-3_%E6%9C%89%E9%99%90%E6%97%B6%E7%AA%97.webm",
+      "cell_id": "13-s4-after",
+      "cell_ids": [
+        "13-s4-after"
+      ],
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "problem_ids": [],
+      "purpose": "解释本处问题或支持先预测后检验",
+      "evidence": "素材由url定位；本地副本见local_path，文件身份见制作材料/公开发布文件身份.json；实际远端核验报告保留在本地。",
+      "local_path": "../视频/V7-3_有限时窗.webm",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-3/%E8%A7%86%E9%A2%91/V7-3_%E6%9C%89%E9%99%90%E6%97%B6%E7%AA%97.webm"
+    }
+  ],
+  "user_override": {
+    "date": "2026-12-07",
+    "body_code_experiments": 6,
+    "reason": "用户最新要求原版六部分每部分只留一个关键代码实验，覆盖默认9至11项数量要求；HTML恢复3页，视频1个。",
+    "resource_mode": "用户明确要求GitHub素材链接，覆盖默认本地相对引用。"
+  },
+  "publication": {
+    "repository": "chengqian212/xin-gaoshu-yuanliu",
+    "branch": "main",
+    "unit_path": "N7-3",
+    "resource_mode": "github",
+    "version": "r4-GitHub-20261207",
+    "pages_base": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-3/",
+    "raw_base": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/",
+    "notebook_url": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-3/notebook/N7-3_%E6%8C%AF%E5%8A%A8%E4%B8%8E%E5%85%B1%E6%8C%AF.ipynb",
+    "reader_url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-3/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html",
+    "resource_urls": {
+      "交互/H1_阻尼与返回.html": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-3/%E4%BA%A4%E4%BA%92/H1_%E9%98%BB%E5%B0%BC%E4%B8%8E%E8%BF%94%E5%9B%9E.html",
+      "交互/H2_同频与近频.html": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-3/%E4%BA%A4%E4%BA%92/H2_%E5%90%8C%E9%A2%91%E4%B8%8E%E8%BF%91%E9%A2%91.html",
+      "图示/F00.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/F00.png",
+      "图示/F02.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/F02.png",
+      "图示/F03.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/F03.png",
+      "图示/F04.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/F04.png",
+      "图示/F06.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/F06.png",
+      "图示/FP1.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP1.png",
+      "图示/FP1a.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP1a.png",
+      "图示/FP1b.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP1b.png",
+      "图示/FP1c.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP1c.png",
+      "图示/FP2.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP2.png",
+      "图示/FP2a.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP2a.png",
+      "图示/FP2b.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP2b.png",
+      "图示/FP2c.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP2c.png",
+      "图示/FP3.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP3.png",
+      "图示/FP3a.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP3a.png",
+      "图示/FP3b.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP3b.png",
+      "图示/FP3c.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FP3c.png",
+      "图示/FX03.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FX03.png",
+      "图示/FX06.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FX06.png",
+      "图示/FX08.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FX08.png",
+      "图示/FX10.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FX10.png",
+      "图示/FX11.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/FX11.png",
+      "图示/F_genealogy.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/F_genealogy.png",
+      "图示/R1_位置与速度.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/R1_%E4%BD%8D%E7%BD%AE%E4%B8%8E%E9%80%9F%E5%BA%A6.png",
+      "图示/R1_经过中心.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/R1_%E7%BB%8F%E8%BF%87%E4%B8%AD%E5%BF%83.png",
+      "图示/R5_暂态与稳态.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3/%E5%9B%BE%E7%A4%BA/R5_%E6%9A%82%E6%80%81%E4%B8%8E%E7%A8%B3%E6%80%81.png",
+      "游戏/H3_调频对抗.html": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-3/%E6%B8%B8%E6%88%8F/H3_%E8%B0%83%E9%A2%91%E5%AF%B9%E6%8A%97.html",
+      "视频/V7-3_有限时窗.webm": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-3/%E8%A7%86%E9%A2%91/V7-3_%E6%9C%89%E9%99%90%E6%97%B6%E7%AA%97.webm"
+    },
+    "mathjax_url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-3/%E8%B5%84%E6%BA%90/mathjax/tex-svg.js",
+    "runtime_files": [
+      "资源/mathjax/tex-svg.js",
+      "资源/mathjax/LICENSE"
+    ]
+  }
+}

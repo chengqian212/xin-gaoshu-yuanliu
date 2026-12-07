@@ -1,0 +1,385 @@
+{
+  "date": "2026-12-07",
+  "experiments": 6,
+  "code_cells": 8,
+  "cells": 28,
+  "cases": [
+    {
+      "cell": "exp02",
+      "parameters": {
+        "p": 1,
+        "q": 1,
+        "A": 0,
+        "B": 0,
+        "answer": null
+      },
+      "expected": "C1 未作答",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp02",
+      "parameters": {
+        "p": 1,
+        "q": 1,
+        "A": 4,
+        "B": -3,
+        "answer": [
+          4,
+          -3
+        ]
+      },
+      "expected": "C1 系数检查通过",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp02",
+      "parameters": {
+        "p": 2,
+        "q": -1,
+        "A": 4,
+        "B": -3,
+        "answer": [
+          4,
+          -3
+        ]
+      },
+      "expected": "C1 系数未通过",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp02",
+      "parameters": {
+        "p": 2,
+        "q": -1,
+        "A": 5,
+        "B": -3,
+        "answer": [
+          5,
+          -3
+        ]
+      },
+      "expected": "C1 系数检查通过",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp02",
+      "parameters": {
+        "p": 2,
+        "q": -1,
+        "A": 5,
+        "B": -3,
+        "answer": [
+          4,
+          -3
+        ]
+      },
+      "expected": "C1 提交值与当前系数不同",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp02",
+      "parameters": {
+        "p": 1,
+        "q": 1,
+        "A": 4,
+        "B": -3,
+        "answer": "4,-3"
+      },
+      "expected": "C1 请提交",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp02",
+      "parameters": {
+        "p": 1,
+        "q": 1,
+        "A": 4,
+        "B": -3,
+        "answer": [
+          4.0,
+          -3
+        ]
+      },
+      "expected": "C1 请提交",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp02",
+      "parameters": {
+        "p": 1,
+        "q": 1,
+        "A": 4,
+        "B": -3,
+        "answer": [
+          true,
+          -3
+        ]
+      },
+      "expected": "C1 请提交",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp02",
+      "parameters": {
+        "p": -2,
+        "q": -2,
+        "A": -8,
+        "B": 6,
+        "answer": [
+          -8,
+          6
+        ]
+      },
+      "expected": "C1 系数检查通过",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp02",
+      "parameters": {
+        "p": 2,
+        "q": 2,
+        "A": 8,
+        "B": -6,
+        "answer": [
+          8,
+          -6
+        ]
+      },
+      "expected": "C1 系数检查通过",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp02",
+      "parameters": {
+        "p": 3,
+        "q": 1,
+        "A": 0,
+        "B": 0,
+        "answer": null
+      },
+      "expected": "参数越界拒绝",
+      "passed": true,
+      "exception": "ValueError: p,q 请在 [-2,2] 内取整数，A,B 请在 [-10,10] 内取整数"
+    },
+    {
+      "cell": "exp05",
+      "parameters": {
+        "eps": 0.1
+      },
+      "expected": "接续后两侧差由导数≤1独立控制为≤2eps",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp05",
+      "parameters": {
+        "eps": 0.001
+      },
+      "expected": "接续后两侧差由导数≤1独立控制为≤2eps",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp05",
+      "parameters": {
+        "eps": 0.0001
+      },
+      "expected": "接续后两侧差由导数≤1独立控制为≤2eps",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp01",
+      "parameters": {
+        "x0": 1,
+        "h": 0.001
+      },
+      "expected": "差商靠近独立复合求导所得 x exp(-x²)",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp01",
+      "parameters": {
+        "x0": 1,
+        "h": 1e-05
+      },
+      "expected": "差商靠近独立复合求导所得 x exp(-x²)",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp01",
+      "parameters": {
+        "x0": -1,
+        "h": 0.001
+      },
+      "expected": "差商靠近独立复合求导所得 x exp(-x²)",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp01",
+      "parameters": {
+        "x0": -1,
+        "h": 1e-05
+      },
+      "expected": "差商靠近独立复合求导所得 x exp(-x²)",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp01",
+      "parameters": {
+        "x0": 0.5,
+        "h": 0.001
+      },
+      "expected": "差商靠近独立复合求导所得 x exp(-x²)",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp01",
+      "parameters": {
+        "x0": 0.5,
+        "h": 1e-05
+      },
+      "expected": "差商靠近独立复合求导所得 x exp(-x²)",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp07",
+      "parameters": {
+        "degree": 0
+      },
+      "expected": "构造因子符合独立乘积求导，最高项系数-2",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp07",
+      "parameters": {
+        "degree": 1
+      },
+      "expected": "构造因子符合独立乘积求导，最高项系数-2",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp07",
+      "parameters": {
+        "degree": 2
+      },
+      "expected": "构造因子符合独立乘积求导，最高项系数-2",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp10",
+      "parameters": {
+        "terms": 1,
+        "radius": 0.5
+      },
+      "expected": "残差由独立递推封闭系数确定，为唯一2N次项",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp10",
+      "parameters": {
+        "terms": 1,
+        "radius": 3
+      },
+      "expected": "残差由独立递推封闭系数确定，为唯一2N次项",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp10",
+      "parameters": {
+        "terms": 3,
+        "radius": 0.5
+      },
+      "expected": "残差由独立递推封闭系数确定，为唯一2N次项",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp10",
+      "parameters": {
+        "terms": 3,
+        "radius": 3
+      },
+      "expected": "残差由独立递推封闭系数确定，为唯一2N次项",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp10",
+      "parameters": {
+        "terms": 6,
+        "radius": 0.5
+      },
+      "expected": "残差由独立递推封闭系数确定，为唯一2N次项",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp10",
+      "parameters": {
+        "terms": 6,
+        "radius": 3
+      },
+      "expected": "残差由独立递推封闭系数确定，为唯一2N次项",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp11",
+      "parameters": {
+        "target": "gaussian"
+      },
+      "expected": "专门非初等类型只出现在高斯目标；含x的目标给出初等式",
+      "passed": true,
+      "exception": null
+    },
+    {
+      "cell": "exp11",
+      "parameters": {
+        "target": "weighted"
+      },
+      "expected": "专门非初等类型只出现在高斯目标；含x的目标给出初等式",
+      "passed": true,
+      "exception": null
+    }
+  ],
+  "all_passed": true,
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "sympy": "1.14.0",
+  "matplotlib": "3.11.2",
+  "student_hanzi": 6345,
+  "source_hashes": {
+    "setup": "38b0e9b3ba7826e338e28dac71550a86a0ef81350443105e28d1103e36c9b652",
+    "exp02": "9a9e5e9e9a71b7fd02f7bd5d672d6403eb02b737f636c42721bfbe15619d6938",
+    "exp05": "67ea068d3da997908755601484ba6602daa14811df28efde6c12f9e2fdfc53c6",
+    "exp01": "a86e22006cb17064ea4bdffc61855015b105407fd577456ded55007b807956e2",
+    "exp07": "0247c2f29912057826603e71558defc8266b6116c90179146552a7f70616b81b",
+    "exp10": "778d2f6d670dc12af5af895def5b9942160aa4191033ca5bbf77306ebd77fe12",
+    "exp11": "6447e820a8e6593d3e8fa18279518036044372aa7a9181f97c1fbfda696ed353",
+    "completion": "44135da149d501fdccc135dec49df463ca1423df81e955fcb144f9d60826e5fc"
+  },
+  "notebook_sha256": "b8b33ea97df95efc3a59c7e7e831f922ee32db4f85619e62566434577e68510e",
+  "elapsed_seconds": 3.91
+}

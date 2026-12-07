@@ -1,0 +1,166 @@
+{
+  "mode": "sources",
+  "cells": [
+    {
+      "id": "opening",
+      "cell_type": "markdown",
+      "path": "源稿/opening.md"
+    },
+    {
+      "id": "setup",
+      "cell_type": "code",
+      "path": "源稿/setup.py"
+    },
+    {
+      "id": "rational",
+      "cell_type": "markdown",
+      "path": "源稿/rational.md"
+    },
+    {
+      "id": "exp02",
+      "cell_type": "code",
+      "path": "源稿/exp02.py"
+    },
+    {
+      "id": "general-rational",
+      "cell_type": "markdown",
+      "path": "源稿/general-rational.md"
+    },
+    {
+      "id": "rationalize",
+      "cell_type": "markdown",
+      "path": "源稿/rationalize.md"
+    },
+    {
+      "id": "exp05",
+      "cell_type": "code",
+      "path": "源稿/exp05.py"
+    },
+    {
+      "id": "after-substitution",
+      "cell_type": "markdown",
+      "path": "源稿/after-substitution.md"
+    },
+    {
+      "id": "gaussian",
+      "cell_type": "markdown",
+      "path": "源稿/gaussian.md"
+    },
+    {
+      "id": "exp01",
+      "cell_type": "code",
+      "path": "源稿/exp01.py"
+    },
+    {
+      "id": "after-gaussian",
+      "cell_type": "markdown",
+      "path": "源稿/after-gaussian.md"
+    },
+    {
+      "id": "elementary",
+      "cell_type": "markdown",
+      "path": "源稿/elementary.md"
+    },
+    {
+      "id": "exp07",
+      "cell_type": "code",
+      "path": "源稿/exp07.py"
+    },
+    {
+      "id": "after-elementary",
+      "cell_type": "markdown",
+      "path": "源稿/after-elementary.md"
+    },
+    {
+      "id": "obstruction",
+      "cell_type": "markdown",
+      "path": "源稿/obstruction.md"
+    },
+    {
+      "id": "exp10",
+      "cell_type": "code",
+      "path": "源稿/exp10.py"
+    },
+    {
+      "id": "after-obstruction",
+      "cell_type": "markdown",
+      "path": "源稿/after-obstruction.md"
+    },
+    {
+      "id": "risch",
+      "cell_type": "markdown",
+      "path": "源稿/risch.md"
+    },
+    {
+      "id": "exp11",
+      "cell_type": "code",
+      "path": "源稿/exp11.py"
+    },
+    {
+      "id": "after-risch",
+      "cell_type": "markdown",
+      "path": "源稿/after-risch.md"
+    },
+    {
+      "id": "closing",
+      "cell_type": "markdown",
+      "path": "源稿/closing.md"
+    },
+    {
+      "id": "completion-text",
+      "cell_type": "markdown",
+      "path": "源稿/completion-text.md"
+    },
+    {
+      "id": "completion",
+      "cell_type": "code",
+      "path": "源稿/completion.py"
+    },
+    {
+      "id": "frontier-title",
+      "cell_type": "markdown",
+      "path": "源稿/frontier-title.md"
+    },
+    {
+      "id": "frontier-p1",
+      "cell_type": "markdown",
+      "path": "源稿/frontier-p1.md"
+    },
+    {
+      "id": "frontier-p2",
+      "cell_type": "markdown",
+      "path": "源稿/frontier-p2.md"
+    },
+    {
+      "id": "frontier-p3",
+      "cell_type": "markdown",
+      "path": "源稿/frontier-p3.md"
+    },
+    {
+      "id": "references",
+      "cell_type": "markdown",
+      "path": "源稿/references.md"
+    }
+  ],
+  "metadata": {
+    "kernelspec": {
+      "display_name": "Python 3 (ipykernel)",
+      "language": "python",
+      "name": "python3"
+    },
+    "language_info": {
+      "codemirror_mode": {
+        "name": "ipython",
+        "version": 3
+      },
+      "file_extension": ".py",
+      "mimetype": "text/x-python",
+      "name": "python",
+      "nbconvert_exporter": "python",
+      "pygments_lexer": "ipython3",
+      "version": "3.12.16"
+    },
+    "lesson_design": "原稿六部分，每部分一个实验",
+    "revision": "2026-12-07-github"
+  }
+}

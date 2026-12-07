@@ -99,3 +99,13 @@
 - [36秒视频](https://chengqian212.github.io/xin-gaoshu-yuanliu/N1-5/%E8%A7%86%E9%A2%91/V1-5a.mp4)
 
 - [下载 N1-5 完整资源包](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N1-5_%E8%BF%9E%E7%BB%AD%E4%B8%8E%E9%97%B4%E6%96%AD.zip)
+
+
+## N4-2 积不出来的积分
+
+- [阅读正文](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N4-2/N4-2_%E7%A7%AF%E4%B8%8D%E5%87%BA%E6%9D%A5%E7%9A%84%E7%A7%AF%E5%88%86.md)
+- [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N4-2/notebook/N4-2_%E7%A7%AF%E4%B8%8D%E5%87%BA%E6%9D%A5%E7%9A%84%E7%A7%AF%E5%88%86.ipynb)
+- [半角换元交互](https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-2/%E4%BA%A4%E4%BA%92/I4-2-branch.html)
+- [候选导数交互](https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-2/%E4%BA%A4%E4%BA%92/I4-2-derivative.html)
+- [多项式残差交互](https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-2/%E4%BA%A4%E4%BA%92/I4-2-polynomial.html)
+- [30 秒视频](https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-2/%E8%A7%86%E9%A2%91/V4-2a.mp4)

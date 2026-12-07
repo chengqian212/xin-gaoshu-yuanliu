@@ -1,0 +1,539 @@
+{
+  "notebook": "notebook/N4-2_积不出来的积分.ipynb",
+  "resources": [
+    {
+      "id": "F4-2-opening",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-opening.png",
+      "cell_id": "opening",
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": [
+        "制作材料/前端核验.json",
+        "制作材料/六部分阅读顺序.json",
+        "制作材料/GitHub发布核验.json"
+      ],
+      "problem_ids": [],
+      "purpose": "解释当前问题对象、条件与比较关系",
+      "origin": "programmatic",
+      "local_path": "图示/F4-2-opening.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-opening.png"
+    },
+    {
+      "id": "F4-2-rational",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-rational.png",
+      "cell_id": "rational",
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": [
+        "制作材料/前端核验.json",
+        "制作材料/六部分阅读顺序.json",
+        "制作材料/GitHub发布核验.json"
+      ],
+      "problem_ids": [],
+      "purpose": "解释当前问题对象、条件与比较关系",
+      "origin": "programmatic",
+      "local_path": "图示/F4-2-rational.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-rational.png"
+    },
+    {
+      "id": "F4-2-substitution",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-substitution.png",
+      "cell_id": "rationalize",
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": [
+        "制作材料/前端核验.json",
+        "制作材料/六部分阅读顺序.json",
+        "制作材料/GitHub发布核验.json"
+      ],
+      "problem_ids": [],
+      "purpose": "解释当前问题对象、条件与比较关系",
+      "origin": "programmatic",
+      "local_path": "图示/F4-2-substitution.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-substitution.png"
+    },
+    {
+      "id": "F4-2-gaussian",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-gaussian.png",
+      "cell_id": "gaussian",
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": [
+        "制作材料/前端核验.json",
+        "制作材料/六部分阅读顺序.json",
+        "制作材料/GitHub发布核验.json"
+      ],
+      "problem_ids": [],
+      "purpose": "解释当前问题对象、条件与比较关系",
+      "origin": "programmatic",
+      "local_path": "图示/F4-2-gaussian.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-gaussian.png"
+    },
+    {
+      "id": "F4-2-liouville",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-liouville.png",
+      "cell_id": "elementary",
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": [
+        "制作材料/前端核验.json",
+        "制作材料/六部分阅读顺序.json",
+        "制作材料/GitHub发布核验.json"
+      ],
+      "problem_ids": [],
+      "purpose": "解释当前问题对象、条件与比较关系",
+      "origin": "programmatic",
+      "local_path": "图示/F4-2-liouville.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-liouville.png"
+    },
+    {
+      "id": "F4-2-obstruction",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-obstruction.png",
+      "cell_id": "obstruction",
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": [
+        "制作材料/前端核验.json",
+        "制作材料/六部分阅读顺序.json",
+        "制作材料/GitHub发布核验.json"
+      ],
+      "problem_ids": [],
+      "purpose": "解释当前问题对象、条件与比较关系",
+      "origin": "programmatic",
+      "local_path": "图示/F4-2-obstruction.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-obstruction.png"
+    },
+    {
+      "id": "F4-2-computer",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-computer.png",
+      "cell_id": "risch",
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": [
+        "制作材料/前端核验.json",
+        "制作材料/六部分阅读顺序.json",
+        "制作材料/GitHub发布核验.json"
+      ],
+      "problem_ids": [],
+      "purpose": "解释当前问题对象、条件与比较关系",
+      "origin": "programmatic",
+      "local_path": "图示/F4-2-computer.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-computer.png"
+    },
+    {
+      "id": "F4-2-P1",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-P1.png",
+      "cell_id": "frontier-p1",
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": [
+        "制作材料/前端核验.json",
+        "制作材料/六部分阅读顺序.json",
+        "制作材料/GitHub发布核验.json"
+      ],
+      "problem_ids": [],
+      "purpose": "解释当前问题对象、条件与比较关系",
+      "origin": "programmatic",
+      "local_path": "图示/F4-2-P1.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-P1.png"
+    },
+    {
+      "id": "F4-2-P2",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-P2.png",
+      "cell_id": "frontier-p2",
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": [
+        "制作材料/前端核验.json",
+        "制作材料/六部分阅读顺序.json",
+        "制作材料/GitHub发布核验.json"
+      ],
+      "problem_ids": [],
+      "purpose": "解释当前问题对象、条件与比较关系",
+      "origin": "programmatic",
+      "local_path": "图示/F4-2-P2.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-P2.png"
+    },
+    {
+      "id": "F4-2-P3",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-P3.png",
+      "cell_id": "frontier-p3",
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": [
+        "制作材料/前端核验.json",
+        "制作材料/六部分阅读顺序.json",
+        "制作材料/GitHub发布核验.json"
+      ],
+      "problem_ids": [],
+      "purpose": "解释当前问题对象、条件与比较关系",
+      "origin": "programmatic",
+      "local_path": "图示/F4-2-P3.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-P3.png"
+    },
+    {
+      "id": "F4-2-genealogy",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-genealogy.png",
+      "cell_id": "closing",
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": [
+        "制作材料/前端核验.json",
+        "制作材料/六部分阅读顺序.json",
+        "制作材料/GitHub发布核验.json"
+      ],
+      "problem_ids": [],
+      "purpose": "解释当前问题对象、条件与比较关系",
+      "origin": "programmatic",
+      "role": "genealogy",
+      "local_path": "图示/F4-2-genealogy.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-2/%E5%9B%BE%E7%A4%BA/F4-2-genealogy.png"
+    },
+    {
+      "id": "I4-2-derivative",
+      "type": "interactive",
+      "role": "entry_model",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-2/%E4%BA%A4%E4%BA%92/I4-2-derivative.html",
+      "cell_id": "gaussian",
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": [
+        "制作材料/润色格式_前端复核.json",
+        "制作材料/润色格式_内容与格式核对.json",
+        "制作材料/GitHub发布核验.json"
+      ],
+      "problem_ids": [
+        "4-2-G2"
+      ],
+      "purpose": "先选择预测，再揭晓与连续调参",
+      "local_path": "交互/I4-2-derivative.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-2/%E4%BA%A4%E4%BA%92/I4-2-derivative.html"
+    },
+    {
+      "id": "I4-2-branch",
+      "type": "interactive",
+      "role": "deep_model",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-2/%E4%BA%A4%E4%BA%92/I4-2-branch.html",
+      "cell_id": "rationalize",
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": [
+        "制作材料/润色格式_前端复核.json",
+        "制作材料/润色格式_内容与格式核对.json",
+        "制作材料/GitHub发布核验.json"
+      ],
+      "problem_ids": [
+        "4-2-G1"
+      ],
+      "purpose": "先选择预测，再揭晓与连续调参",
+      "local_path": "交互/I4-2-branch.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-2/%E4%BA%A4%E4%BA%92/I4-2-branch.html"
+    },
+    {
+      "id": "I4-2-polynomial",
+      "type": "interactive",
+      "role": "deep_model",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-2/%E4%BA%A4%E4%BA%92/I4-2-polynomial.html",
+      "cell_id": "obstruction",
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": [
+        "制作材料/润色格式_前端复核.json",
+        "制作材料/润色格式_内容与格式核对.json",
+        "制作材料/GitHub发布核验.json"
+      ],
+      "problem_ids": [
+        "4-2-G3"
+      ],
+      "purpose": "先选择预测，再揭晓与连续调参",
+      "local_path": "交互/I4-2-polynomial.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-2/%E4%BA%A4%E4%BA%92/I4-2-polynomial.html"
+    },
+    {
+      "id": "V4-2a",
+      "type": "video",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-2/%E8%A7%86%E9%A2%91/V4-2a.mp4",
+      "cell_id": "after-obstruction",
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": [
+        "制作材料/前端核验.json",
+        "制作材料/六部分阅读顺序.json",
+        "制作材料/GitHub发布核验.json"
+      ],
+      "problem_ids": [
+        "4-2-Y4"
+      ],
+      "purpose": "局部残差与最高次项的动态对比",
+      "local_path": "视频/V4-2a.mp4",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-2/%E8%A7%86%E9%A2%91/V4-2a.mp4"
+    }
+  ],
+  "components": {
+    "opening": [
+      "opening"
+    ],
+    "story": [
+      "rational",
+      "rationalize",
+      "gaussian",
+      "elementary",
+      "obstruction",
+      "risch"
+    ],
+    "thought_experiment": [
+      "rational",
+      "rationalize",
+      "gaussian",
+      "elementary",
+      "obstruction",
+      "risch"
+    ],
+    "prediction": [
+      "rationalize",
+      "gaussian",
+      "obstruction"
+    ],
+    "core_calculation": [
+      "rational"
+    ],
+    "loophole": [
+      "gaussian",
+      "obstruction",
+      "risch"
+    ],
+    "modern_comparison": [
+      "elementary",
+      "after-elementary",
+      "after-risch"
+    ],
+    "explanation": [
+      "general-rational",
+      "after-substitution",
+      "after-gaussian",
+      "after-elementary",
+      "after-obstruction",
+      "after-risch"
+    ],
+    "completion": [
+      "completion-text",
+      "completion"
+    ],
+    "frontier_cards": [
+      "frontier-p1",
+      "frontier-p2",
+      "frontier-p3"
+    ]
+  },
+  "requirements": {
+    "video_count": 1
+  },
+  "learning_design": {
+    "experiments": [
+      {
+        "id": "X1",
+        "task_cells": [
+          "rational"
+        ],
+        "code_cells": [
+          "exp02"
+        ]
+      },
+      {
+        "id": "X2",
+        "task_cells": [
+          "rationalize"
+        ],
+        "code_cells": [
+          "exp05"
+        ]
+      },
+      {
+        "id": "X3",
+        "task_cells": [
+          "gaussian"
+        ],
+        "code_cells": [
+          "exp01"
+        ]
+      },
+      {
+        "id": "X4",
+        "task_cells": [
+          "elementary"
+        ],
+        "code_cells": [
+          "exp07"
+        ]
+      },
+      {
+        "id": "X5",
+        "task_cells": [
+          "obstruction"
+        ],
+        "code_cells": [
+          "exp10"
+        ]
+      },
+      {
+        "id": "X6",
+        "task_cells": [
+          "risch"
+        ],
+        "code_cells": [
+          "exp11"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "id": "part1",
+        "cell_ids": [
+          "rational",
+          "general-rational"
+        ],
+        "experiment_ids": [
+          "X1"
+        ]
+      },
+      {
+        "id": "part2",
+        "cell_ids": [
+          "rationalize",
+          "after-substitution"
+        ],
+        "experiment_ids": [
+          "X2"
+        ]
+      },
+      {
+        "id": "part3",
+        "cell_ids": [
+          "gaussian",
+          "after-gaussian"
+        ],
+        "experiment_ids": [
+          "X3"
+        ]
+      },
+      {
+        "id": "part4",
+        "cell_ids": [
+          "elementary",
+          "after-elementary"
+        ],
+        "experiment_ids": [
+          "X4"
+        ]
+      },
+      {
+        "id": "part5",
+        "cell_ids": [
+          "obstruction",
+          "after-obstruction"
+        ],
+        "experiment_ids": [
+          "X5"
+        ]
+      },
+      {
+        "id": "part6",
+        "cell_ids": [
+          "risch",
+          "after-risch",
+          "closing"
+        ],
+        "experiment_ids": [
+          "X6"
+        ]
+      }
+    ]
+  },
+  "task_override": {
+    "date": "2026-12-07",
+    "basis": "用户明确要求原稿六部分各一个关键代码实验",
+    "body_experiments": 6,
+    "default_quota_not_applied": "生成规范默认9—11不适用于本轮；不得凑数或拆分增加实验"
+  },
+  "notebook_url": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N4-2/notebook/N4-2_%E7%A7%AF%E4%B8%8D%E5%87%BA%E6%9D%A5%E7%9A%84%E7%A7%AF%E5%88%86.ipynb",
+  "delivery": {
+    "mode": "github",
+    "repository": "chengqian212/xin-gaoshu-yuanliu",
+    "branch": "main",
+    "unit_path": "N4-2",
+    "source_date": "2026-12-07",
+    "resource_files": 17,
+    "note": "用户本轮明确要求GitHub链接；覆盖项目默认本地素材引用要求。图片Raw，交互/视频/样式/脚本Pages。"
+  }
+}

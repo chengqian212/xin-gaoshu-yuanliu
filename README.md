@@ -147,3 +147,10 @@
 - [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N6-2/notebook/N6-2_%E7%89%9B%E9%A1%BF%E7%9A%84%E7%90%83%E5%A3%B3.ipynb)
 - [教材、素材与可复建源码](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N6-2)
 - [下载完整资源包](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-2_%E7%89%9B%E9%A1%BF%E7%9A%84%E7%90%83%E5%A3%B3_%E5%AE%8C%E6%95%B4%E8%B5%84%E6%BA%90%E5%8C%85.zip)
+
+## N7-1 · 悬链线
+
+- [在线阅读](https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-1/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
+- [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-1/notebook/N7-1_%E6%82%AC%E9%93%BE%E7%BA%BF.ipynb)
+- [教材、素材与可重建源码](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N7-1)
+- [下载完整资源包](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1_%E6%82%AC%E9%93%BE%E7%BA%BF_%E5%AE%8C%E6%95%B4%E8%B5%84%E6%BA%90%E5%8C%85.zip)

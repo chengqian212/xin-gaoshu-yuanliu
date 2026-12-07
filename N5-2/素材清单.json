@@ -1,0 +1,702 @@
+{
+  "notebook": "notebook/N5-2_求面积＝求切线的逆.ipynb",
+  "requirements": {
+    "video_count": 1,
+    "html_count": 3,
+    "body_code_count": 5,
+    "exception": "用户2026-12-07明确要求：正文每部分只保留1个最关键代码实验，5部分合计5个，覆盖规范9—11配额；不修改公共规则。视频复用原有1个72秒文件。"
+  },
+  "components": {
+    "opening": [
+      "opening"
+    ],
+    "story": [
+      "barrow",
+      "newton"
+    ],
+    "thought_experiment": [
+      "barrow",
+      "strip",
+      "newton",
+      "substitution",
+      "parts"
+    ],
+    "prediction": [
+      "a02",
+      "a03",
+      "a10"
+    ],
+    "core_calculation": [
+      "newton",
+      "substitution",
+      "parts"
+    ],
+    "loophole": [
+      "a03",
+      "a08",
+      "a10"
+    ],
+    "modern_comparison": [
+      "a03",
+      "newton",
+      "a10",
+      "parts"
+    ],
+    "explanation": [
+      "a02",
+      "a03",
+      "a08",
+      "a10",
+      "a12"
+    ],
+    "completion": [
+      "recap",
+      "completion"
+    ],
+    "frontier_cards": [
+      "p1",
+      "p2",
+      "p3"
+    ]
+  },
+  "learning_design": {
+    "experiments": [
+      {
+        "id": "5-2-N02",
+        "title": "构造面积记录",
+        "task_cells": [
+          "barrow"
+        ],
+        "code_cells": [
+          "c02"
+        ]
+      },
+      {
+        "id": "5-2-N03",
+        "title": "双侧差商",
+        "task_cells": [
+          "strip"
+        ],
+        "code_cells": [
+          "c03"
+        ]
+      },
+      {
+        "id": "5-2-N08",
+        "title": "端点差",
+        "task_cells": [
+          "newton"
+        ],
+        "code_cells": [
+          "c08"
+        ]
+      },
+      {
+        "id": "5-2-N10",
+        "title": "换元端点",
+        "task_cells": [
+          "substitution"
+        ],
+        "code_cells": [
+          "c10"
+        ]
+      },
+      {
+        "id": "5-2-N12",
+        "title": "分部积分",
+        "task_cells": [
+          "parts"
+        ],
+        "code_cells": [
+          "c12"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "id": "5-2-N02-step",
+        "title": "构造面积记录",
+        "cell_ids": [
+          "barrow",
+          "a02"
+        ],
+        "experiment_ids": [
+          "5-2-N02"
+        ]
+      },
+      {
+        "id": "5-2-N03-step",
+        "title": "双侧差商",
+        "cell_ids": [
+          "strip",
+          "a03"
+        ],
+        "experiment_ids": [
+          "5-2-N03"
+        ]
+      },
+      {
+        "id": "5-2-N08-step",
+        "title": "端点差",
+        "cell_ids": [
+          "newton",
+          "a08"
+        ],
+        "experiment_ids": [
+          "5-2-N08"
+        ]
+      },
+      {
+        "id": "5-2-N10-step",
+        "title": "换元端点",
+        "cell_ids": [
+          "substitution",
+          "a10"
+        ],
+        "experiment_ids": [
+          "5-2-N10"
+        ]
+      },
+      {
+        "id": "5-2-N12-step",
+        "title": "分部积分",
+        "cell_ids": [
+          "parts",
+          "a12"
+        ],
+        "experiment_ids": [
+          "5-2-N12"
+        ]
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "F5-2开场",
+      "type": "image",
+      "role": "explanatory",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%BC%80%E5%9C%BA.png",
+      "production_path": "图示/F5-2开场.png",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%BC%80%E5%9C%BA.png",
+      "cell_id": "opening",
+      "problem_ids": [],
+      "origin": "self-drawn",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%BC%80%E5%9C%BA.png"
+    },
+    {
+      "id": "F5-2构造",
+      "type": "image",
+      "role": "explanatory",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E6%9E%84%E9%80%A0.png",
+      "production_path": "图示/F5-2构造.png",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E6%9E%84%E9%80%A0.png",
+      "cell_id": "barrow",
+      "problem_ids": [
+        "5-2-E2"
+      ],
+      "origin": "self-drawn",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E6%9E%84%E9%80%A0.png"
+    },
+    {
+      "id": "F5-2a",
+      "type": "image",
+      "role": "explanatory",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2a.png",
+      "production_path": "图示/F5-2a.png",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2a.png",
+      "cell_id": "a02",
+      "problem_ids": [
+        "5-2-Y4",
+        "5-2-G1"
+      ],
+      "origin": "self-drawn",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2a.png"
+    },
+    {
+      "id": "I5-2a",
+      "type": "interactive",
+      "role": "entry_model",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E4%BA%A4%E4%BA%92/I5-2a.html",
+      "production_path": "交互/I5-2a.html",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E4%BA%A4%E4%BA%92/I5-2a.html",
+      "cell_id": "a02",
+      "problem_ids": [
+        "5-2-Y4",
+        "5-2-G1"
+      ],
+      "origin": "local",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E4%BA%A4%E4%BA%92/I5-2a.html"
+    },
+    {
+      "id": "F5-2窄条",
+      "type": "image",
+      "role": "explanatory",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E7%AA%84%E6%9D%A1.png",
+      "production_path": "图示/F5-2窄条.png",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E7%AA%84%E6%9D%A1.png",
+      "cell_id": "strip",
+      "problem_ids": [
+        "5-2-E7"
+      ],
+      "origin": "self-drawn",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E7%AA%84%E6%9D%A1.png"
+    },
+    {
+      "id": "F5-2连续",
+      "type": "image",
+      "role": "explanatory",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E8%BF%9E%E7%BB%AD.png",
+      "production_path": "图示/F5-2连续.png",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E8%BF%9E%E7%BB%AD.png",
+      "cell_id": "a03",
+      "problem_ids": [
+        "5-2-Q1",
+        "5-2-Y1",
+        "5-2-G2"
+      ],
+      "origin": "self-drawn",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E8%BF%9E%E7%BB%AD.png"
+    },
+    {
+      "id": "I5-2b",
+      "type": "interactive",
+      "role": "deep_model",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E4%BA%A4%E4%BA%92/I5-2b.html",
+      "production_path": "交互/I5-2b.html",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E4%BA%A4%E4%BA%92/I5-2b.html",
+      "cell_id": "a03",
+      "problem_ids": [
+        "5-2-Q1",
+        "5-2-Y1",
+        "5-2-G2"
+      ],
+      "origin": "local",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E4%BA%A4%E4%BA%92/I5-2b.html"
+    },
+    {
+      "id": "F5-2夹逼",
+      "type": "image",
+      "role": "explanatory",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%A4%B9%E9%80%BC.png",
+      "production_path": "图示/F5-2夹逼.png",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%A4%B9%E9%80%BC.png",
+      "cell_id": "a03",
+      "problem_ids": [
+        "5-2-Q1",
+        "5-2-Y1",
+        "5-2-G2"
+      ],
+      "origin": "self-drawn",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%A4%B9%E9%80%BC.png"
+    },
+    {
+      "id": "F5-2条件",
+      "type": "image",
+      "role": "explanatory",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E6%9D%A1%E4%BB%B6.png",
+      "production_path": "图示/F5-2条件.png",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E6%9D%A1%E4%BB%B6.png",
+      "cell_id": "a03",
+      "problem_ids": [
+        "5-2-Q1",
+        "5-2-Y1",
+        "5-2-G2"
+      ],
+      "origin": "self-drawn",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E6%9D%A1%E4%BB%B6.png"
+    },
+    {
+      "id": "V5-2a",
+      "type": "video",
+      "role": "explanatory",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E8%A7%86%E9%A2%91/V5-2a.mp4",
+      "production_path": "视频/V5-2a.mp4",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E8%A7%86%E9%A2%91/V5-2a.mp4",
+      "cell_id": "a03",
+      "problem_ids": [
+        "5-2-Q1",
+        "5-2-Y1",
+        "5-2-G2"
+      ],
+      "origin": "local",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E8%A7%86%E9%A2%91/V5-2a.mp4"
+    },
+    {
+      "id": "F5-2位置",
+      "type": "image",
+      "role": "explanatory",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E4%BD%8D%E7%BD%AE.png",
+      "production_path": "图示/F5-2位置.png",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E4%BD%8D%E7%BD%AE.png",
+      "cell_id": "newton",
+      "problem_ids": [
+        "5-2-E4",
+        "5-2-C1"
+      ],
+      "origin": "self-drawn",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E4%BD%8D%E7%BD%AE.png"
+    },
+    {
+      "id": "F5-2正弦",
+      "type": "image",
+      "role": "explanatory",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E6%AD%A3%E5%BC%A6.png",
+      "production_path": "图示/F5-2正弦.png",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E6%AD%A3%E5%BC%A6.png",
+      "cell_id": "newton",
+      "problem_ids": [
+        "5-2-E4",
+        "5-2-C1"
+      ],
+      "origin": "self-drawn",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E6%AD%A3%E5%BC%A6.png"
+    },
+    {
+      "id": "F5-2换元",
+      "type": "image",
+      "role": "explanatory",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E6%8D%A2%E5%85%83.png",
+      "production_path": "图示/F5-2换元.png",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E6%8D%A2%E5%85%83.png",
+      "cell_id": "substitution",
+      "problem_ids": [
+        "5-2-E8"
+      ],
+      "origin": "self-drawn",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E6%8D%A2%E5%85%83.png"
+    },
+    {
+      "id": "F5-2往返",
+      "type": "image",
+      "role": "explanatory",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%BE%80%E8%BF%94.png",
+      "production_path": "图示/F5-2往返.png",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%BE%80%E8%BF%94.png",
+      "cell_id": "a10",
+      "problem_ids": [
+        "5-2-Y3",
+        "5-2-G3"
+      ],
+      "origin": "self-drawn",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%BE%80%E8%BF%94.png"
+    },
+    {
+      "id": "I5-2c",
+      "type": "interactive",
+      "role": "deep_model",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E4%BA%A4%E4%BA%92/I5-2c.html",
+      "production_path": "交互/I5-2c.html",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E4%BA%A4%E4%BA%92/I5-2c.html",
+      "cell_id": "a10",
+      "problem_ids": [
+        "5-2-Y3",
+        "5-2-G3"
+      ],
+      "origin": "local",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E4%BA%A4%E4%BA%92/I5-2c.html"
+    },
+    {
+      "id": "F5-2分部",
+      "type": "image",
+      "role": "explanatory",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%88%86%E9%83%A8.png",
+      "production_path": "图示/F5-2分部.png",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%88%86%E9%83%A8.png",
+      "cell_id": "parts",
+      "problem_ids": [
+        "5-2-E6",
+        "5-2-C3"
+      ],
+      "origin": "self-drawn",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%88%86%E9%83%A8.png"
+    },
+    {
+      "id": "F5-2选法",
+      "type": "image",
+      "role": "explanatory",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E9%80%89%E6%B3%95.png",
+      "production_path": "图示/F5-2选法.png",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E9%80%89%E6%B3%95.png",
+      "cell_id": "parts",
+      "problem_ids": [
+        "5-2-E6",
+        "5-2-C3"
+      ],
+      "origin": "self-drawn",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E9%80%89%E6%B3%95.png"
+    },
+    {
+      "id": "F5-2回看",
+      "type": "image",
+      "role": "explanatory",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%9B%9E%E7%9C%8B.png",
+      "production_path": "图示/F5-2回看.png",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%9B%9E%E7%9C%8B.png",
+      "cell_id": "recap",
+      "problem_ids": [],
+      "origin": "self-drawn",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%9B%9E%E7%9C%8B.png"
+    },
+    {
+      "id": "F5-2前沿状态",
+      "type": "image",
+      "role": "explanatory",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%89%8D%E6%B2%BF%E7%8A%B6%E6%80%81.png",
+      "production_path": "图示/F5-2前沿状态.png",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%89%8D%E6%B2%BF%E7%8A%B6%E6%80%81.png",
+      "cell_id": "p1",
+      "problem_ids": [
+        "5-2-J2",
+        "5-2-P1"
+      ],
+      "origin": "self-drawn",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%89%8D%E6%B2%BF%E7%8A%B6%E6%80%81.png"
+    },
+    {
+      "id": "F5-2前沿采样",
+      "type": "image",
+      "role": "explanatory",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%89%8D%E6%B2%BF%E9%87%87%E6%A0%B7.png",
+      "production_path": "图示/F5-2前沿采样.png",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%89%8D%E6%B2%BF%E9%87%87%E6%A0%B7.png",
+      "cell_id": "p2",
+      "problem_ids": [
+        "5-2-P2"
+      ],
+      "origin": "self-drawn",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%89%8D%E6%B2%BF%E9%87%87%E6%A0%B7.png"
+    },
+    {
+      "id": "F5-2前沿条件",
+      "type": "image",
+      "role": "explanatory",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%89%8D%E6%B2%BF%E6%9D%A1%E4%BB%B6.png",
+      "production_path": "图示/F5-2前沿条件.png",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%89%8D%E6%B2%BF%E6%9D%A1%E4%BB%B6.png",
+      "cell_id": "p3",
+      "problem_ids": [
+        "5-2-P3"
+      ],
+      "origin": "self-drawn",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E5%89%8D%E6%B2%BF%E6%9D%A1%E4%BB%B6.png"
+    },
+    {
+      "id": "F5-2谱系",
+      "type": "image",
+      "role": "genealogy",
+      "required": true,
+      "status": "verified",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E8%B0%B1%E7%B3%BB.png",
+      "production_path": "图示/F5-2谱系.png",
+      "reference_path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E8%B0%B1%E7%B3%BB.png",
+      "cell_id": "references",
+      "problem_ids": [],
+      "origin": "self-drawn",
+      "purpose": "就近解释当前问题；具体对象与条件见图注和题面。",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "GitHub Pages 实际下载哈希一致；交互页桌面与窄屏预测、揭晓、重置及72秒视频播放实测通过（2026-12-07）。",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E5%9B%BE%E7%A4%BA/F5-2%E8%B0%B1%E7%B3%BB.png"
+    }
+  ],
+  "publishing": {
+    "repository": "https://github.com/chengqian212/xin-gaoshu-yuanliu",
+    "branch": "main",
+    "unit_path": "N5-2",
+    "asset_commit": "a9e2b556598d45048ff527667abe47c86e1d3996",
+    "pages_base": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/",
+    "local_copy_synced": true
+  }
+}

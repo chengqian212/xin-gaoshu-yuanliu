@@ -116,3 +116,11 @@
 - [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N5-3/notebook/N5-3_%E6%97%A0%E7%A9%B7%E8%BF%9C%E7%9A%84%E9%9D%A2%E7%A7%AF.ipynb)
 - [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N5-3/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
 - [完整资源包](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3_%E6%97%A0%E7%A9%B7%E8%BF%9C%E7%9A%84%E9%9D%A2%E7%A7%AF_%E5%AE%8C%E6%95%B4%E8%B5%84%E6%BA%90%E5%8C%85.zip)
+
+## N5-2 · 求面积＝求切线的逆
+
+- [阅读教材](https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
+- [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N5-2/notebook/N5-2_%E6%B1%82%E9%9D%A2%E7%A7%AF%EF%BC%9D%E6%B1%82%E5%88%87%E7%BA%BF%E7%9A%84%E9%80%86.ipynb)
+- [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N5-2)
+- 交互实验：[面积记录图](https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E4%BA%A4%E4%BA%92/I5-2a.html) · [条带与双侧斜率](https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E4%BA%A4%E4%BA%92/I5-2b.html) · [换元的方向与端点](https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E4%BA%A4%E4%BA%92/I5-2c.html)
+- [72秒视频](https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E8%A7%86%E9%A2%91/V5-2a.mp4)

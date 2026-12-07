@@ -1,0 +1,24 @@
+'use strict';
+(() => {
+  const $=id=>document.getElementById(id), model=document.body.dataset.model;
+  let revealed=false;
+  const number=id=>Number($(id).value), fmt=v=>Number(v.toFixed(7)).toString();
+  function rows(data){$('results').replaceChildren(...data.map(([a,b])=>{const tr=document.createElement('tr');for(const v of [a,b]){const td=document.createElement('td');td.textContent=String(v);tr.append(td);}return tr;}));}
+  function lock(){revealed=false;$('panel').hidden=true;$('guess').value='';$('status').textContent='参数已改变，请先重新预测。';if($('h-controls'))$('h-controls').hidden=true;}
+  function canvas(){const c=$('plot'),d=window.devicePixelRatio||1,w=c.clientWidth,h=c.clientHeight;c.width=Math.round(w*d);c.height=Math.round(h*d);const ctx=c.getContext('2d');ctx.setTransform(d,0,0,d,0,0);ctx.clearRect(0,0,w,h);ctx.font='14px system-ui';return {ctx,w,h};}
+  function axes(ctx,w,h,xmin,xmax,ymin,ymax){const l=48,r=w-16,t=18,b=h-37,X=x=>l+(x-xmin)/(xmax-xmin)*(r-l),Y=y=>b-(y-ymin)/(ymax-ymin)*(b-t);ctx.strokeStyle='#cdd9e2';ctx.fillStyle='#40596a';ctx.lineWidth=1;for(let j=0;j<=4;j++){const xx=xmin+(xmax-xmin)*j/4,yy=ymin+(ymax-ymin)*j/4;ctx.beginPath();ctx.moveTo(X(xx),t);ctx.lineTo(X(xx),b);ctx.moveTo(l,Y(yy));ctx.lineTo(r,Y(yy));ctx.stroke();ctx.fillText(fmt(xx),X(xx)-9,b+23);ctx.fillText(fmt(yy),2,Y(yy)+4);}return {X,Y};}
+  function line(ctx,X,Y,fn,xmin,xmax,color,dash=[]){ctx.strokeStyle=color;ctx.lineWidth=2.4;ctx.setLineDash(dash);ctx.beginPath();for(let j=0;j<=600;j++){const xx=xmin+(xmax-xmin)*j/600,yy=fn(xx);j?ctx.lineTo(X(xx),Y(yy)):ctx.moveTo(X(xx),Y(yy));}ctx.stroke();ctx.setLineDash([]);}
+  function validParams(){if(model==='family')return Number.isFinite(number('x0'))&&Number.isFinite(number('y0'))&&$('x0').value.trim()!==''&&$('y0').value.trim()!==''&&number('x0')>=-2&&number('x0')<=2&&number('y0')>=-10&&number('y0')<=10;return true;}
+  function expected(){if(model==='family')return number('y0')-number('x0')**2-number('x0');if(model==='substitution')return number('a');return .25;}
+  function draw(){if(!revealed)return;const {ctx,w,h}=canvas();
+    if(model==='family'){const C=number('C'),x0=number('x0'),y0=number('y0');$('C-value').textContent=fmt(C);const {X,Y}=axes(ctx,w,h,-2,2,Math.min(-4,C-.25,y0)-2,Math.max(9,6+C,y0)+2);for(const c of [-2,0,2])line(ctx,X,Y,x=>x*x+x+c,-2,2,'#b8c7d2');line(ctx,X,Y,x=>x*x+x+C,-2,2,'#176594');ctx.fillStyle='#b4660d';ctx.beginPath();ctx.arc(X(x0),Y(y0),5,0,2*Math.PI);ctx.fill();rows([['试选 C',fmt(C)],['F(x₀)',fmt(x0*x0+x0+C)],['F(x₀)−y₀',fmt(x0*x0+x0+C-y0)],['变化率','始终为 2x+1']]);}
+    if(model==='substitution'){const a=number('a');$('a-value').textContent=fmt(a);const max=Math.max(4,4*a),{X,Y}=axes(ctx,w,h,-2,2,-max,max);const target=x=>2*x*Math.cos(a*x*x);line(ctx,X,Y,target,-2,2,'#176594');line(ctx,X,Y,x=>a*target(x),-2,2,'#b4660d',[7,5]);rows([['原候选的导数',`${fmt(a)} × 目标被积函数`],['补偿系数',fmt(1/a)],['修正后的原函数','sin(ax²)/a+C']]);}
+    if(model==='rectangle'){const hh=number('h');$('h-value').textContent=fmt(hh);$('half').disabled=hh<.04;const s=Math.min((w-80)/2.55,(h-54)/4.05),ox=38,oy=h-30;const rect=(xx,yy,ww,ht,color)=>{ctx.fillStyle=color;ctx.fillRect(ox+xx*s,oy-(yy+ht)*s,ww*s,ht*s);ctx.strokeStyle='white';ctx.lineWidth=1;ctx.strokeRect(ox+xx*s,oy-(yy+ht)*s,ww*s,ht*s);};rect(0,0,2,3,'#b8c7d2');rect(2,0,hh,3,'#e69f00');rect(0,3,2,2*hh,'#56b4e9');rect(2,3,hh,2*hh,'#b965a2');ctx.fillStyle='#172f43';ctx.fillText('u=2',ox+55,oy+22);ctx.fillText('v=3',2,oy-1.5*s);ctx.fillText('Δu=h',ox+1.85*s,18);rows([['h',fmt(hh)],['两边带面积 7h',fmt(7*hh)],['角块面积 2h²',fmt(2*hh*hh)],['两边带面积/h',7],['角块面积/h',fmt(2*hh)]]);}
+  }
+  $('reveal').addEventListener('click',()=>{if(!validParams()){$('status').textContent='请按范围填写指定点坐标。';return;}const raw=$('guess').value.trim(),g=Number(raw);if(!raw){$('status').textContent='请先填写预测，图像尚未揭晓。';return;}if(!Number.isFinite(g)){$('status').textContent='请输入有限数值。';return;}if(model==='rectangle'&&(g<0||g>1)){$('status').textContent='比值请填0至1之间的小数。';return;}revealed=true;$('panel').hidden=false;if($('h-controls'))$('h-controls').hidden=false;$('status').textContent=Math.abs(g-expected())<=1e-9?'预测吻合。请用图和公式解释原因。':'已保留这次预测。请比较实际关系，修正自己的解释。';draw();});
+  $('reset').addEventListener('click',()=>{if(model==='family'){$('x0').value=1;$('y0').value=5;$('C').value=0;$('C-value').textContent='0';}if(model==='substitution'){$('a').value=2;$('a-value').textContent='2';}if(model==='rectangle'){$('h').value=.4;$('h-value').textContent='0.4';}lock();$('status').textContent='尚未预测。';});
+  if(model==='family'){for(const id of ['x0','y0'])$(id).addEventListener('input',lock);$('C').addEventListener('input',draw);}
+  if(model==='substitution')$('a').addEventListener('input',()=>{$('a-value').textContent=fmt(number('a'));lock();});
+  if(model==='rectangle'){$('h').addEventListener('input',draw);$('half').addEventListener('click',()=>{$('h').value=Math.max(.02,number('h')/2);draw();});}
+  window.addEventListener('resize',draw);
+})();

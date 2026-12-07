@@ -1,0 +1,7 @@
+{
+  "name": "MathJax",
+  "version": "3.2.2",
+  "source": "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js",
+  "license": "Apache-2.0",
+  "usage": "只读预览离线公式渲染"
+}

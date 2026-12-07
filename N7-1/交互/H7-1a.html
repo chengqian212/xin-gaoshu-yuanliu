@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>移动截取点</title><link rel="stylesheet" href="model.css">
+<body data-model="force"><h1>移动截取点</h1><h3>预测题 <code>7-1-Y2</code>　把截取点向外移</h3>
+<p>保持a不变，把截取横坐标从1 m加倍至2 m，实际链长与斜率是否也恰好加倍？先选择，再移动截取点。</p>
+<p><strong>先不要开始观察！</strong> 先选择预测，再点击按钮查看。</p>
+<label>你的预测<select id="prediction"><option value="">请选择</option><option>恰好加倍</option><option>超过两倍</option><option>不到两倍</option></select></label>
+<button id="reveal">开始观察</button><button id="reset">重置</button>
+<section id="experiment" hidden><label>参数 a / m<input id="a" type="range" min="1" max="5" step=".1" value="2"></label>
+<label>截取横坐标 x / m<input id="x" type="range" min="0" max="2" step=".02" value="1"></label>
+<canvas width="800" height="380" aria-label="链段及端点切线"></canvas><p id="readout" aria-live="polite"></p></section>
+<h2>必须观察的关系</h2><p>固定 a 时，截取链长与斜率怎样联系。a 改变后，先辨认曲线是否还相同。</p>
+<p>观察题 7-1-G2　回到 Notebook 的式 (1)，用一条等式解释刚才的变化。中文理由写在自己的笔记中。</p>
+<script src="model.js"></script></body></html>

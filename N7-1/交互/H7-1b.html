@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多放一点链条</title><link rel="stylesheet" href="model.css">
+<body><h1>多放一点链条</h1><h3>预测题 <code>7-1-Y3</code>　多放一点链条</h3>
+<p>两支点相距4 m，高度固定为0。多放出0.2 m链条，垂度增加量是否也总是0.2 m？先选择，再观察。</p>
+<p><strong>先不要开始观察！</strong> 先选择预测，再点击按钮查看。</p>
+<label>你的预测<select id="prediction"><option value="">请选择</option><option>总是相同</option><option>不一定相同</option></select></label>
+<button id="reveal">开始观察</button><button id="reset">重置</button>
+<section id="experiment" hidden><label>原链长 L / m<input id="length" type="range" min="4.1" max="5.5" step=".05" value="4.7"></label>
+<canvas width="800" height="380" aria-label="固定支点间原链长与增加链长的曲线对比"></canvas><p id="readout" aria-live="polite"></p></section>
+<h2>必须观察的关系</h2><p>蓝线是原链长，橙线在同一跨度下增加0.2 m。移动滑块，比较垂度增加量。两端始终固定，最低点随链长改变。</p>
+<p>观察题 7-1-G3　用 Notebook 的式 (4) 解释链长与垂度的联系。页面按单调链长关系数值求参数a，仅讨论L大于跨度的静态均匀链；不涉及伸长或风载。</p>
+<script src="conditions.js"></script></body></html>

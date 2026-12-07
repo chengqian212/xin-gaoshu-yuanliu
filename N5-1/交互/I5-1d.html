@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>N5-1 交互观察</title><link rel="stylesheet" href="https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-1/%E4%BA%A4%E4%BA%92/model.css"></head>
+<body data-model="mesh"><main>
+<h3>预测题 <code id="question-id"></code>　<span id="title"></span></h3>
+<section class="gate"><p id="prompt"></p><label for="guess">先留下你的预测</label><select id="guess"><option value="">请选择</option></select><br><button id="reveal">揭晓并开始观察</button><button id="reset" class="secondary">重置</button><p id="feedback" role="status" aria-live="polite"></p></section>
+<section id="experiment" hidden><div class="controls">
+<label for="n">细分参数 n </label><input id="n" type="range" min="2" max="80" step="1" value="8"><output id="nv">8</output>
+<div id="strips-controls"><label for="tag">段内取点位置 </label><input id="tag" type="range" min="0" max="1" step=".05" value="1"><output id="tagv">1.00</output></div>
+<div id="mesh-controls"><label for="cut">左右分界 </label><input id="cut" type="range" min=".2" max=".8" step=".05" value=".5"><output id="cutv">0.50</output><p>左段等分成n份，右段始终保留一整块。</p></div>
+<div id="dirichlet-controls"><label for="kind">每段选同一类别 </label><select id="kind"><option value="rational">有理数</option><option value="irrational">无理数</option></select></div>
+</div><div class="layout"><svg id="plot" viewBox="0 0 580 325" role="img" aria-label="当前参数下的几何或取样比较"></svg><div class="result"><output id="values"></output></div></div>
+<h2>必须观察的关系</h2><p id="observation"></p><details><summary>预测题解析</summary><p id="explanation"></p></details>
+<footer>先记下参数与所见差别，再回到Notebook，用本部分的条件与推理解释它。</footer></section>
+</main><script src="https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-1/%E4%BA%A4%E4%BA%92/model.js"></script></body></html>

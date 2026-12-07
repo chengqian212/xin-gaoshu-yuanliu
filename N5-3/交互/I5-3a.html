@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="prediction.css"><title>指数分界</title>
+<main><h1>指数分界</h1><h3>预测题 <code>5-3-Y2</code>　移动观察边界</h3><p>本次把R扩大10倍，新增面积与上一个十倍区间相比会怎样？</p><div class="layout"><section><label>指数 p<input id="p" type="range" min="0.5" max="2" step="0.01" value="1"><output id="pv">1</output></label><label>R=10ᵏ，k<input id="k" type="range" min="2" max="8" step="1" value="3"><output id="kv">3</output></label>
+<label>先选预测<select id="guess"><option value="">尚未选择</option><option value="larger">更大</option><option value="same">相同</option><option value="smaller">更小</option></select></label>
+<button id="reveal">揭晓并比较</button><button id="reset">重置</button><p id="feedback" aria-live="polite">先作预测，再揭晓结果。</p></section>
+<section><canvas id="plot" width="720" height="340" hidden aria-label="截断区域与曲线"></canvas><div id="results" hidden></div></section></div>
+<details><summary>预测题解析</summary><p>比较相同倍数扩张时新增的面积，区分有限观察与极限证明。</p><p>回到Notebook阅读原函数、极限或比较不等式。几次计算无法替代对全部位置的证明。</p></details>
+<footer><h2>必须观察的关系</h2><p>比较相同倍数扩张时新增的面积，区分有限观察与极限证明。</p><p><code>5-3-Y2</code>　先记录预测，再比较数值与图形；改变参数后须重新预测。</p></footer></main>
+<script>const mode='a';</script><script src="prediction.js"></script></html>

@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="prediction.css"><title>尾部误差</title>
+<main><h1>尾部误差</h1><h3>预测题 <code>5-3-Y5</code>　尾部要求更严格，要多算多少</h3><p>按当前R与容差，1/R给出的尾部上界能保证达标吗？</p><div class="layout"><section><label>截断位置 R<input id="r" type="range" min="10" max="2000" step="10" value="50"><output id="rv">50</output></label><label>容差 δ<select id="tol"><option value="0.01">0.01</option><option value="0.001">0.001</option><option value="0.02">0.02</option></select></label>
+<label>先选预测<select id="guess"><option value="">尚未选择</option><option value="pass">上界能保证达标</option><option value="fail">上界尚不能保证</option></select></label>
+<button id="reveal">揭晓并比较</button><button id="reset">重置</button><p id="feedback" aria-live="polite">先作预测，再揭晓结果。</p></section>
+<section><canvas id="plot" width="720" height="340" hidden aria-label="截断区域与曲线"></canvas><div id="results" hidden></div></section></div>
+<details><summary>预测题解析</summary><p>尾部上界不超过容差才能作保证。视窗外仍有尾部，有限区间求积误差还需另外处理。</p><p>回到Notebook阅读原函数、极限或比较不等式。几次计算无法替代对全部位置的证明。</p></details>
+<footer><h2>必须观察的关系</h2><p>尾部上界不超过容差才能作保证。视窗外仍有尾部，有限区间求积误差还需另外处理。</p><p><code>5-3-Y5</code>　先记录预测，再比较数值与图形；改变参数后须重新预测。</p></footer></main>
+<script>const mode='c';</script><script src="prediction.js"></script></html>

@@ -1,0 +1,464 @@
+{
+  "notebook": "notebook/N5-3_无穷远的面积.ipynb",
+  "resources": [
+    {
+      "id": "F5-3a",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3a.png",
+      "storage": "remote",
+      "cell_id": "part1-story",
+      "required": true,
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/本轮核验报告.json；制作材料/本轮前端核验.json；制作材料/本轮编辑核对.md",
+      "purpose": "解释本部分对象或条件；不以图片或交互替代正文证明",
+      "local_path": "../图示/F5-3a.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3a.png",
+      "publication_evidence": "制作材料/GitHub同步核验.json"
+    },
+    {
+      "id": "F5-3d_斜宽",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3d_%E6%96%9C%E5%AE%BD.png",
+      "storage": "remote",
+      "cell_id": "part1-teaching",
+      "required": true,
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/本轮核验报告.json；制作材料/本轮前端核验.json；制作材料/本轮编辑核对.md",
+      "purpose": "解释本部分对象或条件；不以图片或交互替代正文证明",
+      "local_path": "../图示/F5-3d_斜宽.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3d_%E6%96%9C%E5%AE%BD.png",
+      "publication_evidence": "制作材料/GitHub同步核验.json"
+    },
+    {
+      "id": "V5-3",
+      "type": "video",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-3/%E8%A7%86%E9%A2%91/V5-3.mp4",
+      "storage": "remote",
+      "cell_id": "part1-teaching",
+      "required": true,
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/本轮核验报告.json；制作材料/本轮前端核验.json；制作材料/本轮编辑核对.md",
+      "purpose": "解释本部分对象或条件；不以图片或交互替代正文证明",
+      "local_path": "../视频/V5-3.mp4",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-3/%E8%A7%86%E9%A2%91/V5-3.mp4",
+      "publication_evidence": "制作材料/GitHub同步核验.json"
+    },
+    {
+      "id": "F5-3e_截断",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3e_%E6%88%AA%E6%96%AD.png",
+      "storage": "remote",
+      "cell_id": "part2-story",
+      "required": true,
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/本轮核验报告.json；制作材料/本轮前端核验.json；制作材料/本轮编辑核对.md",
+      "purpose": "解释本部分对象或条件；不以图片或交互替代正文证明",
+      "local_path": "../图示/F5-3e_截断.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3e_%E6%88%AA%E6%96%AD.png",
+      "publication_evidence": "制作材料/GitHub同步核验.json"
+    },
+    {
+      "id": "I5-3a",
+      "type": "interactive",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-3/%E4%BA%A4%E4%BA%92/I5-3a.html",
+      "storage": "remote",
+      "cell_id": "part2-operation",
+      "required": true,
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/本轮核验报告.json；制作材料/本轮前端核验.json；制作材料/本轮编辑核对.md",
+      "purpose": "解释本部分对象或条件；不以图片或交互替代正文证明",
+      "role": "entry_model",
+      "local_path": "../交互/I5-3a.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-3/%E4%BA%A4%E4%BA%92/I5-3a.html",
+      "publication_evidence": "制作材料/GitHub同步核验.json"
+    },
+    {
+      "id": "F5-3f_双端",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3f_%E5%8F%8C%E7%AB%AF.png",
+      "storage": "remote",
+      "cell_id": "part2-teaching",
+      "required": true,
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/本轮核验报告.json；制作材料/本轮前端核验.json；制作材料/本轮编辑核对.md",
+      "purpose": "解释本部分对象或条件；不以图片或交互替代正文证明",
+      "local_path": "../图示/F5-3f_双端.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3f_%E5%8F%8C%E7%AB%AF.png",
+      "publication_evidence": "制作材料/GitHub同步核验.json"
+    },
+    {
+      "id": "F5-3g_瑕点",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3g_%E7%91%95%E7%82%B9.png",
+      "storage": "remote",
+      "cell_id": "part3-story",
+      "required": true,
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/本轮核验报告.json；制作材料/本轮前端核验.json；制作材料/本轮编辑核对.md",
+      "purpose": "解释本部分对象或条件；不以图片或交互替代正文证明",
+      "local_path": "../图示/F5-3g_瑕点.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3g_%E7%91%95%E7%82%B9.png",
+      "publication_evidence": "制作材料/GitHub同步核验.json"
+    },
+    {
+      "id": "I5-3b",
+      "type": "interactive",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-3/%E4%BA%A4%E4%BA%92/I5-3b.html",
+      "storage": "remote",
+      "cell_id": "part3-operation",
+      "required": true,
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/本轮核验报告.json；制作材料/本轮前端核验.json；制作材料/本轮编辑核对.md",
+      "purpose": "解释本部分对象或条件；不以图片或交互替代正文证明",
+      "role": "deep_model",
+      "local_path": "../交互/I5-3b.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-3/%E4%BA%A4%E4%BA%92/I5-3b.html",
+      "publication_evidence": "制作材料/GitHub同步核验.json"
+    },
+    {
+      "id": "F5-3h_内瑕点",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3h_%E5%86%85%E7%91%95%E7%82%B9.png",
+      "storage": "remote",
+      "cell_id": "part3-teaching",
+      "required": true,
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/本轮核验报告.json；制作材料/本轮前端核验.json；制作材料/本轮编辑核对.md",
+      "purpose": "解释本部分对象或条件；不以图片或交互替代正文证明",
+      "local_path": "../图示/F5-3h_内瑕点.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3h_%E5%86%85%E7%91%95%E7%82%B9.png",
+      "publication_evidence": "制作材料/GitHub同步核验.json"
+    },
+    {
+      "id": "F5-3i_比较",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3i_%E6%AF%94%E8%BE%83.png",
+      "storage": "remote",
+      "cell_id": "part4-story",
+      "required": true,
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/本轮核验报告.json；制作材料/本轮前端核验.json；制作材料/本轮编辑核对.md",
+      "purpose": "解释本部分对象或条件；不以图片或交互替代正文证明",
+      "local_path": "../图示/F5-3i_比较.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3i_%E6%AF%94%E8%BE%83.png",
+      "publication_evidence": "制作材料/GitHub同步核验.json"
+    },
+    {
+      "id": "I5-3c",
+      "type": "interactive",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-3/%E4%BA%A4%E4%BA%92/I5-3c.html",
+      "storage": "remote",
+      "cell_id": "part4-operation",
+      "required": true,
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/本轮核验报告.json；制作材料/本轮前端核验.json；制作材料/本轮编辑核对.md",
+      "purpose": "解释本部分对象或条件；不以图片或交互替代正文证明",
+      "role": "deep_model",
+      "local_path": "../交互/I5-3c.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-3/%E4%BA%A4%E4%BA%92/I5-3c.html",
+      "publication_evidence": "制作材料/GitHub同步核验.json"
+    },
+    {
+      "id": "F5-3j_伽马",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3j_%E4%BC%BD%E9%A9%AC.png",
+      "storage": "remote",
+      "cell_id": "part5-story",
+      "required": true,
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/本轮核验报告.json；制作材料/本轮前端核验.json；制作材料/本轮编辑核对.md",
+      "purpose": "解释本部分对象或条件；不以图片或交互替代正文证明",
+      "local_path": "../图示/F5-3j_伽马.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3j_%E4%BC%BD%E9%A9%AC.png",
+      "publication_evidence": "制作材料/GitHub同步核验.json"
+    },
+    {
+      "id": "F5-3b_谱系",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3b_%E8%B0%B1%E7%B3%BB.png",
+      "storage": "remote",
+      "cell_id": "part5-teaching",
+      "required": true,
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/本轮核验报告.json；制作材料/本轮前端核验.json；制作材料/本轮编辑核对.md",
+      "purpose": "解释本部分对象或条件；不以图片或交互替代正文证明",
+      "role": "genealogy",
+      "local_path": "../图示/F5-3b_谱系.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3b_%E8%B0%B1%E7%B3%BB.png",
+      "publication_evidence": "制作材料/GitHub同步核验.json"
+    },
+    {
+      "id": "F5-3k_认证",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3k_%E8%AE%A4%E8%AF%81.png",
+      "storage": "remote",
+      "cell_id": "frontier-p1",
+      "required": true,
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/本轮核验报告.json；制作材料/本轮前端核验.json；制作材料/本轮编辑核对.md",
+      "purpose": "解释本部分对象或条件；不以图片或交互替代正文证明",
+      "local_path": "../图示/F5-3k_认证.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3k_%E8%AE%A4%E8%AF%81.png",
+      "publication_evidence": "制作材料/GitHub同步核验.json"
+    },
+    {
+      "id": "F5-3l_换元",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3l_%E6%8D%A2%E5%85%83.png",
+      "storage": "remote",
+      "cell_id": "frontier-p2",
+      "required": true,
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/本轮核验报告.json；制作材料/本轮前端核验.json；制作材料/本轮编辑核对.md",
+      "purpose": "解释本部分对象或条件；不以图片或交互替代正文证明",
+      "local_path": "../图示/F5-3l_换元.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3l_%E6%8D%A2%E5%85%83.png",
+      "publication_evidence": "制作材料/GitHub同步核验.json"
+    },
+    {
+      "id": "F5-3m_两端",
+      "type": "image",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3m_%E4%B8%A4%E7%AB%AF.png",
+      "storage": "remote",
+      "cell_id": "frontier-p3",
+      "required": true,
+      "status": "verified",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/本轮核验报告.json；制作材料/本轮前端核验.json；制作材料/本轮编辑核对.md",
+      "purpose": "解释本部分对象或条件；不以图片或交互替代正文证明",
+      "local_path": "../图示/F5-3m_两端.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3/%E5%9B%BE%E7%A4%BA/F5-3m_%E4%B8%A4%E7%AB%AF.png",
+      "publication_evidence": "制作材料/GitHub同步核验.json"
+    }
+  ],
+  "requirements": {
+    "video_count": 1
+  },
+  "user_overrides": {
+    "body_experiments": 5,
+    "reason": "2026-12-07用户要求每部分只留1个关键代码实验，原稿5条主线组织为5部分"
+  },
+  "components": {
+    "opening": [
+      "opening",
+      "part1-story"
+    ],
+    "story": [
+      "part1-story",
+      "part2-story",
+      "part3-story",
+      "part4-story",
+      "part5-story"
+    ],
+    "thought_experiment": [
+      "part1-thought",
+      "part2-thought",
+      "part3-thought",
+      "part4-thought",
+      "part5-thought"
+    ],
+    "prediction": [
+      "part2-operation",
+      "part3-operation",
+      "part4-operation"
+    ],
+    "core_calculation": [
+      "part4-operation"
+    ],
+    "loophole": [
+      "part3-teaching",
+      "part4-teaching"
+    ],
+    "modern_comparison": [
+      "part2-teaching",
+      "part3-teaching",
+      "part4-teaching"
+    ],
+    "explanation": [
+      "part5-teaching"
+    ],
+    "completion": [
+      "completion",
+      "summary"
+    ],
+    "frontier_cards": [
+      "frontier-p1",
+      "frontier-p2",
+      "frontier-p3"
+    ]
+  },
+  "learning_design": {
+    "experiments": [
+      {
+        "id": "X01",
+        "task_cells": [
+          "part1-operation"
+        ],
+        "code_cells": [
+          "part1-code"
+        ]
+      },
+      {
+        "id": "X02",
+        "task_cells": [
+          "part2-operation"
+        ],
+        "code_cells": [
+          "part2-code"
+        ]
+      },
+      {
+        "id": "X03",
+        "task_cells": [
+          "part3-operation"
+        ],
+        "code_cells": [
+          "part3-code"
+        ]
+      },
+      {
+        "id": "X04",
+        "task_cells": [
+          "part4-operation"
+        ],
+        "code_cells": [
+          "part4-code"
+        ]
+      },
+      {
+        "id": "X05",
+        "task_cells": [
+          "part5-operation"
+        ],
+        "code_cells": [
+          "part5-code"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "id": "S1",
+        "cell_ids": [
+          "part1-story",
+          "part1-thought",
+          "part1-operation",
+          "part1-teaching"
+        ],
+        "experiment_ids": [
+          "X01"
+        ]
+      },
+      {
+        "id": "S2",
+        "cell_ids": [
+          "part2-story",
+          "part2-thought",
+          "part2-operation",
+          "part2-teaching"
+        ],
+        "experiment_ids": [
+          "X02"
+        ]
+      },
+      {
+        "id": "S3",
+        "cell_ids": [
+          "part3-story",
+          "part3-thought",
+          "part3-operation",
+          "part3-teaching"
+        ],
+        "experiment_ids": [
+          "X03"
+        ]
+      },
+      {
+        "id": "S4",
+        "cell_ids": [
+          "part4-story",
+          "part4-thought",
+          "part4-operation",
+          "part4-teaching"
+        ],
+        "experiment_ids": [
+          "X04"
+        ]
+      },
+      {
+        "id": "S5",
+        "cell_ids": [
+          "part5-story",
+          "part5-thought",
+          "part5-operation",
+          "part5-teaching"
+        ],
+        "experiment_ids": [
+          "X05"
+        ]
+      }
+    ]
+  }
+}

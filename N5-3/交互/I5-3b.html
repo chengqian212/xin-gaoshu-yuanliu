@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="prediction.css"><title>原点截断</title>
+<main><h1>原点截断</h1><h3>预测题 <code>5-3-Y3</code>　再靠近原点一步</h3><p>本次把ε缩小10倍，新增面积与上一次相比会怎样？</p><div class="layout"><section><label>指数 q<input id="p" type="range" min="0.25" max="1.5" step="0.25" value="0.5"><output id="pv">0.5</output></label><label>ε=10⁻ᵏ，k<input id="k" type="range" min="2" max="8" step="1" value="3"><output id="kv">3</output></label>
+<label>先选预测<select id="guess"><option value="">尚未选择</option><option value="larger">更大</option><option value="same">相同</option><option value="smaller">更小</option></select></label>
+<button id="reveal">揭晓并比较</button><button id="reset">重置</button><p id="feedback" aria-live="polite">先作预测，再揭晓结果。</p></section>
+<section><canvas id="plot" width="720" height="340" hidden aria-label="截断区域与曲线"></canvas><div id="results" hidden></div></section></div>
+<details><summary>预测题解析</summary><p>比较相同倍数缩小截断距离时的新增面积，曲线高度与宽度共同决定结果。</p><p>回到Notebook阅读原函数、极限或比较不等式。几次计算无法替代对全部位置的证明。</p></details>
+<footer><h2>必须观察的关系</h2><p>比较相同倍数缩小截断距离时的新增面积，曲线高度与宽度共同决定结果。</p><p><code>5-3-Y3</code>　先记录预测，再比较数值与图形；改变参数后须重新预测。</p></footer></main>
+<script>const mode='b';</script><script src="prediction.js"></script></html>

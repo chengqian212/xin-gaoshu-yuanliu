@@ -109,3 +109,10 @@
 - [候选导数交互](https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-2/%E4%BA%A4%E4%BA%92/I4-2-derivative.html)
 - [多项式残差交互](https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-2/%E4%BA%A4%E4%BA%92/I4-2-polynomial.html)
 - [30 秒视频](https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-2/%E8%A7%86%E9%A2%91/V4-2a.mp4)
+
+## N5-3 · 无穷远的面积
+
+- [在线阅读](https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-3/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
+- [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N5-3/notebook/N5-3_%E6%97%A0%E7%A9%B7%E8%BF%9C%E7%9A%84%E9%9D%A2%E7%A7%AF.ipynb)
+- [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N5-3/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
+- [完整资源包](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-3_%E6%97%A0%E7%A9%B7%E8%BF%9C%E7%9A%84%E9%9D%A2%E7%A7%AF_%E5%AE%8C%E6%95%B4%E8%B5%84%E6%BA%90%E5%8C%85.zip)

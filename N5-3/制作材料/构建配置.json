@@ -1,0 +1,188 @@
+{
+  "mode": "sources",
+  "notebook": "notebook/N5-3_无穷远的面积.ipynb",
+  "metadata": {
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3",
+      "language": "python"
+    },
+    "language_info": {
+      "name": "python",
+      "version": "3.12"
+    },
+    "revision": "2026-12-07-r4-github"
+  },
+  "cells": [
+    {
+      "id": "opening",
+      "cell_type": "markdown",
+      "path": "源稿/00-opening.md"
+    },
+    {
+      "id": "setup",
+      "cell_type": "code",
+      "path": "源稿/00-setup.py"
+    },
+    {
+      "id": "part1-story",
+      "cell_type": "markdown",
+      "path": "源稿/01-story.md"
+    },
+    {
+      "id": "part1-thought",
+      "cell_type": "markdown",
+      "path": "源稿/01-thought.md"
+    },
+    {
+      "id": "part1-operation",
+      "cell_type": "markdown",
+      "path": "源稿/01-operation.md"
+    },
+    {
+      "id": "part1-code",
+      "cell_type": "code",
+      "path": "源稿/01-code.py"
+    },
+    {
+      "id": "part1-teaching",
+      "cell_type": "markdown",
+      "path": "源稿/01-teaching.md"
+    },
+    {
+      "id": "part2-story",
+      "cell_type": "markdown",
+      "path": "源稿/02-story.md"
+    },
+    {
+      "id": "part2-thought",
+      "cell_type": "markdown",
+      "path": "源稿/02-thought.md"
+    },
+    {
+      "id": "part2-operation",
+      "cell_type": "markdown",
+      "path": "源稿/02-operation.md"
+    },
+    {
+      "id": "part2-code",
+      "cell_type": "code",
+      "path": "源稿/02-code.py"
+    },
+    {
+      "id": "part2-teaching",
+      "cell_type": "markdown",
+      "path": "源稿/02-teaching.md"
+    },
+    {
+      "id": "part3-story",
+      "cell_type": "markdown",
+      "path": "源稿/03-story.md"
+    },
+    {
+      "id": "part3-thought",
+      "cell_type": "markdown",
+      "path": "源稿/03-thought.md"
+    },
+    {
+      "id": "part3-operation",
+      "cell_type": "markdown",
+      "path": "源稿/03-operation.md"
+    },
+    {
+      "id": "part3-code",
+      "cell_type": "code",
+      "path": "源稿/03-code.py"
+    },
+    {
+      "id": "part3-teaching",
+      "cell_type": "markdown",
+      "path": "源稿/03-teaching.md"
+    },
+    {
+      "id": "part4-story",
+      "cell_type": "markdown",
+      "path": "源稿/04-story.md"
+    },
+    {
+      "id": "part4-thought",
+      "cell_type": "markdown",
+      "path": "源稿/04-thought.md"
+    },
+    {
+      "id": "part4-operation",
+      "cell_type": "markdown",
+      "path": "源稿/04-operation.md"
+    },
+    {
+      "id": "part4-code",
+      "cell_type": "code",
+      "path": "源稿/04-code.py"
+    },
+    {
+      "id": "part4-teaching",
+      "cell_type": "markdown",
+      "path": "源稿/04-teaching.md"
+    },
+    {
+      "id": "part5-story",
+      "cell_type": "markdown",
+      "path": "源稿/05-story.md"
+    },
+    {
+      "id": "part5-thought",
+      "cell_type": "markdown",
+      "path": "源稿/05-thought.md"
+    },
+    {
+      "id": "part5-operation",
+      "cell_type": "markdown",
+      "path": "源稿/05-operation.md"
+    },
+    {
+      "id": "part5-code",
+      "cell_type": "code",
+      "path": "源稿/05-code.py"
+    },
+    {
+      "id": "part5-teaching",
+      "cell_type": "markdown",
+      "path": "源稿/05-teaching.md"
+    },
+    {
+      "id": "completion",
+      "cell_type": "markdown",
+      "path": "源稿/06-completion.md"
+    },
+    {
+      "id": "summary",
+      "cell_type": "code",
+      "path": "源稿/06-summary.py"
+    },
+    {
+      "id": "frontier",
+      "cell_type": "markdown",
+      "path": "源稿/07-frontier.md"
+    },
+    {
+      "id": "frontier-p1",
+      "cell_type": "markdown",
+      "path": "源稿/08-P1.md"
+    },
+    {
+      "id": "frontier-p2",
+      "cell_type": "markdown",
+      "path": "源稿/09-P2.md"
+    },
+    {
+      "id": "frontier-p3",
+      "cell_type": "markdown",
+      "path": "源稿/10-P3.md"
+    },
+    {
+      "id": "refs",
+      "cell_type": "markdown",
+      "path": "源稿/11-refs.md"
+    }
+  ]
+}

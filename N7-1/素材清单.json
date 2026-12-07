@@ -229,12 +229,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-opening.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-opening.png"
     },
@@ -249,12 +249,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-history.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-history.png"
     },
@@ -269,12 +269,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-approx.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-approx.png"
     },
@@ -290,12 +290,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-force.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-force.png"
     },
@@ -310,12 +310,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-chord.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-chord.png"
     },
@@ -330,12 +330,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-integrate.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-integrate.png"
     },
@@ -350,12 +350,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-residual.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-residual.png"
     },
@@ -370,12 +370,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-zero.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-zero.png"
     },
@@ -392,12 +392,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-conditions.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-conditions.png"
     },
@@ -412,12 +412,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-release.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-release.png"
     },
@@ -433,12 +433,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-ratio.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-ratio.png"
     },
@@ -453,12 +453,12 @@
       ],
       "required": true,
       "role": "genealogy",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-genealogy.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-genealogy.png"
     },
@@ -474,12 +474,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-p1a.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p1a.png"
     },
@@ -494,12 +494,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-p1b.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p1b.png"
     },
@@ -514,12 +514,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-p1c.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p1c.png"
     },
@@ -535,12 +535,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-p2a.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p2a.png"
     },
@@ -555,12 +555,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-p2b.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p2b.png"
     },
@@ -575,12 +575,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-p2c.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p2c.png"
     },
@@ -596,12 +596,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-p3a.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p3a.png"
     },
@@ -616,12 +616,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-p3b.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p3b.png"
     },
@@ -636,12 +636,12 @@
       ],
       "required": true,
       "role": "question_image",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../图示/F7-1-p3c.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p3c.png"
     },
@@ -653,12 +653,12 @@
       "cell_id": "force-html",
       "required": true,
       "role": "entry_model",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../交互/H7-1a.html",
       "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-1/%E4%BA%A4%E4%BA%92/H7-1a.html"
     },
@@ -670,12 +670,12 @@
       "cell_id": "conditions-html",
       "required": true,
       "role": "deep_model",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../交互/H7-1b.html",
       "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-1/%E4%BA%A4%E4%BA%92/H7-1b.html"
     },
@@ -687,12 +687,12 @@
       "cell_id": "equation",
       "required": true,
       "role": "visualization",
-      "status": "produced",
+      "status": "verified",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
       "local_path": "../视频/V7-1a.mp4",
       "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-1/%E8%A7%86%E9%A2%91/V7-1a.mp4"
     }

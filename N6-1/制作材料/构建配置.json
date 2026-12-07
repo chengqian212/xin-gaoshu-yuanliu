@@ -1,0 +1,176 @@
+{
+  "mode": "source-files",
+  "notebook": "notebook\\N6-1_旋轮线：几何的海伦.ipynb",
+  "builder": "制作材料/组装.py",
+  "cells": [
+    {
+      "id": "opening",
+      "type": "markdown",
+      "source": "源稿/正文主线.md",
+      "marker": "opening"
+    },
+    {
+      "id": "prepare",
+      "type": "code",
+      "source": "源稿/prepare.py"
+    },
+    {
+      "id": "weighing",
+      "type": "markdown",
+      "source": "源稿/正文主线.md",
+      "marker": "weighing"
+    },
+    {
+      "id": "e01",
+      "type": "code",
+      "source": "源稿/e01.py"
+    },
+    {
+      "id": "weighing-explain",
+      "type": "markdown",
+      "source": "源稿/正文主线.md",
+      "marker": "weighing-explain"
+    },
+    {
+      "id": "coordinates",
+      "type": "markdown",
+      "source": "源稿/正文主线.md",
+      "marker": "coordinates"
+    },
+    {
+      "id": "e02",
+      "type": "code",
+      "source": "源稿/e02.py"
+    },
+    {
+      "id": "coordinates-explain",
+      "type": "markdown",
+      "source": "源稿/正文主线.md",
+      "marker": "coordinates-explain"
+    },
+    {
+      "id": "area",
+      "type": "markdown",
+      "source": "源稿/正文主线.md",
+      "marker": "area"
+    },
+    {
+      "id": "e04",
+      "type": "code",
+      "source": "源稿/e04.py"
+    },
+    {
+      "id": "area-explain",
+      "type": "markdown",
+      "source": "源稿/正文主线.md",
+      "marker": "area-explain"
+    },
+    {
+      "id": "length",
+      "type": "markdown",
+      "source": "源稿/正文主线.md",
+      "marker": "length"
+    },
+    {
+      "id": "e06",
+      "type": "code",
+      "source": "源稿/e06.py"
+    },
+    {
+      "id": "length-explain",
+      "type": "markdown",
+      "source": "源稿/正文主线.md",
+      "marker": "length-explain"
+    },
+    {
+      "id": "solid",
+      "type": "markdown",
+      "source": "源稿/正文主线.md",
+      "marker": "solid"
+    },
+    {
+      "id": "solid_calc",
+      "type": "code",
+      "source": "源稿/solid_calc.py"
+    },
+    {
+      "id": "solid-explain",
+      "type": "markdown",
+      "source": "源稿/正文主线.md",
+      "marker": "solid-explain"
+    },
+    {
+      "id": "tautochrone",
+      "type": "markdown",
+      "source": "源稿/正文主线.md",
+      "marker": "tautochrone"
+    },
+    {
+      "id": "e11",
+      "type": "code",
+      "source": "源稿/e11.py"
+    },
+    {
+      "id": "tautochrone-explain",
+      "type": "markdown",
+      "source": "源稿/正文主线.md",
+      "marker": "tautochrone-explain"
+    },
+    {
+      "id": "return",
+      "type": "markdown",
+      "source": "源稿/正文主线.md",
+      "marker": "return"
+    },
+    {
+      "id": "completion",
+      "type": "code",
+      "source": "源稿/completion.py"
+    },
+    {
+      "id": "frontier",
+      "type": "markdown",
+      "source": "源稿/前沿.md",
+      "marker": "frontier"
+    },
+    {
+      "id": "frontier-p1",
+      "type": "markdown",
+      "source": "源稿/前沿.md",
+      "marker": "frontier-p1"
+    },
+    {
+      "id": "p1",
+      "type": "code",
+      "source": "源稿/p1.py"
+    },
+    {
+      "id": "frontier-p2",
+      "type": "markdown",
+      "source": "源稿/前沿.md",
+      "marker": "frontier-p2"
+    },
+    {
+      "id": "p2",
+      "type": "code",
+      "source": "源稿/p2.py"
+    },
+    {
+      "id": "frontier-p3",
+      "type": "markdown",
+      "source": "源稿/前沿.md",
+      "marker": "frontier-p3"
+    },
+    {
+      "id": "p3",
+      "type": "code",
+      "source": "源稿/p3.py"
+    },
+    {
+      "id": "references",
+      "type": "markdown",
+      "source": "源稿/前沿.md",
+      "marker": "references"
+    }
+  ]
+}

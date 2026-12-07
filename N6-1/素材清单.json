@@ -1,0 +1,438 @@
+{
+  "unit": "N6-1",
+  "notebook": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N6-1/notebook/N6-1_%E6%97%8B%E8%BD%AE%E7%BA%BF%EF%BC%9A%E5%87%A0%E4%BD%95%E7%9A%84%E6%B5%B7%E4%BC%A6.ipynb",
+  "requirements": {
+    "body_experiments": 6,
+    "html_count": 3,
+    "video_count": 1,
+    "exception": "用户第二轮明确每部分仅1个代码实验，覆盖原版6部分；覆盖项目9至11项配额"
+  },
+  "components": {
+    "opening": [
+      "opening"
+    ],
+    "story": [
+      "weighing",
+      "coordinates",
+      "area",
+      "length",
+      "solid",
+      "tautochrone"
+    ],
+    "thought_experiment": [
+      "weighing",
+      "coordinates",
+      "area",
+      "length",
+      "solid",
+      "tautochrone"
+    ],
+    "prediction": [
+      "coordinates",
+      "solid",
+      "tautochrone"
+    ],
+    "core_calculation": [
+      "area",
+      "e04",
+      "length",
+      "e06"
+    ],
+    "loophole": [
+      "area-explain",
+      "solid-explain"
+    ],
+    "modern_comparison": [
+      "length-explain",
+      "tautochrone-explain"
+    ],
+    "explanation": [
+      "weighing-explain",
+      "coordinates-explain",
+      "area-explain",
+      "length-explain",
+      "solid-explain",
+      "tautochrone-explain",
+      "return"
+    ],
+    "completion": [
+      "return",
+      "completion"
+    ],
+    "frontier_cards": [
+      "frontier-p1",
+      "frontier-p2",
+      "frontier-p3"
+    ]
+  },
+  "learning_design": {
+    "experiments": [
+      {
+        "id": "E01",
+        "task_cells": [
+          "weighing"
+        ],
+        "code_cells": [
+          "e01"
+        ]
+      },
+      {
+        "id": "E02",
+        "task_cells": [
+          "coordinates"
+        ],
+        "code_cells": [
+          "e02"
+        ]
+      },
+      {
+        "id": "E04",
+        "task_cells": [
+          "area"
+        ],
+        "code_cells": [
+          "e04"
+        ]
+      },
+      {
+        "id": "E06",
+        "task_cells": [
+          "length"
+        ],
+        "code_cells": [
+          "e06"
+        ]
+      },
+      {
+        "id": "SOLID_CALC",
+        "task_cells": [
+          "solid"
+        ],
+        "code_cells": [
+          "solid_calc"
+        ]
+      },
+      {
+        "id": "E11",
+        "task_cells": [
+          "tautochrone"
+        ],
+        "code_cells": [
+          "e11"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "id": "weighing",
+        "cell_ids": [
+          "weighing",
+          "weighing-explain"
+        ],
+        "experiment_ids": [
+          "E01"
+        ]
+      },
+      {
+        "id": "coordinates",
+        "cell_ids": [
+          "coordinates",
+          "coordinates-explain"
+        ],
+        "experiment_ids": [
+          "E02"
+        ]
+      },
+      {
+        "id": "area",
+        "cell_ids": [
+          "area",
+          "area-explain"
+        ],
+        "experiment_ids": [
+          "E04"
+        ]
+      },
+      {
+        "id": "length",
+        "cell_ids": [
+          "length",
+          "length-explain"
+        ],
+        "experiment_ids": [
+          "E06"
+        ]
+      },
+      {
+        "id": "solid",
+        "cell_ids": [
+          "solid",
+          "solid-explain"
+        ],
+        "experiment_ids": [
+          "SOLID_CALC"
+        ]
+      },
+      {
+        "id": "tautochrone",
+        "cell_ids": [
+          "tautochrone",
+          "tautochrone-explain"
+        ],
+        "experiment_ids": [
+          "E11"
+        ]
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "F01",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/F01.png",
+      "cell_ids": [
+        "weighing"
+      ],
+      "status": "verified",
+      "origin": "programmatic",
+      "role": "opening_figure",
+      "evidence": "制作材料/图示总览.png",
+      "local_path": "../图示/F01.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/F01.png"
+    },
+    {
+      "id": "F02",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/F02.png",
+      "cell_ids": [
+        "opening",
+        "coordinates"
+      ],
+      "status": "verified",
+      "origin": "programmatic",
+      "role": "opening_figure",
+      "evidence": "制作材料/图示总览.png",
+      "local_path": "../图示/F02.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/F02.png"
+    },
+    {
+      "id": "F04",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/F04.png",
+      "cell_ids": [
+        "area"
+      ],
+      "status": "verified",
+      "origin": "programmatic",
+      "role": "opening_figure",
+      "evidence": "制作材料/图示总览.png",
+      "local_path": "../图示/F04.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/F04.png"
+    },
+    {
+      "id": "F06",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/F06.png",
+      "cell_ids": [
+        "length"
+      ],
+      "status": "verified",
+      "origin": "programmatic",
+      "role": "opening_figure",
+      "evidence": "制作材料/图示总览.png",
+      "local_path": "../图示/F06.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/F06.png"
+    },
+    {
+      "id": "F08",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/F08.png",
+      "cell_ids": [
+        "solid"
+      ],
+      "status": "verified",
+      "origin": "programmatic",
+      "role": "opening_figure",
+      "evidence": "制作材料/图示总览.png",
+      "local_path": "../图示/F08.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/F08.png"
+    },
+    {
+      "id": "F09",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/F09.png",
+      "cell_ids": [
+        "solid",
+        "solid-explain"
+      ],
+      "status": "verified",
+      "origin": "programmatic",
+      "role": "opening_figure",
+      "evidence": "制作材料/图示总览.png",
+      "local_path": "../图示/F09.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/F09.png"
+    },
+    {
+      "id": "F10",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/F10.png",
+      "cell_ids": [
+        "tautochrone",
+        "tautochrone-explain"
+      ],
+      "status": "verified",
+      "origin": "programmatic",
+      "role": "opening_figure",
+      "evidence": "制作材料/图示总览.png",
+      "local_path": "../图示/F10.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/F10.png"
+    },
+    {
+      "id": "F11",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/F11.png",
+      "cell_ids": [
+        "tautochrone"
+      ],
+      "status": "verified",
+      "origin": "programmatic",
+      "role": "opening_figure",
+      "evidence": "制作材料/图示总览.png",
+      "local_path": "../图示/F11.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/F11.png"
+    },
+    {
+      "id": "F12",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/F12.png",
+      "cell_ids": [
+        "return"
+      ],
+      "status": "verified",
+      "origin": "programmatic",
+      "role": "genealogy",
+      "evidence": "制作材料/图示总览.png",
+      "local_path": "../图示/F12.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/F12.png"
+    },
+    {
+      "id": "FP1",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/FP1.png",
+      "cell_ids": [
+        "frontier-p1"
+      ],
+      "status": "verified",
+      "origin": "programmatic",
+      "role": "opening_figure",
+      "evidence": "制作材料/图示总览.png",
+      "local_path": "../图示/FP1.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/FP1.png"
+    },
+    {
+      "id": "FP2",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/FP2.png",
+      "cell_ids": [
+        "frontier-p2"
+      ],
+      "status": "verified",
+      "origin": "programmatic",
+      "role": "opening_figure",
+      "evidence": "制作材料/图示总览.png",
+      "local_path": "../图示/FP2.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/FP2.png"
+    },
+    {
+      "id": "FP3",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/FP3.png",
+      "cell_ids": [
+        "frontier-p3"
+      ],
+      "status": "verified",
+      "origin": "programmatic",
+      "role": "opening_figure",
+      "evidence": "制作材料/图示总览.png",
+      "local_path": "../图示/FP3.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N6-1/%E5%9B%BE%E7%A4%BA/FP3.png"
+    },
+    {
+      "id": "I6-1a",
+      "type": "interactive",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N6-1/%E4%BA%A4%E4%BA%92/I6-1a.html",
+      "cell_ids": [
+        "coordinates"
+      ],
+      "role": "entry_model",
+      "status": "verified",
+      "evidence": "制作材料/HTML验收.json",
+      "local_path": "../交互/I6-1a.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N6-1/%E4%BA%A4%E4%BA%92/I6-1a.html"
+    },
+    {
+      "id": "I6-1c",
+      "type": "interactive",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N6-1/%E4%BA%A4%E4%BA%92/I6-1c.html",
+      "cell_ids": [
+        "solid"
+      ],
+      "role": "deep_model",
+      "status": "verified",
+      "evidence": "制作材料/HTML验收.json",
+      "local_path": "../交互/I6-1c.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N6-1/%E4%BA%A4%E4%BA%92/I6-1c.html"
+    },
+    {
+      "id": "I6-1d",
+      "type": "interactive",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N6-1/%E4%BA%A4%E4%BA%92/I6-1d.html",
+      "cell_ids": [
+        "tautochrone"
+      ],
+      "role": "deep_model",
+      "status": "verified",
+      "evidence": "制作材料/HTML验收.json",
+      "local_path": "../交互/I6-1d.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N6-1/%E4%BA%A4%E4%BA%92/I6-1d.html"
+    },
+    {
+      "id": "V6-1",
+      "type": "video",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N6-1/%E8%A7%86%E9%A2%91/V6-1.mp4",
+      "cell_ids": [
+        "length-explain"
+      ],
+      "status": "verified",
+      "evidence": "制作材料/视频中帧.png；33秒",
+      "local_path": "../视频/V6-1.mp4",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N6-1/%E8%A7%86%E9%A2%91/V6-1.mp4"
+    }
+  ],
+  "publication": {
+    "repository": "https://github.com/chengqian212/xin-gaoshu-yuanliu",
+    "branch": "main",
+    "unit_path": "N6-1",
+    "pages_base": "https://chengqian212.github.io/xin-gaoshu-yuanliu/",
+    "raw_base": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/",
+    "notebook_filename": "N6-1_旋轮线：几何的海伦.ipynb",
+    "resource_mode": "github",
+    "public_package": "教材、素材与可重建源码；内部截图、临时目录及历史审核证据保留本地"
+  }
+}

@@ -1,0 +1,6 @@
+nbformat>=5
+nbclient>=0.10
+nbconvert>=7
+scipy>=1.12
+Pillow>=10
+manim==0.22.0

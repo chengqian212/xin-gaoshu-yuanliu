@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "version": "N5-1-20261207-r5",
+  "clean_kernel": true,
+  "code_cells": 11,
+  "code_hashes": {
+    "setup": "2b943dbe8085047daac4903669fa00e85d382dd387842a58a4680dcab6511739",
+    "exp03": "fc83c105b90938d8a6ac168406b48195acd4858a7e570c94ba03b2589262d5d0",
+    "exp04": "a5ee389040fd12a81a2f7bcf5ec64ee3f8f37caf0291a3fae2400f03ac0f10d5",
+    "exp05": "e0cafb2f18e7353dc7f31669134dbf827bbf2c2edf95f8622d5bc35cf6242c14",
+    "exp06": "6cd635d6d0498c1d55503213997e1127f2cf0cf48b8a35edd0ae5400694f6542",
+    "exp07": "d2a31d6d66a75b8f9d96711c16639cb368067086b1debc98bb7da48f66d6c85f",
+    "exp10": "0db5de9649d5d2cbc7959be5f21584f31e272a38120dd243a5f6199600a5beb2",
+    "exp11": "63eced8dbc5265bfe9fd52203802e6965dfbe8dea53f03ace1aea43b8d0371fa",
+    "exp13": "efe700d01c5da66ee2a0e9564eb8ec2338f13bd8c03fac0e4d54cfdaefa4a0d4",
+    "completion": "e71f3147406e61d9d578bdf63acab192c1f1d0a1d19437f0acec6396c5d18167",
+    "frontier-code": "0c5088b1ee73fab138b2b3ece80b9f979269006babd5188587aa94cce56b6de1"
+  },
+  "assembly_equal": true,
+  "errors": [],
+  "executed_from": "预验包解压后的独立目录，不读取旧稿或项目外源稿",
+  "outputs_saved": "独立解压运行/N5-1_面积是什么/notebook/N5-1_面积是什么.ipynb",
+  "final_prose_note": "独立运行后仅补充黎曼研究三角级数的问题背景一句；最终11格代码SHA256全部与独立运行版一致，未改变计算逻辑。"
+}

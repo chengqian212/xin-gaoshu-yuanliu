@@ -1,0 +1,39 @@
+{
+  "version": "N5-1-20261207-r7-github",
+  "status": "passed",
+  "repository": "https://github.com/chengqian212/xin-gaoshu-yuanliu",
+  "branch": "main",
+  "unit_path": "N5-1",
+  "asset_commit": "5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7",
+  "lesson_commit": "784e59e3485fe7a09384d612726fd3634b1cc7ce",
+  "remote_file_identity_check": 71,
+  "public_download_byte_checks": 25,
+  "remote_interactive_pages": 3,
+  "reader": {
+    "allLoaded": true,
+    "details": 27,
+    "images": 25,
+    "math": 170,
+    "overflow": false,
+    "title": "Notebook"
+  },
+  "video": {
+    "currentTime": 16.7424,
+    "duration": 40,
+    "height": 720,
+    "paused": false,
+    "readyState": 4,
+    "width": 1280
+  },
+  "code_cells_and_outputs_unchanged": 11,
+  "reused_calculation_evidence": {
+    "clean_kernel_cells": 11,
+    "parameter_cases": 46,
+    "evidence_version": "r5",
+    "rerun_in_r7": false
+  },
+  "source_assembly_equal": true,
+  "remote_scope": "N5-1, repository README entry, complete resource archive; no unrelated units changed",
+  "old_textbook_untouched": true,
+  "package_evidence": "包旁完整包核验JSON记录最终包哈希与最终发布提交，避免包自包含其自身哈希。"
+}

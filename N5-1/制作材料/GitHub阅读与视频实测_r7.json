@@ -1,0 +1,24 @@
+[
+  {
+    "type": "reader",
+    "state": {
+      "allLoaded": true,
+      "details": 27,
+      "images": 25,
+      "math": 170,
+      "overflow": false,
+      "title": "Notebook"
+    }
+  },
+  {
+    "type": "video",
+    "state": {
+      "currentTime": 16.7424,
+      "duration": 40,
+      "height": 720,
+      "paused": false,
+      "readyState": 4,
+      "width": 1280
+    }
+  }
+]

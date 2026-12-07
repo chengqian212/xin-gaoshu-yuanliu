@@ -1,0 +1,14 @@
+[
+  {
+    "mode": "strips",
+    "snapshot": "- main:\n  - heading \"预测题 5-1-Y2 取点高度怎样改变矩形\" [level=3]:\n    - text: 预测题\n    - code: 5-1-Y2\n    - text: 取点高度怎样改变矩形\n  - paragraph: 在[0,1]上给x²作等分，右端点矩形和与真实面积相比会怎样？\n  - generic: 先留下你的预测\n  - combobox \"先留下你的预测\":\n    - option \"请选择\"\n    - option \"高估\" [selected]\n    - option \"低估\"\n    - option \"无法判断\"\n  - button \"揭晓并开始观察\"\n  - button \"重置\"\n  - status: 预测与结果一致。改一改参数，看看这个关系是否保持。\n  - text: 细分参数 n\n  - slider \"细分参数 n\": \"80\"\n  - status: \"80\"\n  - text: 段内取点位置\n  - slider \"段内取点位置\" [active]: \"0\"\n  - status: \"0.00\"\n  - img \"当前参数下的几何或取样比较\":\n    - generic: \"0\"\n    - generic: \"1\"\n  - status: 段数 80 取点位置 0.00（0为左端，1为右端） 矩形和 0.32710937 下和 0.32710937 上和 0.33960937 界差 0.01250000\n  - heading \"必须观察的关系\" [level=2]\n  - paragraph: 固定分割，移动取点位置；看每条矩形与曲线的相对位置。\n  - generic \"预测题解析\"\n  - generic: 先记下参数与所见差别，再回到Notebook，用本部分的条件与推理解释它。"
+  },
+  {
+    "mode": "mesh",
+    "snapshot": "- main:\n  - heading \"预测题 5-1-Y5 分段多了，每一段都变窄了吗\" [level=3]:\n    - text: 预测题\n    - code: 5-1-Y5\n    - text: 分段多了，每一段都变窄了吗\n  - paragraph: 只在左半边不断加分点，右半边仍是一整段。右半段的上下矩形差会怎样？\n  - generic: 先留下你的预测\n  - combobox \"先留下你的预测\":\n    - option \"请选择\"\n    - option \"被左边新增分点消除\"\n    - option \"始终保留\" [selected]\n  - button \"揭晓并开始观察\"\n  - button \"重置\"\n  - status: 预测与结果一致。改一改参数，看看这个关系是否保持。\n  - text: 细分参数 n\n  - slider \"细分参数 n\": \"80\"\n  - status: \"80\"\n  - text: 左右分界\n  - slider \"左右分界\" [active]: \"0.8\"\n  - status: \"0.80\"\n  - paragraph: 左段等分成n份，右段始终保留一整块。\n  - img \"当前参数下的几何或取样比较\":\n    - generic: \"0\"\n    - generic: \"1\"\n  - status: 总段数 81 最大宽度 0.20000000 右段界差 0.07200000 总界差 0.07840000\n  - heading \"必须观察的关系\" [level=2]\n  - paragraph: 先保持分界为0.5，再增大左侧段数；随后移动分界，观察最大宽度和界差。\n  - generic \"预测题解析\"\n  - generic: 先记下参数与所见差别，再回到Notebook，用本部分的条件与推理解释它。"
+  },
+  {
+    "mode": "dirichlet",
+    "snapshot": "- main:\n  - heading \"预测题 5-1-Y3 同一分割，换一类取样点\" [level=3]:\n    - text: 预测题\n    - code: 5-1-Y3\n    - text: 同一分割，换一类取样点\n  - paragraph: 每段全选有理数与全选无理数，狄利克雷函数的两套和在细分后会怎样？\n  - generic: 先留下你的预测\n  - combobox \"先留下你的预测\":\n    - option \"请选择\"\n    - option \"逐渐靠近\"\n    - option \"保持差别\" [selected]\n  - button \"揭晓并开始观察\"\n  - button \"重置\"\n  - status: 预测与结果一致。改一改参数，看看这个关系是否保持。\n  - text: 细分参数 n\n  - slider \"细分参数 n\" [active]: \"80\"\n  - status: \"80\"\n  - text: 每段选同一类别\n  - combobox \"每段选同一类别\":\n    - option \"有理数\"\n    - option \"无理数\" [selected]\n  - img \"当前参数下的几何或取样比较\":\n    - generic: \"0\"\n    - generic: \"1\"\n    - generic: 函数在两类点分别取1与0\n    - generic: \"1\"\n  - status: 段数 80 当前取点类别 无理数 每段高度 0 矩形和 0 两套和之差 1 竖线仅是有限代表，类别由数学定义给出。\n  - heading \"必须观察的关系\" [level=2]\n  - paragraph: 切换取样类别并增大段数。这里按数学类别设置高度，不通过浮点数判别无理性。\n  - generic \"预测题解析\"\n  - generic: 先记下参数与所见差别，再回到Notebook，用本部分的条件与推理解释它。"
+  }
+]

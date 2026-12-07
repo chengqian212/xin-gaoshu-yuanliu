@@ -1,0 +1,205 @@
+{
+  "mode": "sources",
+  "metadata": {
+    "kernelspec": {
+      "display_name": "Python 3",
+      "language": "python",
+      "name": "python3"
+    },
+    "language_info": {
+      "name": "python",
+      "version": "3.12"
+    },
+    "revision": "R3-GitHub-20261207",
+    "source_of_truth": "源稿及制作材料/构建配置.json"
+  },
+  "cells": [
+    {
+      "id": "00_opening",
+      "cell_type": "markdown",
+      "path": "源稿/00_opening.md",
+      "metadata": {}
+    },
+    {
+      "id": "setup-code",
+      "cell_type": "code",
+      "path": "源稿/setup.py",
+      "metadata": {
+        "jupyter": {
+          "source_hidden": true
+        },
+        "tags": [
+          "hide-input"
+        ]
+      }
+    },
+    {
+      "id": "01_before",
+      "cell_type": "markdown",
+      "path": "源稿/01_before.md",
+      "metadata": {}
+    },
+    {
+      "id": "e01-code",
+      "cell_type": "code",
+      "path": "源稿/e01.py",
+      "metadata": {}
+    },
+    {
+      "id": "01_after",
+      "cell_type": "markdown",
+      "path": "源稿/01_after.md",
+      "metadata": {}
+    },
+    {
+      "id": "02_before",
+      "cell_type": "markdown",
+      "path": "源稿/02_before.md",
+      "metadata": {}
+    },
+    {
+      "id": "e02-code",
+      "cell_type": "code",
+      "path": "源稿/e02.py",
+      "metadata": {}
+    },
+    {
+      "id": "02_after",
+      "cell_type": "markdown",
+      "path": "源稿/02_after.md",
+      "metadata": {}
+    },
+    {
+      "id": "03_before",
+      "cell_type": "markdown",
+      "path": "源稿/03_before.md",
+      "metadata": {}
+    },
+    {
+      "id": "e03-code",
+      "cell_type": "code",
+      "path": "源稿/e03.py",
+      "metadata": {}
+    },
+    {
+      "id": "03_after",
+      "cell_type": "markdown",
+      "path": "源稿/03_after.md",
+      "metadata": {}
+    },
+    {
+      "id": "04_before",
+      "cell_type": "markdown",
+      "path": "源稿/04_before.md",
+      "metadata": {}
+    },
+    {
+      "id": "e04-code",
+      "cell_type": "code",
+      "path": "源稿/e04.py",
+      "metadata": {}
+    },
+    {
+      "id": "04_after",
+      "cell_type": "markdown",
+      "path": "源稿/04_after.md",
+      "metadata": {}
+    },
+    {
+      "id": "05_before",
+      "cell_type": "markdown",
+      "path": "源稿/05_before.md",
+      "metadata": {}
+    },
+    {
+      "id": "e05-code",
+      "cell_type": "code",
+      "path": "源稿/e05.py",
+      "metadata": {}
+    },
+    {
+      "id": "05_after",
+      "cell_type": "markdown",
+      "path": "源稿/05_after.md",
+      "metadata": {}
+    },
+    {
+      "id": "06_before",
+      "cell_type": "markdown",
+      "path": "源稿/06_before.md",
+      "metadata": {}
+    },
+    {
+      "id": "e06-code",
+      "cell_type": "code",
+      "path": "源稿/e06.py",
+      "metadata": {}
+    },
+    {
+      "id": "06_after",
+      "cell_type": "markdown",
+      "path": "源稿/06_after.md",
+      "metadata": {}
+    },
+    {
+      "id": "completion",
+      "cell_type": "markdown",
+      "path": "源稿/completion.md",
+      "metadata": {}
+    },
+    {
+      "id": "completion-code",
+      "cell_type": "code",
+      "path": "源稿/completion.py",
+      "metadata": {}
+    },
+    {
+      "id": "frontier_heading",
+      "cell_type": "markdown",
+      "path": "源稿/frontier_heading.md",
+      "metadata": {}
+    },
+    {
+      "id": "p1",
+      "cell_type": "markdown",
+      "path": "源稿/p1.md",
+      "metadata": {}
+    },
+    {
+      "id": "p1-code",
+      "cell_type": "code",
+      "path": "源稿/p1.py",
+      "metadata": {}
+    },
+    {
+      "id": "p2",
+      "cell_type": "markdown",
+      "path": "源稿/p2.md",
+      "metadata": {}
+    },
+    {
+      "id": "p2-code",
+      "cell_type": "code",
+      "path": "源稿/p2.py",
+      "metadata": {}
+    },
+    {
+      "id": "p3",
+      "cell_type": "markdown",
+      "path": "源稿/p3.md",
+      "metadata": {}
+    },
+    {
+      "id": "p3-code",
+      "cell_type": "code",
+      "path": "源稿/p3.py",
+      "metadata": {}
+    },
+    {
+      "id": "references",
+      "cell_type": "markdown",
+      "path": "源稿/references.md",
+      "metadata": {}
+    }
+  ]
+}

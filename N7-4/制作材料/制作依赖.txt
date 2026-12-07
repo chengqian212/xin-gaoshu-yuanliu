@@ -1,0 +1,5 @@
+学生运行：Python >= 3.10，NumPy >= 2.0，SciPy，Matplotlib，IPython，JupyterLab或Notebook。
+重新执行并导出阅读稿：nbformat，nbclient，nbconvert。
+静态图重制：Matplotlib，NumPy，SciPy；依次运行make_base_figures.py、make_extras.py。
+视频重制：Manim Community（本片用0.22.0），NumPy，SciPy，FFmpeg，Microsoft YaHei中文字体。
+MathJax 3.2.2及许可证随包提供；GitHub链接版阅读时由同仓库Pages加载。

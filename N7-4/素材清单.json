@@ -1,0 +1,670 @@
+{
+  "notebook": "notebook/N7-4_狐狸与兔子.ipynb",
+  "requirements": {
+    "video_count": 1,
+    "body_experiments": 6,
+    "user_override": "用户本轮明确要求每部分一个关键代码实验；按原版六部分为6个，替代默认9至11个"
+  },
+  "components": {
+    "opening": [
+      "00_opening"
+    ],
+    "story": [
+      "00_opening",
+      "01_before",
+      "02_before",
+      "03_before",
+      "04_before",
+      "05_before",
+      "06_before"
+    ],
+    "thought_experiment": [
+      "01_before",
+      "02_before",
+      "03_before",
+      "04_before",
+      "05_before",
+      "06_before"
+    ],
+    "prediction": [
+      "03_after"
+    ],
+    "core_calculation": [
+      "02_before",
+      "06_before"
+    ],
+    "loophole": [
+      "05_before"
+    ],
+    "modern_comparison": [
+      "06_after"
+    ],
+    "explanation": [
+      "01_after",
+      "02_after",
+      "03_after",
+      "04_after",
+      "05_after",
+      "06_after"
+    ],
+    "completion": [
+      "completion",
+      "completion-code"
+    ],
+    "frontier_cards": [
+      "p1",
+      "p2",
+      "p3"
+    ]
+  },
+  "learning_design": {
+    "experiments": [
+      {
+        "id": "7-4-N01",
+        "task_cells": [
+          "01_before"
+        ],
+        "code_cells": [
+          "e01-code"
+        ]
+      },
+      {
+        "id": "7-4-N02",
+        "task_cells": [
+          "02_before"
+        ],
+        "code_cells": [
+          "e02-code"
+        ]
+      },
+      {
+        "id": "7-4-N03",
+        "task_cells": [
+          "03_before"
+        ],
+        "code_cells": [
+          "e03-code"
+        ]
+      },
+      {
+        "id": "7-4-N04",
+        "task_cells": [
+          "04_before"
+        ],
+        "code_cells": [
+          "e04-code"
+        ]
+      },
+      {
+        "id": "7-4-N05",
+        "task_cells": [
+          "05_before"
+        ],
+        "code_cells": [
+          "e05-code"
+        ]
+      },
+      {
+        "id": "7-4-N06",
+        "task_cells": [
+          "06_before"
+        ],
+        "code_cells": [
+          "e06-code"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "id": "part-1",
+        "cell_ids": [
+          "01_before",
+          "01_after",
+          "00_opening"
+        ],
+        "experiment_ids": [
+          "7-4-N01"
+        ]
+      },
+      {
+        "id": "part-2",
+        "cell_ids": [
+          "02_before",
+          "02_after"
+        ],
+        "experiment_ids": [
+          "7-4-N02"
+        ]
+      },
+      {
+        "id": "part-3",
+        "cell_ids": [
+          "03_before",
+          "03_after"
+        ],
+        "experiment_ids": [
+          "7-4-N03"
+        ]
+      },
+      {
+        "id": "part-4",
+        "cell_ids": [
+          "04_before",
+          "04_after"
+        ],
+        "experiment_ids": [
+          "7-4-N04"
+        ]
+      },
+      {
+        "id": "part-5",
+        "cell_ids": [
+          "05_before",
+          "05_after"
+        ],
+        "experiment_ids": [
+          "7-4-N05"
+        ]
+      },
+      {
+        "id": "part-6",
+        "cell_ids": [
+          "06_before",
+          "06_after"
+        ],
+        "experiment_ids": [
+          "7-4-N06"
+        ]
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "7-4-F00",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F00.png",
+      "cell_id": "00_opening",
+      "cell_ids": [
+        "00_opening"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/F00.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F00.png"
+    },
+    {
+      "id": "7-4-F01_context",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F01_context.png",
+      "cell_id": "01_before",
+      "cell_ids": [
+        "01_before"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/F01_context.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F01_context.png"
+    },
+    {
+      "id": "7-4-F01_pair",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F01_pair.png",
+      "cell_id": "01_before",
+      "cell_ids": [
+        "01_before"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/F01_pair.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F01_pair.png"
+    },
+    {
+      "id": "7-4-F02",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F02.png",
+      "cell_id": "01_before",
+      "cell_ids": [
+        "01_before"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/F02.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F02.png"
+    },
+    {
+      "id": "7-4-F03",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F03.png",
+      "cell_id": "02_before",
+      "cell_ids": [
+        "02_before"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/F03.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F03.png"
+    },
+    {
+      "id": "7-4-F03_regions",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F03_regions.png",
+      "cell_id": "03_after",
+      "cell_ids": [
+        "03_after"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/F03_regions.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F03_regions.png"
+    },
+    {
+      "id": "7-4-F04",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F04.png",
+      "cell_id": "03_after",
+      "cell_ids": [
+        "03_after",
+        "p3"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/F04.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F04.png"
+    },
+    {
+      "id": "7-4-F04_levels",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F04_levels.png",
+      "cell_id": "04_after",
+      "cell_ids": [
+        "04_after"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/F04_levels.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F04_levels.png"
+    },
+    {
+      "id": "7-4-F05",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F05.png",
+      "cell_id": "03_before",
+      "cell_ids": [
+        "03_before",
+        "03_after"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/F05.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F05.png"
+    },
+    {
+      "id": "7-4-F05_conflict",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F05_conflict.png",
+      "cell_id": "05_before",
+      "cell_ids": [
+        "05_before"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/F05_conflict.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F05_conflict.png"
+    },
+    {
+      "id": "7-4-F06",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F06.png",
+      "cell_id": "04_before",
+      "cell_ids": [
+        "04_before"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/F06.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F06.png"
+    },
+    {
+      "id": "7-4-F07",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F07.png",
+      "cell_id": "p1",
+      "cell_ids": [
+        "p1"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/F07.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F07.png"
+    },
+    {
+      "id": "7-4-F08",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F08.png",
+      "cell_id": "p1",
+      "cell_ids": [
+        "p1"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/F08.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F08.png"
+    },
+    {
+      "id": "7-4-F09",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F09.png",
+      "cell_id": "06_before",
+      "cell_ids": [
+        "06_before"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/F09.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F09.png"
+    },
+    {
+      "id": "7-4-F09b",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F09b.png",
+      "cell_id": "06_after",
+      "cell_ids": [
+        "06_after"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/F09b.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F09b.png"
+    },
+    {
+      "id": "7-4-F11_谱系",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F11_%E8%B0%B1%E7%B3%BB.png",
+      "cell_id": "06_after",
+      "cell_ids": [
+        "06_after"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "role": "genealogy",
+      "local_path": "../图示/F11_谱系.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F11_%E8%B0%B1%E7%B3%BB.png"
+    },
+    {
+      "id": "7-4-FP1",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/FP1.png",
+      "cell_id": "p1",
+      "cell_ids": [
+        "p1"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/FP1.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/FP1.png"
+    },
+    {
+      "id": "7-4-FP2",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/FP2.png",
+      "cell_id": "p2",
+      "cell_ids": [
+        "p2"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/FP2.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/FP2.png"
+    },
+    {
+      "id": "7-4-FP2_groups",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/FP2_groups.png",
+      "cell_id": "p2",
+      "cell_ids": [
+        "p2"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/FP2_groups.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/FP2_groups.png"
+    },
+    {
+      "id": "7-4-FP3",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/FP3.png",
+      "cell_id": "p3",
+      "cell_ids": [
+        "p3"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/FP3.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/FP3.png"
+    },
+    {
+      "id": "7-4-FP3_holdout",
+      "type": "image",
+      "required": true,
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/FP3_holdout.png",
+      "cell_id": "p3",
+      "cell_ids": [
+        "p3"
+      ],
+      "status": "verified",
+      "purpose": "解释题旁的具体对象及比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../图示/FP3_holdout.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/FP3_holdout.png"
+    },
+    {
+      "id": "7-4-H1",
+      "type": "interactive",
+      "role": "entry_model",
+      "storage": "url",
+      "required": true,
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-4/%E4%BA%A4%E4%BA%92/H01_%E5%90%8C%E6%AD%A5%E8%BD%A8%E8%BF%B9.html",
+      "cell_id": "03_after",
+      "status": "verified",
+      "purpose": "先猜后看及连续/逐状态观察",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../交互/H01_同步轨迹.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-4/%E4%BA%A4%E4%BA%92/H01_%E5%90%8C%E6%AD%A5%E8%BD%A8%E8%BF%B9.html"
+    },
+    {
+      "id": "7-4-H2",
+      "type": "interactive",
+      "role": "deep_model",
+      "storage": "url",
+      "required": true,
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-4/%E4%BA%A4%E4%BA%92/H02_%E6%96%B9%E5%90%91%E5%88%A4%E6%96%AD.html",
+      "cell_id": "03_after",
+      "status": "verified",
+      "purpose": "先猜后看及连续/逐状态观察",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../交互/H02_方向判断.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-4/%E4%BA%A4%E4%BA%92/H02_%E6%96%B9%E5%90%91%E5%88%A4%E6%96%AD.html"
+    },
+    {
+      "id": "7-4-V1",
+      "type": "video",
+      "storage": "url",
+      "required": true,
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-4/%E8%A7%86%E9%A2%91/V74_%E5%90%8C%E4%B8%80%E7%8A%B6%E6%80%81%E7%9A%84%E4%B8%A4%E7%A7%8D%E8%AF%BB%E6%B3%95.mp4",
+      "cell_id": "03_after",
+      "status": "verified",
+      "purpose": "时间曲线与相轨道同步",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub素材核验.json；29项公开下载字节一致，远端交互/视频与GitHub图片加载实际核验通过",
+      "local_path": "../视频/V74_同一状态的两种读法.mp4",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-4/%E8%A7%86%E9%A2%91/V74_%E5%90%8C%E4%B8%80%E7%8A%B6%E6%80%81%E7%9A%84%E4%B8%A4%E7%A7%8D%E8%AF%BB%E6%B3%95.mp4"
+    }
+  ],
+  "publication": {
+    "repository": "chengqian212/xin-gaoshu-yuanliu",
+    "branch": "main",
+    "unit_path": "N7-4",
+    "resource_mode": "github",
+    "pages_base": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-4/",
+    "raw_base": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/",
+    "blob_base": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/",
+    "version": "R3-GitHub-20261207",
+    "asset_commit": "e5de14b1338f29a7384e9ba188b30023df2600e1"
+  }
+}

@@ -162,3 +162,12 @@
 - [教材、素材与可复建源码](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N7-3)
 - [下载完整资源包](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-3_%E6%8C%AF%E5%8A%A8%E4%B8%8E%E5%85%B1%E6%8C%AF_%E5%AE%8C%E6%95%B4%E8%B5%84%E6%BA%90%E5%8C%85.zip)
 - 交互实验：[阻尼与返回](https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-3/%E4%BA%A4%E4%BA%92/H1_%E9%98%BB%E5%B0%BC%E4%B8%8E%E8%BF%94%E5%9B%9E.html) · [同频与近频](https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-3/%E4%BA%A4%E4%BA%92/H2_%E5%90%8C%E9%A2%91%E4%B8%8E%E8%BF%91%E9%A2%91.html) · [调频对抗](https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-3/%E6%B8%B8%E6%88%8F/H3_%E8%B0%83%E9%A2%91%E5%AF%B9%E6%8A%97.html)
+
+## N7-4 狐狸与兔子
+
+- [在线阅读](https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-4/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
+- [打开 Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/notebook/N7-4_%E7%8B%90%E7%8B%B8%E4%B8%8E%E5%85%94%E5%AD%90.ipynb)
+- [教材、素材与可复建源码](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N7-4)
+- [下载完整资源包](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4_%E7%8B%90%E7%8B%B8%E4%B8%8E%E5%85%94%E5%AD%90_GitHub%E9%93%BE%E6%8E%A5%E7%89%88_%E5%AE%8C%E6%95%B4%E8%B5%84%E6%BA%90%E5%8C%85.zip)
+
+按渔业疑问、联立方程、相图、守恒量、数值检验和捕捞均值组织六部分；每部分一个代码实验，另有三张选做前沿卡。图片使用 GitHub raw 链接，交互页和视频通过同仓库 GitHub Pages 打开。

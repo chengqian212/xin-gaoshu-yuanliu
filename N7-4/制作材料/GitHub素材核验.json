@@ -1,0 +1,251 @@
+{
+  "version": "R3-GitHub-20261207",
+  "asset_commit": "e5de14b1338f29a7384e9ba188b30023df2600e1",
+  "public_http_files": 29,
+  "all_downloaded_bytes_match": true,
+  "resources": [
+    {
+      "path": "N7-4/图示/F00.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F00.png",
+      "bytes": 61254,
+      "sha256": "ff01ccb7b8fa0a6cd3c3465dc11b4bfa4d23505328240e5805de96b1379e4991",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/F01_context.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F01_context.png",
+      "bytes": 38803,
+      "sha256": "df91913c84f74060077a980055f3d943d28e561d70a007038acabee8ccd3851e",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/F01_pair.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F01_pair.png",
+      "bytes": 37789,
+      "sha256": "124bbf18b79d4313c45a9eff40239d8be85d14fc4b415be3f9fe03b242e96b9f",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/F02.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F02.png",
+      "bytes": 55671,
+      "sha256": "cc0a3dc59a9ea3019d397abf705c26927b8bd0678b16d4c37d225561b15593ed",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/F03.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F03.png",
+      "bytes": 63775,
+      "sha256": "6512707c48a832acb18001db54031cef2b359dd878f5c66128461f04f1e877e9",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/F03_regions.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F03_regions.png",
+      "bytes": 118169,
+      "sha256": "6879e36406642ea2dd7f51944ffc9a81916afbf1afdee9a0e874da03a494a633",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/F04.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F04.png",
+      "bytes": 42704,
+      "sha256": "2a107c47d8dcba944aade4d0166be331d343e146055e5452c5b44bdab65f85ec",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/F04_levels.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F04_levels.png",
+      "bytes": 134006,
+      "sha256": "bad132cf4e3607177fed8e57bca93ab16292145a43884819d2cfc1be5757f79c",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/F05.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F05.png",
+      "bytes": 58476,
+      "sha256": "e5ca5d77156484bc08050f89d167111ade7dfa562a6db4bd727fec9d7cea33ae",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/F05_conflict.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F05_conflict.png",
+      "bytes": 86107,
+      "sha256": "adb1b7d4ad9a6c66c286fd5f9954a3b1f4146652fe61e3135e309c88b9a3dab0",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/F06.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F06.png",
+      "bytes": 50372,
+      "sha256": "14a5590ddb532e01a5523eb2293ba0d4a5849cce7186bcd5e012fdb3f0f6c1cd",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/F07.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F07.png",
+      "bytes": 55484,
+      "sha256": "d7b9ec5d00dcc7a11593e93d00da0218482852125602a1935c7466c211df7ffc",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/F08.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F08.png",
+      "bytes": 65866,
+      "sha256": "2b60c239bb549dc9f4b391c54daaded84adfadcf1780d8c80b77516e3369e906",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/F09.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F09.png",
+      "bytes": 60729,
+      "sha256": "18090d3d11e5f00da06785831bd61251a01fa28c8b39e4ce15abe760ab6c7f85",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/F09b.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F09b.png",
+      "bytes": 71647,
+      "sha256": "f4e642ea5cd5132e330e6d5c9c241e000f79dfa2be354d72e8aef79be0d8d924",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/F11_谱系.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/F11_%E8%B0%B1%E7%B3%BB.png",
+      "bytes": 106327,
+      "sha256": "cccaca1a6986d37c25165c6e6d4ea49029038b5573460a1d5563214cf3ed57d4",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/FP1.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/FP1.png",
+      "bytes": 69699,
+      "sha256": "729c734f03a075aabffe5c00674b0426182f3d0647d458aeffb21a7758a2392c",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/FP2.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/FP2.png",
+      "bytes": 33704,
+      "sha256": "8282cff14039ad93d130cc2243a34202495ad4086e361337fba4b8844e910ad1",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/FP2_groups.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/FP2_groups.png",
+      "bytes": 39726,
+      "sha256": "3b2eb9023713a57105795fe180ee2559194a5c9170070e8d4b8abbef5336efc5",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/FP3.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/FP3.png",
+      "bytes": 49240,
+      "sha256": "2d7664d7845fc85f6764dd304e69aa3577c102aa5b67dc64a70a85347f14add1",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/图示/FP3_holdout.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-4/%E5%9B%BE%E7%A4%BA/FP3_holdout.png",
+      "bytes": 42836,
+      "sha256": "8feb2b4aafe74c991d1f442f0265d1df772208db6c34b76937d474528110558c",
+      "content_type": "image/png",
+      "passed": true
+    },
+    {
+      "path": "N7-4/交互/direction.js",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-4/%E4%BA%A4%E4%BA%92/direction.js",
+      "bytes": 2607,
+      "sha256": "85a7bb413ec974e658bd0cffd9d2887d5a2e7a63c93264e5f0ea5ac014e386bb",
+      "content_type": "application/javascript; charset=utf-8",
+      "passed": true
+    },
+    {
+      "path": "N7-4/交互/H01_同步轨迹.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-4/%E4%BA%A4%E4%BA%92/H01_%E5%90%8C%E6%AD%A5%E8%BD%A8%E8%BF%B9.html",
+      "bytes": 39378,
+      "sha256": "64b5ad4525e538355a3e902fc25437849ffba975fb3875f2835ef6f16e23a8bd",
+      "content_type": "text/html; charset=utf-8",
+      "passed": true
+    },
+    {
+      "path": "N7-4/交互/H02_方向判断.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-4/%E4%BA%A4%E4%BA%92/H02_%E6%96%B9%E5%90%91%E5%88%A4%E6%96%AD.html",
+      "bytes": 1922,
+      "sha256": "6eda4d31eb46f2c9d4f5f6dedc635708d81ae8e598170e2f75e548ad6f8d5f8c",
+      "content_type": "text/html; charset=utf-8",
+      "passed": true
+    },
+    {
+      "path": "N7-4/交互/models.js",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-4/%E4%BA%A4%E4%BA%92/models.js",
+      "bytes": 3244,
+      "sha256": "e4eeafb7e82e1ce2ab5a830cb6cc3f25b93b7ab90f68f42b0362c1aeef4ee742",
+      "content_type": "application/javascript; charset=utf-8",
+      "passed": true
+    },
+    {
+      "path": "N7-4/交互/style.css",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-4/%E4%BA%A4%E4%BA%92/style.css",
+      "bytes": 956,
+      "sha256": "7031222b29ca14a527c2d40acb675fde1bec0780fbdaf4f24d56bf74d04c27b2",
+      "content_type": "text/css; charset=utf-8",
+      "passed": true
+    },
+    {
+      "path": "N7-4/视频/V74_同一状态的两种读法.mp4",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-4/%E8%A7%86%E9%A2%91/V74_%E5%90%8C%E4%B8%80%E7%8A%B6%E6%80%81%E7%9A%84%E4%B8%A4%E7%A7%8D%E8%AF%BB%E6%B3%95.mp4",
+      "bytes": 505192,
+      "sha256": "8f50c539f1246e2855ee27f12420997ad1d6c58393895ca9a1a42063f9ad5239",
+      "content_type": "video/mp4",
+      "passed": true
+    },
+    {
+      "path": "N7-4/阅读支持/MathJax-LICENSE.txt",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-4/%E9%98%85%E8%AF%BB%E6%94%AF%E6%8C%81/MathJax-LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "content_type": "text/plain; charset=utf-8",
+      "passed": true
+    },
+    {
+      "path": "N7-4/阅读支持/tex-svg.js",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-4/%E9%98%85%E8%AF%BB%E6%94%AF%E6%8C%81/tex-svg.js",
+      "bytes": 2108580,
+      "sha256": "d4295dc33744836935c1399feece5159577b34c5c8ffb9f1c6324cd82e03a882",
+      "content_type": "application/javascript; charset=utf-8",
+      "passed": true
+    }
+  ],
+  "browser": {
+    "reader": "本地阅读稿实际从GitHub加载插入素材",
+    "images": 37,
+    "broken_images": 0,
+    "math": 133,
+    "math_errors": 0,
+    "H1": "远端Pages实际空白预测、选狐狸、揭晓、15年滑块读数、恢复初始状态通过",
+    "H2": "远端Pages实际(2,1)瞬时兔不变/狐增加，下一状态(1,1)两者不变，重开通过",
+    "video": "远端Pages原生video加载45秒1280×720，观察到currentTime=45且无媒体错误；不把下载核对单独当播放证据"
+  },
+  "native_computation_outputs": "Notebook的8幅image/png为真实计算输出，按用户计算实验要求保留；显式外部素材插入均为GitHub链接。"
+}

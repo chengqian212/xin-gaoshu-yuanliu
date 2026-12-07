@@ -10,7 +10,7 @@
 
 制作材料/verify.py用于复核运行及题面改参，另需nbformat、nbclient、mpmath和项目calculus-origins内核。学生日常阅读运行只需前述Notebook依赖。交付文件已保留完整运行输出。
 
-旧稿保留在项目“教材单元”中，本版只交付至“新-教材单元”。
+旧稿保留在项目“教材单元”中。本地链接版保存在“新-教材单元”，同版教材和素材发布在GitHub仓库的N7-1目录。
 
 [在线阅读](https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-1/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html) · [GitHub Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-1/notebook/N7-1_%E6%82%AC%E9%93%BE%E7%BA%BF.ipynb)
 

@@ -1,0 +1,58 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>调频对抗</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#233b4b;font:17px/1.7 "Microsoft YaHei",sans-serif}main{max-width:1080px;margin:auto;padding:22px}h1{font-size:26px;margin:0 0 10px}p{margin:8px 0}section{background:white;border:1px solid #d6e0e7;border-radius:12px;padding:18px;margin:16px 0}.controls{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end}label{display:block}input,select,button{font:inherit;border:1px solid #879da9;border-radius:6px;padding:7px;max-width:100%}input{width:135px}button{background:#176a8a;color:white;cursor:pointer;margin:12px 12px 0 0}button.secondary{background:white;color:#244e65}canvas{display:block;width:100%;height:330px}#feedback{padding:8px 0;font-weight:bold}#numbers{font-variant-numeric:tabular-nums}small{display:block;color:#516574}.tag{font-size:14px;color:#516574}[hidden]{display:none!important}@media(max-width:600px){main{padding:12px}section{padding:13px}h1{font-size:22px}canvas{height:290px}.controls{display:block}label{margin:10px 0}select{width:100%}}
+
+</style></head><body data-key="gaoshu_n73_h3_r3"><main><p class="tag">Q7-3c · 第5部分</p><h1>你选阻尼，电脑选最坏频率</h1><p>固定 m=1 kg、k=4 N/m、力幅1 N。你从三个阻尼中选一个，电脑选择使稳态位移振幅最大的非负频率。最坏振幅 R≤0.5 m 时你获胜。</p>
+<section><form><label>你的 β /s<select data-param id="beta"><option value="0.2">0.2</option><option value="0.7">0.7</option><option value="1">1.0</option></select></label><label>先预测本轮能否获胜<select id="guess" aria-label="预测"><option value="">请选择</option><option value="A">A 能获胜</option><option value="B">B 不能获胜</option></select></label><button type="button" id="act">提交预测并出招</button><button type="button" class="secondary" id="restart">重开一局</button></form><p id="feedback" role="status">电脑的频率和曲线尚未揭晓。</p></section>
+<section id="reveal" hidden><canvas id="plot" aria-label="本轮阻尼对应的稳态幅频曲线"></canvas><p id="numbers"></p><p>电脑按连续频率的解析峰出招，不只挑图上的采样点。可以换一个阻尼重试。若再问获胜选项中哪个阻尼最小，需比较所有三个选项；获胜本身不要求最小。</p></section><small>预测核对与游戏胜负分别显示。本页不判断启动阶段位移，也不统计Notebook解释是否完成。</small></main><script>
+/* 与正文一致的实函数解。无网络或第三方依赖。 */
+(function(root){
+  function free(t,b,x0=1,v0=0){
+    const d=b*b-4;
+    if(Math.abs(d)<1e-12)return Math.exp(-b*t)*(x0+(v0+b*x0)*t);
+    if(d<0){const w=Math.sqrt(-d);return Math.exp(-b*t)*(x0*Math.cos(w*t)+(v0+b*x0)*Math.sin(w*t)/w)}
+    const s=Math.sqrt(d),r1=-b+s,r2=-b-s,C1=(v0-r2*x0)/(r1-r2);
+    return C1*Math.exp(r1*t)+(x0-C1)*Math.exp(r2*t);
+  }
+  function forced(t,w){const u=(2-w)*t/2;return t/(2+w)*Math.sin((2+w)*t/2)*(Math.abs(u)<1e-10?1:Math.sin(u)/u)}
+  function amplitude(w,b){return 1/Math.hypot(4-w*w,2*b*w)}
+  function worst(b){const w=Math.sqrt(Math.max(0,4-2*b*b));return {w,R:amplitude(w,b)}}
+  root.N73Math={free,forced,amplitude,worst};
+})(typeof window==='undefined'?globalThis:window);
+
+</script><script>
+function calculate(){const b=readNum('beta',.2,1),p=N73Math.worst(b),win=p.R<=.5;return {b,p,expected:win?'A':'B',parameters:[b],message:win?'本轮你获胜。':'本轮你未获胜。',numbers:`电脑选 Ω=${p.w.toFixed(6)} rad/s，最坏稳态振幅 ${p.R.toFixed(6)} m。`}}
+function draw(r){plot([{values:Array.from({length:501},(_,i)=>N73Math.amplitude(4*i/500,r.b)),color:'#186a8d'}],4,'外力角频率 Ω / (rad/s)','振幅 R / m')}
+</script><script>
+/* 仅负责显示和本页预测状态。改参后重新预测，不沿用旧判定。 */
+const $=id=>document.getElementById(id);
+let revealed=false,round=0;
+function readNum(id,lo,hi){const raw=$(id).value;if(raw.trim()==='')throw Error('请先填完整参数');const v=Number(raw);if(!Number.isFinite(v)||v<lo||v>hi)throw Error('参数超出标明范围');return v}
+function plot(series,end,xlabel,ylabel){
+  const canvas=$('plot'),dpr=window.devicePixelRatio||1,w=canvas.clientWidth,h=canvas.clientHeight;
+  canvas.width=w*dpr;canvas.height=h*dpr;const c=canvas.getContext('2d');c.scale(dpr,dpr);
+  const L=65,R=25,T=25,B=58,pw=w-L-R,ph=h-T-B;
+  const values=series.flatMap(s=>s.values),lo=Math.min(0,...values),hi=Math.max(0,...values),pad=Math.max(.05,(hi-lo)*.12);
+  const ymin=lo-pad,ymax=hi+pad,X=x=>L+x/end*pw,Y=y=>T+(ymax-y)/(ymax-ymin)*ph;
+  c.font='13px Microsoft YaHei';c.fillStyle='#40596b';c.strokeStyle='#dce4e9';
+  for(let i=0;i<=4;i++){let x=end*i/4;c.beginPath();c.moveTo(X(x),T);c.lineTo(X(x),h-B);c.stroke();c.fillText(x.toFixed(2).replace(/\.00$/,''),X(x)-12,h-B+22);let y=ymin+(ymax-ymin)*i/4;c.fillText(y.toFixed(2),3,Y(y)+4)}
+  c.strokeStyle='#637e90';c.beginPath();c.moveTo(L,T);c.lineTo(L,h-B);c.lineTo(w-R,h-B);c.stroke();
+  for(const s of series){c.strokeStyle=s.color;c.lineWidth=2;c.beginPath();s.values.forEach((v,i)=>{const x=X(end*i/(s.values.length-1));i?c.lineTo(x,Y(v)):c.moveTo(x,Y(v))});c.stroke()}
+  c.fillText(xlabel,L+pw/2-35,h-12);c.fillText(ylabel,L,T-8);
+}
+function clearPrediction(){revealed=false;$('reveal').hidden=true;$('feedback').textContent='参数已改变，请重新选择预测再揭晓。';$('guess').value='';try{localStorage.removeItem(document.body.dataset.key)}catch(e){}}
+function reveal(){
+  if(!$('guess').value){$('feedback').textContent='先选一个预测，再揭晓。';return}
+  try{const result=calculate();round++;revealed=true;$('reveal').hidden=false;draw(result);const correct=$('guess').value===result.expected;
+    $('feedback').textContent=(correct?'预测核对通过。':'预测需要修正。')+result.message;
+    $('numbers').textContent=result.numbers;
+    try{localStorage.setItem(document.body.dataset.key,JSON.stringify({version:'r3',correct,round,answer:$('guess').value,parameters:result.parameters}))}catch(e){}
+  }catch(e){$('feedback').textContent=e.message;$('reveal').hidden=true;revealed=false}
+}
+function reset(){document.querySelector('form').reset();round=0;clearPrediction();$('feedback').textContent='已重开，请先作预测。'}
+$('act').addEventListener('click',reveal);
+document.querySelectorAll('[data-param]').forEach(x=>x.addEventListener('input',clearPrediction));
+$('restart').addEventListener('click',reset);
+window.addEventListener('resize',()=>{if(revealed)draw(calculate())});
+try{localStorage.removeItem(document.body.dataset.key)}catch(e){}
+
+</script></body></html>

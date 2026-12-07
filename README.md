@@ -124,3 +124,10 @@
 - [素材与使用说明](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N5-2)
 - 交互实验：[面积记录图](https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E4%BA%A4%E4%BA%92/I5-2a.html) · [条带与双侧斜率](https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E4%BA%A4%E4%BA%92/I5-2b.html) · [换元的方向与端点](https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E4%BA%A4%E4%BA%92/I5-2c.html)
 - [72秒视频](https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-2/%E8%A7%86%E9%A2%91/V5-2a.mp4)
+
+## N5-1 · 面积是什么
+
+- [在线阅读](https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-1/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)
+- [Notebook](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N5-1/notebook/N5-1_%E9%9D%A2%E7%A7%AF%E6%98%AF%E4%BB%80%E4%B9%88.ipynb)
+- [教材、可复建源码与全部素材](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N5-1)
+- [下载完整资源包](https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N5-1_%E9%9D%A2%E7%A7%AF%E6%98%AF%E4%BB%80%E4%B9%88_%E5%AE%8C%E6%95%B4%E8%B5%84%E6%BA%90%E5%8C%85.zip)

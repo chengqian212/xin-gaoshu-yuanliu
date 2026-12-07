@@ -1,0 +1,615 @@
+{
+  "notebook": "notebook/N5-1_面积是什么.ipynb",
+  "resources": [
+    {
+      "id": "F-opening",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F-opening.png",
+      "cell_id": "opening",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "local_path": "../图示/F-opening.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F-opening.png"
+    },
+    {
+      "id": "F1",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F1.png",
+      "cell_id": "opening-explain",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "local_path": "../图示/F1.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F1.png"
+    },
+    {
+      "id": "F1-detail",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F1-detail.png",
+      "cell_id": "opening-explain",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "local_path": "../图示/F1-detail.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F1-detail.png"
+    },
+    {
+      "id": "F1-bound",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F1-bound.png",
+      "cell_id": "opening-explain",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "local_path": "../图示/F1-bound.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F1-bound.png"
+    },
+    {
+      "id": "F2",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F2.png",
+      "cell_id": "liu",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "local_path": "../图示/F2.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F2.png"
+    },
+    {
+      "id": "F3",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F3.png",
+      "cell_id": "cavalieri",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "local_path": "../图示/F3.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F3.png"
+    },
+    {
+      "id": "F4",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F4.png",
+      "cell_id": "strips",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "local_path": "../图示/F4.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F4.png"
+    },
+    {
+      "id": "I5-1a",
+      "type": "interactive",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-1/%E4%BA%A4%E4%BA%92/I5-1a.html",
+      "cell_id": "strips",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "role": "entry_model",
+      "local_path": "../交互/I5-1a.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-1/%E4%BA%A4%E4%BA%92/I5-1a.html"
+    },
+    {
+      "id": "F5",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F5.png",
+      "cell_id": "mesh-counterexample",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "local_path": "../图示/F5.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F5.png"
+    },
+    {
+      "id": "I5-1d",
+      "type": "interactive",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-1/%E4%BA%A4%E4%BA%92/I5-1d.html",
+      "cell_id": "mesh-counterexample",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "role": "deep_model",
+      "local_path": "../交互/I5-1d.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-1/%E4%BA%A4%E4%BA%92/I5-1d.html"
+    },
+    {
+      "id": "V5-1_分割",
+      "type": "video",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-1/%E8%A7%86%E9%A2%91/V5-1_%E5%88%86%E5%89%B2.mp4",
+      "cell_id": "definition",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "local_path": "../视频/V5-1_分割.mp4",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-1/%E8%A7%86%E9%A2%91/V5-1_%E5%88%86%E5%89%B2.mp4"
+    },
+    {
+      "id": "F6",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F6.png",
+      "cell_id": "dirichlet",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "local_path": "../图示/F6.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F6.png"
+    },
+    {
+      "id": "I5-1b",
+      "type": "interactive",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-1/%E4%BA%A4%E4%BA%92/I5-1b.html",
+      "cell_id": "dirichlet",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "role": "deep_model",
+      "local_path": "../交互/I5-1b.html",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-1/%E4%BA%A4%E4%BA%92/I5-1b.html"
+    },
+    {
+      "id": "F7",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F7.png",
+      "cell_id": "properties",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "local_path": "../图示/F7.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F7.png"
+    },
+    {
+      "id": "F8",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F8.png",
+      "cell_id": "mean",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "local_path": "../图示/F8.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F8.png"
+    },
+    {
+      "id": "F-genealogy",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F-genealogy.png",
+      "cell_id": "mean-after",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "role": "genealogy",
+      "local_path": "../图示/F-genealogy.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/F-genealogy.png"
+    },
+    {
+      "id": "FP1",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/FP1.png",
+      "cell_id": "card-p1",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "local_path": "../图示/FP1.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/FP1.png"
+    },
+    {
+      "id": "FP1-narrow",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/FP1-narrow.png",
+      "cell_id": "card-p1",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "local_path": "../图示/FP1-narrow.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/FP1-narrow.png"
+    },
+    {
+      "id": "FP2",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/FP2.png",
+      "cell_id": "card-p2",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "local_path": "../图示/FP2.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/FP2.png"
+    },
+    {
+      "id": "FP3",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/FP3.png",
+      "cell_id": "card-p3",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "local_path": "../图示/FP3.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/FP3.png"
+    },
+    {
+      "id": "FP3-grid",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/FP3-grid.png",
+      "cell_id": "card-p3",
+      "required": true,
+      "status": "verified",
+      "purpose": "解释本部分或问题的对象、条件与比较关系",
+      "checks": {
+        "functional": true,
+        "frontend": true
+      },
+      "evidence": "制作材料/GitHub发布核验_r7.json（本轮远程访问与前端核验）；原内容验收按未变代码/媒体身份复用",
+      "local_path": "../图示/FP3-grid.png",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7/N5-1/%E5%9B%BE%E7%A4%BA/FP3-grid.png"
+    }
+  ],
+  "requirements": {
+    "video_count": 1,
+    "body_experiments": 8,
+    "html_pages": 3,
+    "override": "2026-12-07用户明确要求沿原版8部分、每部分1关键代码实验，覆盖通用9—11配额。"
+  },
+  "components": {
+    "opening": [
+      "opening"
+    ],
+    "story": [
+      "opening-explain",
+      "liu",
+      "cavalieri",
+      "strips",
+      "mesh-counterexample",
+      "dirichlet",
+      "properties",
+      "mean"
+    ],
+    "thought_experiment": [
+      "opening-explain",
+      "liu",
+      "cavalieri",
+      "strips",
+      "mesh-counterexample",
+      "dirichlet",
+      "properties",
+      "mean"
+    ],
+    "prediction": [
+      "strips",
+      "mesh-counterexample",
+      "dirichlet"
+    ],
+    "core_calculation": [
+      "opening-explain"
+    ],
+    "loophole": [
+      "mesh-counterexample"
+    ],
+    "modern_comparison": [
+      "definition",
+      "dirichlet-after",
+      "mean-after"
+    ],
+    "explanation": [
+      "properties-laws",
+      "mean-after"
+    ],
+    "completion": [
+      "mean-after",
+      "completion"
+    ],
+    "frontier_cards": [
+      "card-p1",
+      "card-p2",
+      "card-p3"
+    ]
+  },
+  "learning_design": {
+    "experiments": [
+      {
+        "id": "5-1-N1",
+        "task_cells": [
+          "opening-explain"
+        ],
+        "code_cells": [
+          "exp03"
+        ],
+        "scope": "body"
+      },
+      {
+        "id": "5-1-N2",
+        "task_cells": [
+          "liu"
+        ],
+        "code_cells": [
+          "exp04"
+        ],
+        "scope": "body"
+      },
+      {
+        "id": "5-1-N3",
+        "task_cells": [
+          "cavalieri"
+        ],
+        "code_cells": [
+          "exp05"
+        ],
+        "scope": "body"
+      },
+      {
+        "id": "5-1-N4",
+        "task_cells": [
+          "strips"
+        ],
+        "code_cells": [
+          "exp06"
+        ],
+        "scope": "body"
+      },
+      {
+        "id": "5-1-N5",
+        "task_cells": [
+          "mesh-counterexample"
+        ],
+        "code_cells": [
+          "exp07"
+        ],
+        "scope": "body"
+      },
+      {
+        "id": "5-1-N6",
+        "task_cells": [
+          "dirichlet"
+        ],
+        "code_cells": [
+          "exp10"
+        ],
+        "scope": "body"
+      },
+      {
+        "id": "5-1-N7",
+        "task_cells": [
+          "properties"
+        ],
+        "code_cells": [
+          "exp11"
+        ],
+        "scope": "body"
+      },
+      {
+        "id": "5-1-N8",
+        "task_cells": [
+          "mean"
+        ],
+        "code_cells": [
+          "exp13"
+        ],
+        "scope": "body"
+      }
+    ],
+    "frontier_experiments": [
+      {
+        "id": "5-1-P3-N",
+        "task_cells": [
+          "card-p3"
+        ],
+        "code_cells": [
+          "frontier-code"
+        ],
+        "scope": "frontier"
+      }
+    ],
+    "steps": [
+      {
+        "id": "part-1",
+        "cell_ids": [
+          "opening-explain",
+          "arch-proof"
+        ],
+        "experiment_ids": [
+          "5-1-N1"
+        ]
+      },
+      {
+        "id": "part-2",
+        "cell_ids": [
+          "liu",
+          "liu-after"
+        ],
+        "experiment_ids": [
+          "5-1-N2"
+        ]
+      },
+      {
+        "id": "part-3",
+        "cell_ids": [
+          "cavalieri",
+          "cavalieri-after"
+        ],
+        "experiment_ids": [
+          "5-1-N3"
+        ]
+      },
+      {
+        "id": "part-4",
+        "cell_ids": [
+          "strips",
+          "strips-after"
+        ],
+        "experiment_ids": [
+          "5-1-N4"
+        ]
+      },
+      {
+        "id": "part-5",
+        "cell_ids": [
+          "mesh-counterexample",
+          "definition"
+        ],
+        "experiment_ids": [
+          "5-1-N5"
+        ]
+      },
+      {
+        "id": "part-6",
+        "cell_ids": [
+          "dirichlet",
+          "dirichlet-after"
+        ],
+        "experiment_ids": [
+          "5-1-N6"
+        ]
+      },
+      {
+        "id": "part-7",
+        "cell_ids": [
+          "properties",
+          "properties-laws"
+        ],
+        "experiment_ids": [
+          "5-1-N7"
+        ]
+      },
+      {
+        "id": "part-8",
+        "cell_ids": [
+          "mean",
+          "mean-after"
+        ],
+        "experiment_ids": [
+          "5-1-N8"
+        ]
+      }
+    ],
+    "image_coverage_note": "每部分先短背景引入，E题名后显示原有问题图，三个Y题名后就近复用同对象PNG；C1余量图移至题名后。8部分仍各有图。"
+  },
+  "revision": "N5-1-20261207-r7-github",
+  "publication": {
+    "repository": "https://github.com/chengqian212/xin-gaoshu-yuanliu",
+    "branch": "main",
+    "unit_path": "N5-1",
+    "asset_commit": "5a61ae9fbbf27275688e9e8fdeca2baa042dc9d7",
+    "notebook_url": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N5-1/notebook/N5-1_%E9%9D%A2%E7%A7%AF%E6%98%AF%E4%BB%80%E4%B9%88.ipynb",
+    "reader_url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N5-1/notebook/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html",
+    "resource_mode": "图片固定到素材提交的Raw直链；交互、脚本、样式及视频使用GitHub Pages；计算输出保留Notebook原生输出。"
+  }
+}

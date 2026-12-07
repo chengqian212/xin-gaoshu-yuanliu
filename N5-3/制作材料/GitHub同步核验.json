@@ -1,8 +1,44 @@
 {
   "revision": "2026-12-07-r4-github",
   "repository": "https://github.com/chengqian212/xin-gaoshu-yuanliu",
-  "code_outputs_counts_unchanged": true,
-  "resources": 16,
-  "remote_checks": "pending",
-  "frontend": "pending"
+  "branch": "main",
+  "unit": "N5-3",
+  "verified_content_commit": "1078cdf52245e322687fb957d156d8546ceaab7d",
+  "raw_downloaded_files": 66,
+  "byte_identity": "passed; complete Notebook identical",
+  "resource_links": {
+    "PNG": 12,
+    "HTML": 3,
+    "MP4": 1,
+    "images": "raw.githubusercontent.com",
+    "interactive_and_video": "chengqian212.github.io"
+  },
+  "frontend": {
+    "reader": "passed",
+    "loaded_images": 15,
+    "remote_PNG": 12,
+    "math_elements": 212,
+    "math_errors": 0,
+    "details_default_closed": 19,
+    "interactive": {
+      "I5-3a": "empty prediction blocked; same reveals 2.302585093 / 2.302585093",
+      "I5-3b": "smaller reveals 0.4324555320 / 0.1367544468",
+      "I5-3c": "fail reveals R=50, tolerance=0.01, bound=0.02"
+    },
+    "video": {
+      "readyState": 4,
+      "duration": 32,
+      "currentTime": 32,
+      "paused": true,
+      "error": null,
+      "result": "media reached its 32-second end in the browser"
+    }
+  },
+  "independent_source_rebuild": "34 cell IDs/types/sources identical",
+  "code_outputs_execution_counts": "unchanged from r3; previous numerical and parameter coverage reused",
+  "math_tokens": "identical",
+  "original_unchanged": true,
+  "local_sources_notebook_manifest": "synchronized",
+  "scope": "66 unit files plus root README entry and complete archive; other units retained",
+  "historical_tools": "本轮交付.py及文字格式核验.py保留此前r2/r3本地引用上下文；本次链接交付以本报告为准。源稿重建仍使用组装.py。"
 }

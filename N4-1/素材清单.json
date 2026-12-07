@@ -1,0 +1,471 @@
+{
+  "notebook": "notebook/N4-1_积分号∫的诞生.ipynb",
+  "requirements": {
+    "video_count": 1,
+    "body_experiment_count": 7,
+    "html_count": 3
+  },
+  "resources": [
+    {
+      "id": "F4-1-opening",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F4-1-opening.png",
+      "cell_id": "opening",
+      "problem_ids": [],
+      "status": "verified",
+      "required": true,
+      "role": "explanation",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-1/%E5%9B%BE%E7%A4%BA/F4-1-opening.png"
+    },
+    {
+      "id": "F4-1-history",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F4-1-history.png",
+      "cell_id": "history",
+      "problem_ids": [],
+      "status": "verified",
+      "required": true,
+      "role": "explanation",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-1/%E5%9B%BE%E7%A4%BA/F4-1-history.png"
+    },
+    {
+      "id": "F4-1-symbol",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F4-1-symbol.png",
+      "cell_id": "symbol",
+      "problem_ids": [],
+      "status": "verified",
+      "required": true,
+      "role": "explanation",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-1/%E5%9B%BE%E7%A4%BA/F4-1-symbol.png"
+    },
+    {
+      "id": "F4-1-genealogy",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F4-1-genealogy.png",
+      "cell_id": "symbol-explanation",
+      "problem_ids": [],
+      "status": "verified",
+      "required": true,
+      "role": "genealogy",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-1/%E5%9B%BE%E7%A4%BA/F4-1-genealogy.png"
+    },
+    {
+      "id": "F4-1-primitive",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F4-1-primitive.png",
+      "cell_id": "primitive",
+      "problem_ids": [],
+      "status": "verified",
+      "required": true,
+      "role": "explanation",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-1/%E5%9B%BE%E7%A4%BA/F4-1-primitive.png"
+    },
+    {
+      "id": "F4-1-rules",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F4-1-rules.png",
+      "cell_id": "rules",
+      "problem_ids": [],
+      "status": "verified",
+      "required": true,
+      "role": "explanation",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-1/%E5%9B%BE%E7%A4%BA/F4-1-rules.png"
+    },
+    {
+      "id": "F4-1-substitution",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F4-1-substitution.png",
+      "cell_id": "substitution",
+      "problem_ids": [],
+      "status": "verified",
+      "required": true,
+      "role": "explanation",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-1/%E5%9B%BE%E7%A4%BA/F4-1-substitution.png"
+    },
+    {
+      "id": "F4-1-branches",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F4-1-branches.png",
+      "cell_id": "substitution-explanation",
+      "problem_ids": [],
+      "status": "verified",
+      "required": true,
+      "role": "explanation",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-1/%E5%9B%BE%E7%A4%BA/F4-1-branches.png"
+    },
+    {
+      "id": "F4-1-parts",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F4-1-parts.png",
+      "cell_id": "parts",
+      "problem_ids": [],
+      "status": "verified",
+      "required": true,
+      "role": "explanation",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-1/%E5%9B%BE%E7%A4%BA/F4-1-parts.png"
+    },
+    {
+      "id": "F4-1-check",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F4-1-check.png",
+      "cell_id": "game",
+      "problem_ids": [],
+      "status": "verified",
+      "required": true,
+      "role": "explanation",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-1/%E5%9B%BE%E7%A4%BA/F4-1-check.png"
+    },
+    {
+      "id": "F4-1-P1",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F4-1-P1.png",
+      "cell_id": "frontier-P1",
+      "problem_ids": [],
+      "status": "verified",
+      "required": true,
+      "role": "explanation",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-1/%E5%9B%BE%E7%A4%BA/F4-1-P1.png"
+    },
+    {
+      "id": "F4-1-P2",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F4-1-P2.png",
+      "cell_id": "frontier-P2",
+      "problem_ids": [],
+      "status": "verified",
+      "required": true,
+      "role": "explanation",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-1/%E5%9B%BE%E7%A4%BA/F4-1-P2.png"
+    },
+    {
+      "id": "F4-1-P3",
+      "type": "image",
+      "storage": "file",
+      "path": "../图示/F4-1-P3.png",
+      "cell_id": "frontier-P3",
+      "problem_ids": [],
+      "status": "verified",
+      "required": true,
+      "role": "explanation",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-1/%E5%9B%BE%E7%A4%BA/F4-1-P3.png"
+    },
+    {
+      "id": "I4-1b",
+      "type": "interactive",
+      "storage": "file",
+      "path": "../交互/I4-1b.html",
+      "cell_id": "primitive",
+      "problem_ids": [
+        "4-1-Y4"
+      ],
+      "status": "verified",
+      "required": true,
+      "role": "entry_model",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-1/%E4%BA%A4%E4%BA%92/I4-1b.html"
+    },
+    {
+      "id": "I4-1c",
+      "type": "interactive",
+      "storage": "file",
+      "path": "../交互/I4-1c.html",
+      "cell_id": "substitution",
+      "problem_ids": [
+        "4-1-Y5"
+      ],
+      "status": "verified",
+      "required": true,
+      "role": "deep_model",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-1/%E4%BA%A4%E4%BA%92/I4-1c.html"
+    },
+    {
+      "id": "I4-1d",
+      "type": "interactive",
+      "storage": "file",
+      "path": "../交互/I4-1d.html",
+      "cell_id": "parts",
+      "problem_ids": [
+        "4-1-Y3"
+      ],
+      "status": "verified",
+      "required": true,
+      "role": "deep_model",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-1/%E4%BA%A4%E4%BA%92/I4-1d.html"
+    },
+    {
+      "id": "V4-1a",
+      "type": "video",
+      "storage": "file",
+      "path": "../视频/V4-1a.mp4",
+      "cell_id": "parts",
+      "problem_ids": [
+        "4-1-Y3"
+      ],
+      "status": "verified",
+      "required": true,
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-1/%E8%A7%86%E9%A2%91/V4-1a.mp4"
+    }
+  ],
+  "components": {
+    "opening": [
+      "opening"
+    ],
+    "story": [
+      "history",
+      "symbol",
+      "primitive",
+      "rules",
+      "substitution",
+      "parts",
+      "game"
+    ],
+    "thought_experiment": [
+      "history",
+      "symbol",
+      "primitive",
+      "rules",
+      "substitution",
+      "parts",
+      "game"
+    ],
+    "prediction": [
+      "primitive",
+      "substitution",
+      "parts"
+    ],
+    "core_calculation": [
+      "primitive",
+      "experiment-primitive"
+    ],
+    "loophole": [
+      "game",
+      "experiment-check"
+    ],
+    "modern_comparison": [
+      "primitive-explanation",
+      "substitution-explanation",
+      "parts"
+    ],
+    "explanation": [
+      "history-explanation",
+      "symbol-explanation",
+      "primitive-explanation",
+      "rules-explanation",
+      "substitution-explanation",
+      "parts-explanation",
+      "return"
+    ],
+    "completion": [
+      "return",
+      "completion"
+    ],
+    "frontier_cards": [
+      "frontier-P1",
+      "frontier-P2",
+      "frontier-P3"
+    ]
+  },
+  "learning_design": {
+    "experiments": [
+      {
+        "id": "E01",
+        "task_cells": [
+          "history"
+        ],
+        "code_cells": [
+          "experiment-history"
+        ],
+        "explanation_cells": [
+          "history-explanation"
+        ]
+      },
+      {
+        "id": "E02",
+        "task_cells": [
+          "symbol"
+        ],
+        "code_cells": [
+          "experiment-symbol"
+        ],
+        "explanation_cells": [
+          "symbol-explanation"
+        ]
+      },
+      {
+        "id": "E03",
+        "task_cells": [
+          "primitive"
+        ],
+        "code_cells": [
+          "experiment-primitive"
+        ],
+        "explanation_cells": [
+          "primitive-explanation"
+        ]
+      },
+      {
+        "id": "E04",
+        "task_cells": [
+          "rules"
+        ],
+        "code_cells": [
+          "experiment-rules"
+        ],
+        "explanation_cells": [
+          "rules-explanation"
+        ]
+      },
+      {
+        "id": "E05",
+        "task_cells": [
+          "substitution"
+        ],
+        "code_cells": [
+          "experiment-substitution"
+        ],
+        "explanation_cells": [
+          "substitution-explanation"
+        ]
+      },
+      {
+        "id": "E06",
+        "task_cells": [
+          "parts"
+        ],
+        "code_cells": [
+          "experiment-parts"
+        ],
+        "explanation_cells": [
+          "parts-explanation"
+        ]
+      },
+      {
+        "id": "E07",
+        "task_cells": [
+          "game"
+        ],
+        "code_cells": [
+          "experiment-check"
+        ],
+        "explanation_cells": [
+          "return"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "id": "S01",
+        "cell_ids": [
+          "opening",
+          "history",
+          "experiment-history",
+          "history-explanation"
+        ],
+        "experiment_ids": [
+          "E01"
+        ]
+      },
+      {
+        "id": "S02",
+        "cell_ids": [
+          "symbol",
+          "experiment-symbol",
+          "symbol-explanation"
+        ],
+        "experiment_ids": [
+          "E02"
+        ]
+      },
+      {
+        "id": "S03",
+        "cell_ids": [
+          "primitive",
+          "experiment-primitive",
+          "primitive-explanation"
+        ],
+        "experiment_ids": [
+          "E03"
+        ]
+      },
+      {
+        "id": "S04",
+        "cell_ids": [
+          "rules",
+          "experiment-rules",
+          "rules-explanation"
+        ],
+        "experiment_ids": [
+          "E04"
+        ]
+      },
+      {
+        "id": "S05",
+        "cell_ids": [
+          "substitution",
+          "experiment-substitution",
+          "substitution-explanation"
+        ],
+        "experiment_ids": [
+          "E05"
+        ]
+      },
+      {
+        "id": "S06",
+        "cell_ids": [
+          "parts",
+          "experiment-parts",
+          "parts-explanation"
+        ],
+        "experiment_ids": [
+          "E06"
+        ]
+      },
+      {
+        "id": "S07",
+        "cell_ids": [
+          "game",
+          "experiment-check",
+          "return",
+          "completion"
+        ],
+        "experiment_ids": [
+          "E07"
+        ]
+      }
+    ],
+    "models": {
+      "entry": "E03",
+      "deep": [
+        "E05",
+        "E06"
+      ]
+    }
+  },
+  "interactive_models": {
+    "entry": "I4-1b",
+    "deep": [
+      "I4-1c",
+      "I4-1d"
+    ]
+  },
+  "reference_mode": "github",
+  "publication": {
+    "repository": "https://github.com/chengqian212/xin-gaoshu-yuanliu",
+    "branch": "main",
+    "unit_path": "N4-1",
+    "pages_base": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N4-1/",
+    "raw_base": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N4-1/"
+  }
+}

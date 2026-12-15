@@ -8,5 +8,7 @@
   "raw_base": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/5965d765e20754cc297e25ef35f2639fca9272c3/N7-4/",
   "blob_base": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/",
   "asset_commit": "5965d765e20754cc297e25ef35f2639fca9272c3",
-  "version": "R4.1-GitHub-20261215"
+  "version": "R4.1-GitHub-20261215",
+  "status": "published_verified",
+  "lesson_content_commit": "97cb5bf5bcd6c800e3d818c6518f6037fb3a3744"
 }

@@ -8,7 +8,7 @@
     "判分方式": "纸笔与折叠解释自查，不自动判分或纳入通过数",
     "参考解法": "题旁三层提示或卡内参考解释；比较理由与模型条件",
     "资源": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/notebook/N7-4_%E7%8B%90%E7%8B%B8%E4%B8%8E%E5%85%94%E5%AD%90.ipynb；https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/%E7%B4%A0%E6%9D%90%E6%B8%85%E5%8D%95.json",
-    "来源与更新时间": "2026-12-15；Lotka不用于此题；Volterra1926第559页鱼获背景；比例例子为自编；实际定位见制作材料/R4来源与教学核对.md",
+    "来源与更新时间": "2026-12-15；Lotka不用于此题；Volterra1926第559页鱼获背景；比例例子为自编；原始文献链接见Notebook参考文献，课堂设定见题面及计算代码",
     "状态": "GitHub发布版",
     "过程文档要求": "保留自己的判断、检验结果及解释即可"
   },
@@ -21,7 +21,7 @@
     "判分方式": "纸笔与折叠解释自查，不自动判分或纳入通过数",
     "参考解法": "题旁三层提示或卡内参考解释；比较理由与模型条件",
     "资源": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/notebook/N7-4_%E7%8B%90%E7%8B%B8%E4%B8%8E%E5%85%94%E5%AD%90.ipynb；https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/%E7%B4%A0%E6%9D%90%E6%B8%85%E5%8D%95.json",
-    "来源与更新时间": "2026-12-15；现代配对简化，Volterra1926第558页双方相遇假设；实际定位见制作材料/R4来源与教学核对.md",
+    "来源与更新时间": "2026-12-15；现代配对简化，Volterra1926第558页双方相遇假设；原始文献链接见Notebook参考文献，课堂设定见题面及计算代码",
     "状态": "GitHub发布版",
     "过程文档要求": "保留自己的判断、检验结果及解释即可"
   },
@@ -34,7 +34,7 @@
     "判分方式": "纸笔与折叠解释自查，不自动判分或纳入通过数",
     "参考解法": "题旁三层提示或卡内参考解释；比较理由与模型条件",
     "资源": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/notebook/N7-4_%E7%8B%90%E7%8B%B8%E4%B8%8E%E5%85%94%E5%AD%90.ipynb；https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/%E7%B4%A0%E6%9D%90%E6%B8%85%E5%8D%95.json",
-    "来源与更新时间": "2026-12-15；现代方程逐项代入，自编参数；实际定位见制作材料/R4来源与教学核对.md",
+    "来源与更新时间": "2026-12-15；现代方程逐项代入，自编参数；原始文献链接见Notebook参考文献，课堂设定见题面及计算代码",
     "状态": "GitHub发布版",
     "过程文档要求": "保留自己的判断、检验结果及解释即可"
   },
@@ -47,7 +47,7 @@
     "判分方式": "纸笔与折叠解释自查，不自动判分或纳入通过数",
     "参考解法": "题旁三层提示或卡内参考解释；比较理由与模型条件",
     "资源": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/notebook/N7-4_%E7%8B%90%E7%8B%B8%E4%B8%8E%E5%85%94%E5%AD%90.ipynb；https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/%E7%B4%A0%E6%9D%90%E6%B8%85%E5%8D%95.json",
-    "来源与更新时间": "2026-12-15；现代欧拉教学对照，自编；实际定位见制作材料/R4来源与教学核对.md",
+    "来源与更新时间": "2026-12-15；现代欧拉教学对照，自编；原始文献链接见Notebook参考文献，课堂设定见题面及计算代码",
     "状态": "GitHub发布版",
     "过程文档要求": "保留自己的判断、检验结果及解释即可"
   },
@@ -60,7 +60,7 @@
     "判分方式": "纸笔与折叠解释自查，不自动判分或纳入通过数",
     "参考解法": "题旁三层提示或卡内参考解释；比较理由与模型条件",
     "资源": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/notebook/N7-4_%E7%8B%90%E7%8B%B8%E4%B8%8E%E5%85%94%E5%AD%90.ipynb；https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/%E7%B4%A0%E6%9D%90%E6%B8%85%E5%8D%95.json",
-    "来源与更新时间": "2026-12-15；本单元默认模型数值计算，不是历史测量；实际定位见制作材料/R4来源与教学核对.md",
+    "来源与更新时间": "2026-12-15；本单元默认模型数值计算，不是历史测量；原始文献链接见Notebook参考文献，课堂设定见题面及计算代码",
     "状态": "GitHub发布版",
     "过程文档要求": "保留自己的判断、检验结果及解释即可"
   },
@@ -73,7 +73,7 @@
     "判分方式": "纸笔与折叠解释自查，不自动判分或纳入通过数",
     "参考解法": "题旁三层提示或卡内参考解释；比较理由与模型条件",
     "资源": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/notebook/N7-4_%E7%8B%90%E7%8B%B8%E4%B8%8E%E5%85%94%E5%AD%90.ipynb；https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/%E7%B4%A0%E6%9D%90%E6%B8%85%E5%8D%95.json",
-    "来源与更新时间": "2026-12-15；Volterra1926第558—559页比例移走影响；实际定位见制作材料/R4来源与教学核对.md",
+    "来源与更新时间": "2026-12-15；Volterra1926第558—559页比例移走影响；原始文献链接见Notebook参考文献，课堂设定见题面及计算代码",
     "状态": "GitHub发布版",
     "过程文档要求": "保留自己的判断、检验结果及解释即可"
   },
@@ -86,7 +86,7 @@
     "判分方式": "纸笔与折叠解释自查，不自动判分或纳入通过数",
     "参考解法": "题旁三层提示或卡内参考解释；比较理由与模型条件",
     "资源": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/notebook/N7-4_%E7%8B%90%E7%8B%B8%E4%B8%8E%E5%85%94%E5%AD%90.ipynb；https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/%E7%B4%A0%E6%9D%90%E6%B8%85%E5%8D%95.json",
-    "来源与更新时间": "2026-12-15；Lorenz1963摘要与对流方程，参数10,28,8/3演示；实际定位见制作材料/R4来源与教学核对.md",
+    "来源与更新时间": "2026-12-15；Lorenz1963摘要与对流方程，参数10,28,8/3演示；原始文献链接见Notebook参考文献，课堂设定见题面及计算代码",
     "状态": "GitHub发布版",
     "过程文档要求": "保留自己的判断、检验结果及解释即可"
   },
@@ -99,7 +99,7 @@
     "判分方式": "纸笔与折叠解释自查，不自动判分或纳入通过数",
     "参考解法": "题旁三层提示或卡内参考解释；比较理由与模型条件",
     "资源": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/notebook/N7-4_%E7%8B%90%E7%8B%B8%E4%B8%8E%E5%85%94%E5%AD%90.ipynb；https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-4/%E7%B4%A0%E6%9D%90%E6%B8%85%E5%8D%95.json",
-    "来源与更新时间": "2026-12-15；Chen等2018初版摘要、第一节与第五节；小型旋转数据为自编；实际定位见制作材料/R4来源与教学核对.md",
+    "来源与更新时间": "2026-12-15；Chen等2018初版摘要、第一节与第五节；小型旋转数据为自编；原始文献链接见Notebook参考文献，课堂设定见题面及计算代码",
     "状态": "GitHub发布版",
     "过程文档要求": "保留自己的判断、检验结果及解释即可"
   }

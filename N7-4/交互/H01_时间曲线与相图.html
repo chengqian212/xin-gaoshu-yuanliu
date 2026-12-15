@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>时间曲线与相图同步</title><link rel="stylesheet" href="R4样式.css"></head><body data-page="H01">
+<h1>时间曲线与相图同步</h1>
+<p>同一时刻，左图读出兔量、狐量两个数，右图把它们合成一个点。右图横轴是兔量，不是时间；两图均按百只计数。</p>
+<div class="legend"><span class="rabbit">蓝线：兔子</span><span class="fox">橙线：狐狸</span><span>绿线：两种数量的组合</span></div>
+<div class="panels"><section class="panel"><h2>随时间读取两种数量</h2><div id="timeplot"></div></section><section class="panel"><h2>同一对数量组成一个点</h2><div id="phaseplot"></div></section></div>
+<label for="time">共同时间滑块</label><br><input id="time" type="range" min="0" max="300" step="1" value="0"><button id="reset">回到起点</button><output id="readout" aria-live="polite"></output>
+<p>点向右表示兔子增多，向上表示狐狸增多；向左上表示兔子减少、狐狸增加。小箭头表示时间向前时的方向。轨迹不是动物在地面走的路线。</p>
+<p>条件：起初150只兔子、50只狐狸，四个生物参数均为1；欧拉步长0.01年，与正文N02相同。</p>
+<script src="R4数据.js"></script><script src="R4图表.js"></script></body></html>

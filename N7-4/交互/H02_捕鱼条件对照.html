@@ -1,0 +1,8 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>捕鱼条件对照</title><link rel="stylesheet" href="R4样式.css"></head><body data-page="H02">
+<h1>捕鱼条件对照</h1>
+<p>比较从同一起点出发的两种情景：有捕捞、停止捕捞。两种情景均从150只猎物鱼、50只捕食鱼开始，其他生物参数都为1。这不是沿一条轨迹中途停捕。</p>
+<button data-q=".2" aria-pressed="true">有捕捞（每年0.2）</button><button data-q="0" aria-pressed="false">停止捕捞（0）</button><button id="reset">恢复有捕捞</button>
+<p id="selected" aria-live="polite"></p><div class="legend"><span class="rabbit">蓝线：猎物鱼</span><span class="fox">橙线：捕食鱼</span></div>
+<div class="panels"><section class="panel"><h2>所选条件的数量曲线</h2><div id="fishingplot"></div><p id="period"></p></section><section class="panel"><h2>完整一轮的平均数量</h2><table><thead><tr><th>条件</th><th>猎物（只）</th><th>捕食鱼（只）</th></tr></thead><tbody id="means"></tbody></table><p>每种条件分别取自己的完整一轮，按相同时间间隔取样求平均。平均比较避开了只挑某一天的影响。</p></section></div>
+<p>停止捕鱼既少移走猎物，也少移走捕食鱼；捕食压力随之改变。结合时间曲线和平均数解释结果。模型中的平均份额，不等于每天渔获中的比例。</p>
+<script src="R4数据.js"></script><script src="R4图表.js"></script></body></html>

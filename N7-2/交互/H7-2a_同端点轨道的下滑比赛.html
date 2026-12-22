@@ -1,0 +1,66 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同端点轨道的下滑比赛</title>
+<style>
+*{box-sizing:border-box}body{max-width:1100px;margin:24px auto;padding:0 18px;font:17px/1.65 system-ui,"Microsoft YaHei",sans-serif;color:#203846;background:#fafcfd}h1{font-size:27px;margin-bottom:6px}button,select,input{font:inherit}button{border:0;background:#256958;color:white;padding:8px 16px;border-radius:6px;cursor:pointer}button:disabled{opacity:.45}select{padding:7px}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:12px 0}.layout{display:grid;grid-template-columns:2fr 1fr;gap:20px;align-items:start}canvas{width:100%;height:360px;background:white;border:1px solid #cad8df;border-radius:8px}table{border-collapse:collapse;width:100%}td,th{text-align:left;border-bottom:1px solid #dbe5ea;padding:10px 5px}.muted{color:#607780;font-size:15px}.box{background:#edf5f1;padding:16px;border-radius:8px}[hidden]{display:none!important}input[type=range]{width:100%}@media(max-width:700px){body{margin:12px auto;padding:0 12px}h1{font-size:23px}.layout{grid-template-columns:1fr}canvas{height:300px}}
+</style></head><body>
+<h1>同端点轨道的下滑比赛</h1>
+<p>三条轨道，同起点、同终点、从静止出发。理想滑块，无摩擦和空气阻力。</p>
+<div class="row"><label>落差 <select id="height" aria-label="落差"><option value="0.5">0.5米</option><option value="1" selected>1米</option><option value="2">2米</option></select></label><span class="muted">横向间距固定；三条轨道一起更新。</span></div>
+<section id="prediction" class="box">
+<strong>预测题环节 · 7-2-E1</strong>
+<p>你认为A直线、B圆弧、C曲线中谁最快？先在纸上记一句理由，再选择。</p>
+<div class="row"><label>我的预测 <select id="guess" aria-label="我的预测"><option value="">请选择</option><option value="1">A轨</option><option value="2">B轨</option><option value="3">C轨</option></select></label><button id="enter">记录预测，进入比赛</button></div>
+<p id="message" aria-live="polite">预测后再看运动与用时。</p>
+</section>
+<div class="layout"><canvas id="race" aria-label="三条轨道与滑块位置"></canvas>
+<section><p>A：直线<br>B：起点切线竖直向下的圆弧<br><span id="cname">C：待比较曲线</span></p>
+<div id="results" hidden><strong id="clock">共同时间：0.000秒</strong><table><thead><tr><th>轨道</th><th>到达时刻</th></tr></thead><tbody id="times"></tbody></table><p class="muted">未到达时暂不揭晓最终用时。</p></div>
+</section></div>
+<section id="controls" hidden>
+<div class="row"><button id="play">播放</button><button id="pause">暂停</button><button id="back">回到起点</button><button id="reset">重新预测</button><label>播放速度 <select id="rate" aria-label="播放速度"><option value="0.25" selected>慢放4倍</option><option value="1">正常</option></select></label></div>
+<label>共同时间位置 <input id="scrub" aria-label="共同时间位置" type="range" min="0" max="1" step="0.001" value="0"></label>
+</section>
+<h2>主要观察内容</h2><p>先看同一时刻的位置，再看各自到达时刻。回到Notebook第二幕，计算各小段的时间；本页帮助看运动，不代替正文的计算。</p>
+<script src="H7-2a_轨道数据.js"></script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id), canvas=el("race"), ctx=canvas.getContext("2d");
+let tracks, now=0, running=false, entered=false, last=0, frame=0;
+const colors=["#527a91","#d99441","#298974"];
+function data(){return RACE_DATA[el("height").value];}
+function setData(){cancelAnimationFrame(frame);tracks=data();now=0;running=false;last=0;entered=false;el("prediction").hidden=false;el("controls").hidden=true;el("results").hidden=true;el("guess").value="";el("message").textContent="预测后再看运动与用时。";el("cname").textContent="C：待比较曲线";el("scrub").max=String(Math.max(...tracks.map(t=>t.time.at(-1))));el("scrub").value=0;draw();}
+function position(tr,t){
+ if(t<=0)return [tr.x[0],tr.h[0]];
+ let j=tr.time.findIndex(q=>q>=t);
+ if(j<0)return [tr.x.at(-1),tr.h.at(-1)];
+ let a=(t-tr.time[j-1])/(tr.time[j]-tr.time[j-1]);
+ return [tr.x[j-1]+a*(tr.x[j]-tr.x[j-1]),tr.h[j-1]+a*(tr.h[j]-tr.h[j-1])];
+}
+function draw(){
+ const r=canvas.getBoundingClientRect(),dpr=devicePixelRatio||1;
+ canvas.width=r.width*dpr;canvas.height=r.height*dpr;ctx.scale(dpr,dpr);
+ const maxH=Math.max(...tracks.flatMap(t=>t.h)),L=Math.PI/2,pad=38;
+ const scale=Math.min((r.width-2*pad)/L,(r.height-2*pad)/maxH);
+ const X=x=>pad+x*scale,Y=h=>pad+h*scale;
+ ctx.clearRect(0,0,r.width,r.height);ctx.font="15px system-ui";
+ tracks.forEach((tr,i)=>{
+  ctx.strokeStyle=colors[i];ctx.lineWidth=3;ctx.beginPath();tr.x.forEach((x,j)=>j?ctx.lineTo(X(x),Y(tr.h[j])):ctx.moveTo(X(x),Y(tr.h[j])));ctx.stroke();
+  const p=position(tr,now);ctx.beginPath();ctx.arc(X(p[0]),Y(p[1]),6,0,2*Math.PI);ctx.fillStyle=colors[i];ctx.fill();
+  const j=Math.floor(tr.x.length*(.33+i*.14));ctx.fillText("ABC"[i],X(tr.x[j])+8,Y(tr.h[j])-8);
+ });
+ ctx.fillStyle="#203846";ctx.fillText("O 起点",pad,23);ctx.fillText("D 终点",X(L)-50,Y(Number(el("height").value))+25);
+ if(entered){el("clock").textContent="共同时间："+now.toFixed(3)+"秒";
+  el("times").innerHTML=tracks.map((tr,i)=>"<tr><td>"+"ABC"[i]+"</td><td>"+(now+1e-8>=tr.time.at(-1)?tr.time.at(-1).toFixed(3)+"秒":"未到达")+"</td></tr>").join("");
+  if(now>=Math.max(...tracks.map(t=>t.time.at(-1)))-1e-7)el("cname").textContent="C：旋轮线段（名称见正文第二幕）";
+ }
+ el("scrub").value=now;
+}
+el("enter").onclick=()=>{if(!el("guess").value){el("message").textContent="请先选择一条轨道，记录你的预测。";return;}entered=true;el("prediction").hidden=true;el("controls").hidden=false;el("results").hidden=false;draw();};
+function tick(stamp){if(!running)return;if(last)now+=(stamp-last)/1000*Number(el("rate").value);last=stamp;const end=Number(el("scrub").max);if(now>=end){now=end;running=false;}draw();if(running)frame=requestAnimationFrame(tick);}
+el("play").onclick=()=>{if(!entered)return;if(now>=Number(el("scrub").max))now=0;if(!running){running=true;last=0;frame=requestAnimationFrame(tick);}};
+el("pause").onclick=()=>{running=false;cancelAnimationFrame(frame);};
+el("back").onclick=()=>{running=false;cancelAnimationFrame(frame);now=0;el("cname").textContent="C：待比较曲线";draw();};
+el("reset").onclick=setData;el("height").onchange=setData;
+el("scrub").oninput=()=>{running=false;cancelAnimationFrame(frame);now=Number(el("scrub").value);draw();};
+window.addEventListener("resize",draw);setData();
+</script></body></html>

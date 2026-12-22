@@ -7793,7 +7793,27 @@ a.anchor-link {
     white-space: normal;
   }
 </style>
-<!-- End of mermaid configuration --></head>
+<!-- End of mermaid configuration -->
+<style id="n72-reading-style">
+body {font-family:system-ui,"Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:#233142}
+.jp-Notebook {max-width:1080px;margin:auto;padding:24px}
+.jp-MarkdownOutput {font-size:17px;line-height:1.85}
+.jp-MarkdownOutput h2 {font-size:25px;margin-top:1.4em}
+.jp-MarkdownOutput h3 {font-size:21px}
+.jp-MarkdownOutput img {max-width:100%;height:auto;display:block;margin:18px auto}
+.jp-MarkdownOutput details {margin:10px 0;padding:7px 12px;border:1px solid #d5e0e6;border-radius:6px}
+.jp-MarkdownOutput summary {cursor:pointer;font-size:inherit;font-weight:600}
+.jp-MarkdownOutput details p {margin:12px 0 4px}
+.jp-MarkdownOutput table {font-size:16px;line-height:1.7;display:block;overflow-x:auto}
+.jp-MarkdownOutput .MathJax_Display {max-width:100%;overflow-x:auto;overflow-y:hidden;padding:6px 0}
+.jp-InputArea-editor {overflow-x:auto}
+@media(max-width:650px) {
+ .jp-Notebook {padding:10px 4px}
+ .jp-MarkdownOutput {font-size:16px}
+ .jp-MarkdownOutput h2 {font-size:22px}
+}
+</style>
+</head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light">
 <main>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=r7-opening">
@@ -7960,18 +7980,26 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="%E7%AC%AC%E4%BA%8C%E5%B9%95%E3%80%80%E5%8F%98%E9%80%9F%E8%AE%A1%E6%97%B6%E4%B8%8E%E4%BC%AF%E5%8A%AA%E5%88%A9%E7%9A%84%E5%88%86%E5%B1%82%E6%80%9D%E8%B7%AF">第二幕　变速计时与伯努利的分层思路<a class="anchor-link" href="#%E7%AC%AC%E4%BA%8C%E5%B9%95%E3%80%80%E5%8F%98%E9%80%9F%E8%AE%A1%E6%97%B6%E4%B8%8E%E4%BC%AF%E5%8A%AA%E5%88%A9%E7%9A%84%E5%88%86%E5%B1%82%E6%80%9D%E8%B7%AF">¶</a></h2><p>匀速时，时间等于路长除以速度。速度变化时，就把路切成小段，各段先用一个大致速度计时，再相加。</p>
-<p>例如，两段路各长$1$米，第一段匀速$1$米每秒，第二段匀速$2$米每秒，用时为
-$$\frac{1}{1}+\frac{1}{2}=1.5\ \text{秒}$$。
-这是说明办法的小例子；真实下滑的速度连续变化。</p>
+<p>例如，两段路各长$1$米，第一段匀速$1$米每秒，第二段匀速$2$米每秒，用时为</p>
+<p>$$
+\frac{1}{1}+\frac{1}{2}=1.5\ \text{秒}
+$$</p>
+<p>这是说明办法的小例子；真实下滑的速度连续变化。</p>
 <p><img alt="下降高度、沿路小段和速度方向" src="https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_speed.png"/></p>
-<p>$h$是相对起点下降的高度，$v$是速度大小，$g$是重力加速度。回顾高中物理的<strong>机械能守恒</strong>：滑块从静止出发，轨道支持力不做功，又没有摩擦和空气阻力，因此减少的重力势能变成动能：
-$$mgh=\frac{1}{2}mv^2,\qquad v=\sqrt{2gh}$$。
-所以无阻力、静止出发时，下降同样高度，速度大小相同；方向仍沿各自轨道。</p>
-<p>沿路走过的长度记$s$，总长记$\ell$。短路段写$ds$，短时间写$dt$：
-$$dt=\frac{ds}{v(s)},\qquad
-T=\int_0^\ell\frac{1}{v(s)}\,ds
-=\int_0^\ell\frac{1}{\sqrt{2g\,h(s)}}\,ds$$。
-$\int$表示连续累加，从$s=0$加到$s=\ell$；$h(s)$是走到该处时下降的高度。分得更细，便更能描述速度变化。起点速度为零，这里的积分要从起点之后取极限，总时间仍可能有限；程序会处理，不直接除以零。</p>
+<p>$h$是相对起点下降的高度，$v$是速度大小，$g$是重力加速度。回顾高中物理的<strong>机械能守恒</strong>：滑块从静止出发，轨道支持力不做功，又没有摩擦和空气阻力，因此减少的重力势能变成动能：</p>
+<p>$$
+mgh=\frac{1}{2}mv^2,\qquad v=\sqrt{2gh}
+$$</p>
+<p>所以无阻力、静止出发时，下降同样高度，速度大小相同；方向仍沿各自轨道。</p>
+<p>沿路走过的长度记$s$，总长记$\ell$。短路段写$ds$，短时间写$dt$：</p>
+<p>$$
+\begin{aligned}
+dt&amp;=\frac{ds}{v(s)},\\
+T&amp;=\int_0^\ell\frac{1}{v(s)}\,ds\\
+&amp;=\int_0^\ell\frac{1}{\sqrt{2g\,h(s)}}\,ds
+\end{aligned}
+$$</p>
+<p>$\int$表示连续累加，从$s=0$加到$s=\ell$；$h(s)$是走到该处时下降的高度。分得更细，便更能描述速度变化。起点速度为零，这里的积分要从起点之后取极限，总时间仍可能有限；程序会处理，不直接除以零。</p>
 <h3 id="%E4%BB%A3%E7%A0%81%E5%AE%9E%E9%AA%8C-B1%E3%80%80%E5%88%86%E6%AE%B5%E8%AE%A1%E7%AE%97%E4%B8%8B%E6%BB%91%E6%97%B6%E9%97%B4">代码实验 B1　分段计算下滑时间<a class="anchor-link" href="#%E4%BB%A3%E7%A0%81%E5%AE%9E%E9%AA%8C-B1%E3%80%80%E5%88%86%E6%AE%B5%E8%AE%A1%E7%AE%97%E4%B8%8B%E6%BB%91%E6%97%B6%E9%97%B4">¶</a></h3><h3 id="%E6%A0%B8%E5%BF%83%E8%AE%A1%E7%AE%97-7-2-C1%E3%80%80%E4%B8%89%E4%B8%AA%E5%B0%8F%E6%AE%B5%E7%9A%84%E6%97%B6%E9%97%B4%E5%92%8C">核心计算 <code>7-2-C1</code>　三个小段的时间和<a class="anchor-link" href="#%E6%A0%B8%E5%BF%83%E8%AE%A1%E7%AE%97-7-2-C1%E3%80%80%E4%B8%89%E4%B8%AA%E5%B0%8F%E6%AE%B5%E7%9A%84%E6%97%B6%E9%97%B4%E5%92%8C">¶</a></h3><p>运行下一格，先看A轨分成$3$段的表格。表中是各段路长和中点速度，将中点速度当作这一段的大致速度。</p>
 <ol>
 <li>用计算器分别算“该段路长除以该段速度”。</li>
@@ -8114,37 +8142,62 @@ $\int$表示连续累加，从$s=0$加到$s=\ell$；$h(s)$是走到该处时下�
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E4%BB%8E%E5%8F%97%E5%8A%9B%E5%88%B0%E4%B8%80%E9%98%B6%E7%BA%BF%E6%80%A7%E6%96%B9%E7%A8%8B">从受力到一阶线性方程<a class="anchor-link" href="#%E4%BB%8E%E5%8F%97%E5%8A%9B%E5%88%B0%E4%B8%80%E9%98%B6%E7%BA%BF%E6%80%A7%E6%96%B9%E7%A8%8B">¶</a></h3><p>高中已经知道$a$是加速度，现在把它写成速度对时间的导数$v'=\frac{dv}{dt}$。刚才的牛顿第二定律便写成
-$$mv'=mg-mkv,$$
-约去质量，得到要用同济7.4求解的方程
-$$v'+kv=g$$。
-它属于<strong>一阶线性微分方程</strong>
-$$y'+P(t)y=Q(t)$$。
-未知函数及其一阶导数只以一次形式出现，$P,Q$是已知函数。本例未知函数为$v(t)$，$P=k,Q=g$。右边为零叫齐次线性方程；右边不恒为零叫非齐次线性方程。</p>
-<h3 id="%E5%B8%B8%E6%95%B0%E5%8F%98%E6%98%93%E6%B3%95">常数变易法<a class="anchor-link" href="#%E5%B8%B8%E6%95%B0%E5%8F%98%E6%98%93%E6%B3%95">¶</a></h3><p>先处理$v'+kv=0$。回顾指数求导：
-$$\frac{d}{dt}e^{-kt}=-ke^{-kt}$$，
-所以$v=Ce^{-kt}$满足这个齐次方程，$C$是任意常数。</p>
+<h3 id="%E4%BB%8E%E5%8F%97%E5%8A%9B%E5%88%B0%E4%B8%80%E9%98%B6%E7%BA%BF%E6%80%A7%E6%96%B9%E7%A8%8B">从受力到一阶线性方程<a class="anchor-link" href="#%E4%BB%8E%E5%8F%97%E5%8A%9B%E5%88%B0%E4%B8%80%E9%98%B6%E7%BA%BF%E6%80%A7%E6%96%B9%E7%A8%8B">¶</a></h3><p>高中已经知道$a$是加速度，现在把它写成速度对时间的导数$v'=\frac{dv}{dt}$。刚才的牛顿第二定律便写成</p>
+<p>$$
+mv'=mg-mkv,
+$$</p>
+<p>约去质量，得到要用同济7.4求解的方程</p>
+<p>$$
+v'+kv=g
+$$</p>
+<p>它属于<strong>一阶线性微分方程</strong></p>
+<p>$$
+y'+P(t)y=Q(t)
+$$</p>
+<p>未知函数及其一阶导数只以一次形式出现，$P,Q$是已知函数。本例未知函数为$v(t)$，$P=k,Q=g$。右边为零叫齐次线性方程；右边不恒为零叫非齐次线性方程。</p>
+<h3 id="%E5%B8%B8%E6%95%B0%E5%8F%98%E6%98%93%E6%B3%95">常数变易法<a class="anchor-link" href="#%E5%B8%B8%E6%95%B0%E5%8F%98%E6%98%93%E6%B3%95">¶</a></h3><p>先处理$v'+kv=0$。回顾指数求导：</p>
+<p>$$
+\frac{d}{dt}e^{-kt}=-ke^{-kt}
+$$</p>
+<p>所以$v=Ce^{-kt}$满足这个齐次方程，$C$是任意常数。</p>
 <p><img alt="把常数改成函数，再展开求导" src="https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_linear_method.png"/></p>
-<p>右边有$g$时，尝试将固定的$C$换成随时间变化的$u(t)$：
-$$v=u(t)e^{-kt}$$。
-这叫<strong>常数变易法</strong>。回顾乘积求导$(ab)'=a'b+ab'$，代入：
-$$v'+kv=u'e^{-kt}-ku e^{-kt}+ku e^{-kt}=g$$。
-圈出相消的两项，只剩$u'e^{-kt}=g$。乘以$e^{kt}$：
-$$u'=ge^{kt},\qquad u=\int ge^{kt}\,dt=\frac{g}{k}e^{kt}+C$$。
-这里积分是在找导数为$ge^{kt}$的函数。换回$v$：
-$$v=\frac{g}{k}+Ce^{-kt}$$。</p>
+<p>右边有$g$时，尝试将固定的$C$换成随时间变化的$u(t)$：</p>
+<p>$$
+v=u(t)e^{-kt}
+$$</p>
+<p>这叫<strong>常数变易法</strong>。回顾乘积求导$(ab)'=a'b+ab'$，代入：</p>
+<p>$$
+v'+kv=u'e^{-kt}-ku e^{-kt}+ku e^{-kt}=g
+$$</p>
+<p>圈出相消的两项，只剩$u'e^{-kt}=g$。乘以$e^{kt}$：</p>
+<p>$$
+\begin{aligned}
+u'&amp;=ge^{kt},\\
+u&amp;=\int ge^{kt}\,dt=\frac{g}{k}e^{kt}+C
+\end{aligned}
+$$</p>
+<p>这里积分是在找导数为$ge^{kt}$的函数。换回$v$：</p>
+<p>$$
+v=\frac{g}{k}+Ce^{-kt}
+$$</p>
 <h3 id="%E5%88%9D%E5%A7%8B%E6%9D%A1%E4%BB%B6%E7%A1%AE%E5%AE%9A%E5%85%B7%E4%BD%93%E8%BF%90%E5%8A%A8">初始条件确定具体运动<a class="anchor-link" href="#%E5%88%9D%E5%A7%8B%E6%9D%A1%E4%BB%B6%E7%A1%AE%E5%AE%9A%E5%85%B7%E4%BD%93%E8%BF%90%E5%8A%A8">¶</a></h3><p>固定$g=9.8,k=1$。现在自己令$t=0$，用$e^0=1$，分别把$v(0)=0$和$v(0)=20$代入。只需解$0=9.8+C$和$20=9.8+C$。</p>
-<p>含$C$的是<strong>通解</strong>；初始条件确定$C$，就得到这次运动的具体解。一般初速度$v_0$给出
-$$v(t)=\frac{g}{k}+\left(v_0-\frac{g}{k}\right)e^{-kt}$$。</p>
+<p>含$C$的是<strong>通解</strong>；初始条件确定$C$，就得到这次运动的具体解。一般初速度$v_0$给出</p>
+<p>$$
+v(t)=\frac{g}{k}+\left(v_0-\frac{g}{k}\right)e^{-kt}
+$$</p>
 <h3 id="%E5%88%9D%E5%A7%8B%E5%B7%AE%E5%BC%82%E6%80%8E%E6%A0%B7%E9%9A%8F%E6%97%B6%E9%97%B4%E5%8F%98%E5%8C%96">初始差异怎样随时间变化<a class="anchor-link" href="#%E5%88%9D%E5%A7%8B%E5%B7%AE%E5%BC%82%E6%80%8E%E6%A0%B7%E9%9A%8F%E6%97%B6%E9%97%B4%E5%8F%98%E5%8C%96">¶</a></h3><p>将从$20$和从$0$出发的两个解分别记为$v_1(t)$、$v_2(t)$，令$d(t)=v_1(t)-v_2(t)$：</p>
-<p>$$d(t)=20e^{-kt}$$。</p>
+<p>$$
+d(t)=20e^{-kt}
+$$</p>
 <p>也可以把两次的方程直接相减：相同的$g$消掉，得到$d'+kd=0$。这说明<strong>两次非齐次方程的解之差，满足对应的齐次方程</strong>，正好呼应刚学过的解的结构。</p>
 <p>现在自己求差值减半的时间$T$：</p>
-<p>$$20e^{-kT}=10
-\quad\Longrightarrow\quad
--kT=\ln\frac{1}{2}=-\ln2
-\quad\Longrightarrow\quad
-T=\frac{\ln2}{k}$$。</p>
+<p>$$
+\begin{aligned}
+20e^{-kT}&amp;=10,\\
+-kT&amp;=\ln\frac{1}{2}=-\ln2,\\
+T&amp;=\frac{\ln2}{k}
+\end{aligned}
+$$</p>
 <p>这里用到高中数学的指数与对数关系，新增的是速度差满足的方程。一般初始差值只要非零，约去它以后也会得到同一个减半时间。</p>
 <h3 id="%E4%BB%A3%E7%A0%81%E5%AE%9E%E9%AA%8C-B2%E3%80%80%E6%A0%B8%E5%AF%B9%E9%80%9F%E5%BA%A6%E5%B7%AE%E7%9A%84%E5%87%8F%E5%8D%8A%E6%97%B6%E9%97%B4">代码实验 B2　核对速度差的减半时间<a class="anchor-link" href="#%E4%BB%A3%E7%A0%81%E5%AE%9E%E9%AA%8C-B2%E3%80%80%E6%A0%B8%E5%AF%B9%E9%80%9F%E5%BA%A6%E5%B7%AE%E7%9A%84%E5%87%8F%E5%8D%8A%E6%97%B6%E9%97%B4">¶</a></h3><p>先保留两次初速度$0$与$20$不变，运行下一格。左图是两次的速度，右图是它们的差值；根据虚线交点读出差值从$20$降到$10$的时间，与你刚算的结果比较。再只把<code>k</code>从<code>1</code>改成<code>2</code>，运行同一格，核对减半时间怎样变，并回看预测。</p>
 <p><code>k</code>单位为每秒，取$0.5$、$1$或$2$；这道活动固定两次初速度为$0$和$20$米每秒。图同时显示速度和差值，E2按纸上计算与图中交点自查，不另加自动填数题。</p>
@@ -8223,9 +8276,11 @@ T=\frac{\ln2}{k}$$。</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="%E7%AC%AC%E5%9B%9B%E5%B9%95%E3%80%80%E5%B9%B3%E6%96%B9%E9%98%BB%E5%8A%9B%E4%B8%8E%E4%BC%AF%E5%8A%AA%E5%88%A9%E6%8D%A2%E5%85%83">第四幕　平方阻力与伯努利换元<a class="anchor-link" href="#%E7%AC%AC%E5%9B%9B%E5%B9%95%E3%80%80%E5%B9%B3%E6%96%B9%E9%98%BB%E5%8A%9B%E4%B8%8E%E4%BC%AF%E5%8A%AA%E5%88%A9%E6%8D%A2%E5%85%83">¶</a></h2><h3 id="%E9%9B%85%E5%90%84%E5%B8%83%EF%BC%9A%E7%9F%A5%E9%81%93%E6%96%9C%E7%8E%87%E8%A7%84%E5%BE%8B%EF%BC%8C%E6%80%8E%E6%A0%B7%E6%89%BE%E5%9B%9E%E6%9B%B2%E7%BA%BF%EF%BC%9F">雅各布：知道斜率规律，怎样找回曲线？<a class="anchor-link" href="#%E9%9B%85%E5%90%84%E5%B8%83%EF%BC%9A%E7%9F%A5%E9%81%93%E6%96%9C%E7%8E%87%E8%A7%84%E5%BE%8B%EF%BC%8C%E6%80%8E%E6%A0%B7%E6%89%BE%E5%9B%9E%E6%9B%B2%E7%BA%BF%EF%BC%9F">¶</a></h3><p>先回看上一幕。面对$v'+kv=g$，我们先暂时去掉右边的$g$，解齐次方程，得到$v=Ce^{-kt}$；再把常数$C$换成待求函数$u(t)$：
-$$v=u(t)e^{-kt}$$。
-其中$e^{-kt}$是已经求出的部分，$u(t)$负责调整，使乘积满足原来右边有$g$的方程。这就是刚学过的常数变易法。</p>
+<h2 id="%E7%AC%AC%E5%9B%9B%E5%B9%95%E3%80%80%E5%B9%B3%E6%96%B9%E9%98%BB%E5%8A%9B%E4%B8%8E%E4%BC%AF%E5%8A%AA%E5%88%A9%E6%8D%A2%E5%85%83">第四幕　平方阻力与伯努利换元<a class="anchor-link" href="#%E7%AC%AC%E5%9B%9B%E5%B9%95%E3%80%80%E5%B9%B3%E6%96%B9%E9%98%BB%E5%8A%9B%E4%B8%8E%E4%BC%AF%E5%8A%AA%E5%88%A9%E6%8D%A2%E5%85%83">¶</a></h2><h3 id="%E9%9B%85%E5%90%84%E5%B8%83%EF%BC%9A%E7%9F%A5%E9%81%93%E6%96%9C%E7%8E%87%E8%A7%84%E5%BE%8B%EF%BC%8C%E6%80%8E%E6%A0%B7%E6%89%BE%E5%9B%9E%E6%9B%B2%E7%BA%BF%EF%BC%9F">雅各布：知道斜率规律，怎样找回曲线？<a class="anchor-link" href="#%E9%9B%85%E5%90%84%E5%B8%83%EF%BC%9A%E7%9F%A5%E9%81%93%E6%96%9C%E7%8E%87%E8%A7%84%E5%BE%8B%EF%BC%8C%E6%80%8E%E6%A0%B7%E6%89%BE%E5%9B%9E%E6%9B%B2%E7%BA%BF%EF%BC%9F">¶</a></h3><p>先回看上一幕。面对$v'+kv=g$，我们先暂时去掉右边的$g$，解齐次方程，得到$v=Ce^{-kt}$；再把常数$C$换成待求函数$u(t)$：</p>
+<p>$$
+v=u(t)e^{-kt}
+$$</p>
+<p>其中$e^{-kt}$是已经求出的部分，$u(t)$负责调整，使乘积满足原来右边有$g$的方程。这就是刚学过的常数变易法。</p>
 <p>雅各布·伯努利的笔记里，也出现过这种“把一个函数拆成两部分来找”的想法。先看看他要解决什么问题。</p>
 <p>平常给你曲线公式，你可以求各处的斜率。他研究的方向反过来：<strong>知道斜率怎样变化，能不能找回整条曲线？</strong> 要找的是整个函数。雅各布把已有问题推广，让变化率里既有未知量的一次项，又有它的幂次项，并在1695年12月公开提出挑战。他是约翰的哥哥；这件事发生在最速降线征解之前，我们在这里回看它，是因为它接得上刚学过的方法。</p>
 <p><img alt="由斜率规律寻找曲线；将未知函数写成两部分的乘积" src="https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_history_b.png"/></p>
@@ -8256,37 +8311,56 @@ $$v=u(t)e^{-kt}$$。
 <p>用手指对照两列，找出“已经求出的部分”和“还要调整的部分”。<strong>相通的想法是：先利用会解的一部分，再调整另一部分。</strong> 这里比较的是笔记中那个线性例子的做法，不能据此说雅各布已经解决了全部一般情形。</p>
 <p>那带幂次项的方程又怎么办？接下来学习另一条路线：<strong>换一种量来记录，把方程转成线性，再用刚学会的常数变易法。</strong> 莱布尼茨在1696年提出转成线性方程的思路，约翰在1697年给出了明确的幂换元。我们下面用的倒数换元属于这条路线；乘积拆分与换变量要分清。<a href="https://doi.org/10.4169/college.math.j.44.2.089">史料研究：Parker，2013，pp.90–95</a></p>
 <p>现在用一个现代运动例子看平方项怎样出现：物体水平向前滑行，给初速度后不再推。重力与支持力抵消，只看阻力怎样让它慢下来。水平滑行帮助我们单独看清平方项，是课堂采用的模型；雅各布当年研究的是前面所说的方程问题。</p>
-<p>阻力取$m(bv+cv^2)$，$b&gt;0,c\ge0$表示两种阻力强弱，单位分别为每秒、每米。向前为正：
-$$v'+bv=-cv^2$$。
-圈出新增的$v^2$：$c&gt;0$时不再线性，属于7.4的<strong>伯努利方程</strong>
-$$y'+P(t)y=Q(t)y^n,\qquad n\ne0,1$$。
-这里要找的是随时间变化的整个函数$y(t)$，而不是一个数。和前面的线性方程相比，多出的$y^n$使它通常不再线性；“伯努利方程”是这种特定形式的名称，它的特点是可以按规定的换元转回线性方程。
+<p>阻力取$m(bv+cv^2)$，$b&gt;0,c\ge0$表示两种阻力强弱，单位分别为每秒、每米。向前为正：</p>
+<p>$$
+v'+bv=-cv^2
+$$</p>
+<p>圈出新增的$v^2$：$c&gt;0$时不再线性，属于7.4的<strong>伯努利方程</strong></p>
+<p>$$
+y'+P(t)y=Q(t)y^n,\qquad n\ne0,1
+$$</p>
+<p>这里要找的是随时间变化的整个函数$y(t)$，而不是一个数。和前面的线性方程相比，多出的$y^n$使它通常不再线性；“伯努利方程”是这种特定形式的名称，它的特点是可以按规定的换元转回线性方程。
 本例$n=2,P=b,Q=-c$。$n=0$或$1$会回到线性情形。</p>
 <h3 id="%E6%A0%B8%E5%BF%83%E8%AE%A1%E7%AE%97-7-2-C2%E3%80%80%E5%B9%B3%E6%96%B9%E9%98%BB%E5%8A%9B%E5%AF%B9%E8%B7%AF%E7%A8%8B%E7%9A%84%E5%BD%B1%E5%93%8D">核心计算 <code>7-2-C2</code>　平方阻力对路程的影响<a class="anchor-link" href="#%E6%A0%B8%E5%BF%83%E8%AE%A1%E7%AE%97-7-2-C2%E3%80%80%E5%B9%B3%E6%96%B9%E9%98%BB%E5%8A%9B%E5%AF%B9%E8%B7%AF%E7%A8%8B%E7%9A%84%E5%BD%B1%E5%93%8D">¶</a></h3><p><img alt="只改变平方阻力项的两种滑行" src="https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_C2.png"/></p>
 <p><strong>预测题环节：先不运行B3。</strong> 都以$4$米每秒出发，$b=1$每秒；一种$c=0$，另一种$c=0.25$每米。猜前$1$秒谁走得更远，记录理由。先跟着换元，再检验。</p>
 <h3 id="%E6%8A%8A%E9%80%9F%E5%BA%A6%E6%8D%A2%E6%88%90%E5%80%92%E6%95%B0">把速度换成倒数<a class="anchor-link" href="#%E6%8A%8A%E9%80%9F%E5%BA%A6%E6%8D%A2%E6%88%90%E5%80%92%E6%95%B0">¶</a></h3><p>刚才的常数变易法会解线性方程，现在$v^2$挡在面前。我们希望先把平方项处理掉，再接回那个办法。倒数求导恰好会出现$v^2$作分母，可以试着用它约去平方项。</p>
 <p>$v&gt;0$时，令$w=\frac{1}{v}$。速度$4$时$w=0.25$，速度$2$时$w=0.5$；换的是记录量，真实运动不变。</p>
 <p><img alt="倒数求导与变回线性形式" src="https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_bernoulli_method.png"/></p>
-<p>回顾复合求导：
-$$w'=(v^{-1})'=-v^{-2}v'=-\frac{v'}{v^2}$$。
-代入$v'=-bv-cv^2$，自己跟着约分：
-$$w'=-\frac{-bv-cv^2}{v^2}=\frac{b}{v}+c=bw+c$$，
-即
-$$w'-bw=c$$。
-它又是线性方程，可以用上一幕的常数变易法！</p>
-<p>默认$b=1,c=0.25$时，先解$w'-w=0$得$w=Ce^t$。再令$w=u(t)e^t$，代入得$u'e^t=0.25$，因此
-$$u=\int0.25e^{-t}\,dt=-0.25e^{-t}+C,\qquad w=Ce^t-0.25$$。
-初速度$4$给出$w(0)=\frac{1}{4}=0.25$，所以$C=0.5$。换回
-$$v=\frac{1}{0.5e^t-0.25}$$。</p>
+<p>回顾复合求导：</p>
+<p>$$
+w'=(v^{-1})'=-v^{-2}v'=-\frac{v'}{v^2}
+$$</p>
+<p>代入$v'=-bv-cv^2$，自己跟着约分：</p>
+<p>$$
+w'=-\frac{-bv-cv^2}{v^2}=\frac{b}{v}+c=bw+c
+$$</p>
+<p>即</p>
+<p>$$
+w'-bw=c
+$$</p>
+<p>它又是线性方程，可以用上一幕的常数变易法！</p>
+<p>默认$b=1,c=0.25$时，先解$w'-w=0$得$w=Ce^t$。再令$w=u(t)e^t$，代入得$u'e^t=0.25$，因此</p>
+<p>$$
+\begin{aligned}
+u&amp;=\int0.25e^{-t}\,dt=-0.25e^{-t}+C,\\
+w&amp;=Ce^t-0.25
+\end{aligned}
+$$</p>
+<p>初速度$4$给出$w(0)=\frac{1}{4}=0.25$，所以$C=0.5$。换回</p>
+<p>$$
+v=\frac{1}{0.5e^t-0.25}
+$$</p>
 <p>这里复用的是解法，$w$增加而$v$减小。一般换元是$z=y^{1-n}$，本例正好取倒数。所用幂或除法须有意义；初速度零的静止解从原式另保留，不取倒数。</p>
 <h3 id="%E4%BB%A3%E7%A0%81%E5%AE%9E%E9%AA%8C-B3%E3%80%80%E6%AF%94%E8%BE%83%E5%89%8D%E4%B8%80%E7%A7%92%E7%9A%84%E8%B7%AF%E7%A8%8B">代码实验 B3　比较前一秒的路程<a class="anchor-link" href="#%E4%BB%A3%E7%A0%81%E5%AE%9E%E9%AA%8C-B3%E3%80%80%E6%AF%94%E8%BE%83%E5%89%8D%E4%B8%80%E7%A7%92%E7%9A%84%E8%B7%AF%E7%A8%8B">¶</a></h3><ol>
 <li>运行下一格，比较$c=0$与默认$c=0.25$的速度，读取前$1$秒的两个路程。</li>
 <li>做“一次阻力的路程减去加入平方阻力后的路程”，填入<code>answer_C2</code>，再运行核对，可保留$3$位小数。</li>
 <li>回看预测，说明差值表示什么。</li>
 </ol>
-<p>固定$v_0=4$米每秒、$b=1$每秒；可改<code>c</code>为$0$或$0.5$，答案清回<code>None</code>重算。程序对速度作时间积分得到路程：
-$$s(t)=\int_0^t v(\tau)\,d\tau$$。
-$\tau$只是积分里表示时间的符号。第二幕加小段时间，这里加小段路程，都是连续累加。</p>
+<p>固定$v_0=4$米每秒、$b=1$每秒；可改<code>c</code>为$0$或$0.5$，答案清回<code>None</code>重算。程序对速度作时间积分得到路程：</p>
+<p>$$
+s(t)=\int_0^t v(\tau)\,d\tau
+$$</p>
+<p>$\tau$只是积分里表示时间的符号。第二幕加小段时间，这里加小段路程，都是连续累加。</p>
 <details><summary>提示 1 · 方向</summary>
 <p>初速度和一次阻力相同，新增平方阻力在正速度下也向后。</p>
 </details>

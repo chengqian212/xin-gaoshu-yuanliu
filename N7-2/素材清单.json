@@ -61,9 +61,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_opening.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_opening.png"
     },
@@ -78,9 +78,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_E1.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_E1.png"
     },
@@ -95,9 +95,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_C1.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_C1.png"
     },
@@ -112,9 +112,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_speed.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_speed.png"
     },
@@ -129,9 +129,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_refraction.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_refraction.png"
     },
@@ -146,9 +146,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_cycloid.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_cycloid.png"
     },
@@ -163,9 +163,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_condition.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_condition.png"
     },
@@ -180,9 +180,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_E2.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_E2.png"
     },
@@ -197,9 +197,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_drag.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_drag.png"
     },
@@ -214,9 +214,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_history_b.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_history_b.png"
     },
@@ -232,9 +232,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_genealogy.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_genealogy.png"
     },
@@ -249,9 +249,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_P1.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_P1.png"
     },
@@ -266,9 +266,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_P1a.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_P1a.png"
     },
@@ -283,9 +283,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_P1b.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_P1b.png"
     },
@@ -300,9 +300,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_linear_method.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_linear_method.png"
     },
@@ -317,9 +317,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_bernoulli_method.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_bernoulli_method.png"
     },
@@ -334,9 +334,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_C2.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_C2.png"
     },
@@ -351,9 +351,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_quadratic_result.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_quadratic_result.png"
     },
@@ -368,9 +368,9 @@
       "checks": {
         "functional": true,
         "frontend": true,
-        "frontend_scope": "同源Notebook导出阅读页"
+        "frontend_scope": "GitHub原生Notebook Preview与同源导出阅读页"
       },
-      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json",
+      "evidence": "制作材料/证据/R7_GitHub素材核验.json；原计算与素材证据复用，真实前端待验；R7_Notebook显示核验.json；R7_原生Notebook预览核验.json",
       "local_path": "../图示/F7-2_plan_newton.png",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_newton.png"
     }

@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "bytes": 619565,
+  "content_type": "text/html; charset=utf-8",
+  "final_url": "https://notebooks.githubusercontent.com/view/ipynb?browser=unknown_browser&bypass_fastly=true&color_mode=auto&commit=6b92f5c4b81995e600c1e2e74fe0377172e2469c&device=unknown_device&docs_host=https%3A%2F%2Fdocs.github.com&enc_url=68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f6368656e677169616e3231322f78696e2d67616f7368752d7975616e6c69752f366239326635633462383139393565363030633165326537346665303337373137326532343639632f4e372d322f6e6f7465626f6f6b2f4e372d325fe69c80e9809fe9998de7babf2e6970796e62&link_underline_enabled=true&logged_in=true&nwo=chengqian212%2Fxin-gaoshu-yuanliu&path=N7-2%2Fnotebook%2FN7-2_%E6%9C%80%E9%80%9F%E9%99%8D%E7%BA%BF.ipynb&platform=unknown_platform&repository_id=1482978040&repository_type=Repository&version=0#04fb7a4f-0878-48cd-bc95-cd14dbb48901",
+  "title": [
+    "Notebooks"
+  ],
+  "scripts": [
+    "/static/vendor/require-2.1.10.min.js",
+    "/static/vendor/MathJax/tex-chtml-full.js",
+    "/static/dist/bundle-3f17a387e8a0b0d6cd93.js"
+  ],
+  "visible_error_markers": []
+}

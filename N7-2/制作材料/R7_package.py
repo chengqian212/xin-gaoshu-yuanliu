@@ -23,6 +23,7 @@ def files():
                     if "临时" not in p.name and p.name not in post_commit)
     selected.update(EVIDENCE.glob("R7_视频*秒.png"))
     selected.update(EVIDENCE.glob("R7_显示_*.jpg"))
+    selected.update(EVIDENCE.glob("R7_原生预览_*.jpg"))
     selected.add(EVIDENCE/"R7_视频公式复核.png")
     m=json.loads((ROOT/"素材清单.json").read_text(encoding="utf-8"))
     selected.update((ROOT/"notebook"/r.get("local_path",r["path"])).resolve()

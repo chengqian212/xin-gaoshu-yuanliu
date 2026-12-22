@@ -244,5 +244,6 @@
     ]
   },
   "result": "Notebook同源导出阅读页的公式、图片与折叠提示实测通过",
-  "native_notebook_ui": "当前环境GitHub iframe持续Loading，localhost JupyterLab连接拒绝；未冒称原生Notebook UI通过"
+  "native_notebook_ui": "当前环境GitHub iframe持续Loading，localhost JupyterLab连接拒绝；未冒称原生Notebook UI通过",
+  "native_followup": "R7.6-native已在GitHub原生Preview及新开页面确认四幕、196公式、21图；见R7_原生Notebook预览核验.json。details被展开，本地JupyterLab UI未测通过。"
 }

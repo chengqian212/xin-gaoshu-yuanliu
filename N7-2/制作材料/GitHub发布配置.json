@@ -31,5 +31,6 @@
     "../图示/F7-2_plan_quadratic_result.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_quadratic_result.png",
     "../图示/F7-2_plan_newton.png": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_newton.png"
   },
-  "reading_preview": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html"
+  "reading_preview": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html",
+  "native_preview_verification": "R7.6-native；教材内容仍R7.5-GitHub，Notebook文件未改"
 }

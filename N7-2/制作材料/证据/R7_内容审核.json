@@ -73,9 +73,9 @@
     "S7_S8": "R7_历史核查.json，原文与研究转述分开"
   },
   "unperformed": [
-    "当前环境GitHub原生Notebook iframe持续Loading",
-    "当前环境localhost JupyterLab UI连接拒绝，未声称本地UI按键运行通过"
+    "本地JupyterLab UI连接路径仍受当前环境限制，未标通过"
   ],
-  "limitations": "已提供同源完整阅读页并完成实际呈现核验。原生Notebook UI的环境限制单独保留，不以HTML阅读页冒称JupyterLab UI测试。",
-  "current_revision_scope": "公式分段与4处长等式分行；同源Notebook官方导出页的完整公式、19静态图、2输出图与18提示真实浏览器核验。196公式全部渲染、零报错；18提示逐一开合、默认关闭；390宽窄屏无截断。"
+  "limitations": "本次GitHub原生渲染将details内容展开；不能声称原生折叠交互通过。源Notebook18标记保留。",
+  "current_revision_scope": "公式分段与4处长等式分行；同源Notebook官方导出页的完整公式、19静态图、2输出图与18提示真实浏览器核验。196公式全部渲染、零报错；18提示逐一开合、默认关闭；390宽窄屏无截断。",
+  "native_followup": "R7.6-native：GitHub文件页Preview、新开页面、196公式与21图已实际核验，见R7_原生Notebook预览核验.json"
 }

@@ -1,0 +1,121 @@
+{
+  "verification_revision": "R7.6-native",
+  "content_version": "R7.5-GitHub",
+  "tested_commit": "6b92f5c4b81995e600c1e2e74fe0377172e2469c",
+  "url": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-2/notebook/N7-2_%E6%9C%80%E9%80%9F%E9%99%8D%E7%BA%BF.ipynb",
+  "surface": "GitHub仓库文件页Preview内原生notebooks.githubusercontent.com iframe；不是阅读预览.html",
+  "initial_observation": "教材和Jupyter官方Running Code.ipynb均先Loading，随后出现Unable to render code block",
+  "file_check": "nbformat 4.5 validate通过，169451 bytes，17 cells，无widgets元数据问题",
+  "http": "页面实际原生渲染器URL GET 200，619565 bytes，未返回Invalid Notebook/Not found；原生渲染器单独页面可显示四幕、21图与196公式",
+  "recovery": "在GitHub自身Code视图切回Preview重新初始化后恢复，随后新开GitHub文件页也显示完整正文；不把恢复归因于未经证实的文件修正或宣称修复GitHub服务器",
+  "fresh_open": "passed；20秒显式等待曾超时，后续实际AX与iframe DOM已确认完整显示，无Loading或Unable提示",
+  "native_display": {
+    "foldingElements": 0,
+    "formulaCount": 196,
+    "formulaErrors": 0,
+    "headings": [
+      "第一幕　同端点轨道的竞速",
+      "第二幕　变速计时与伯努利的分层思路",
+      "第三幕　线性阻力下的速度方程",
+      "第四幕　平方阻力与伯努利换元",
+      "前沿问题卡",
+      "参考资料",
+      "完成情况"
+    ],
+    "images": [
+      {
+        "alt": "起终点与重力方向",
+        "loaded": true
+      },
+      {
+        "alt": "三条轨道，只标A、B、C",
+        "loaded": true
+      },
+      {
+        "alt": "下降高度、沿路小段和速度方向",
+        "loaded": true
+      },
+      {
+        "alt": "默认落差1米时的路长与分段累计时间",
+        "loaded": true
+      },
+      {
+        "alt": "两层中的路线与各段计时",
+        "loaded": true
+      },
+      {
+        "alt": "圆周点轨迹与倒置后的轨道",
+        "loaded": true
+      },
+      {
+        "alt": "从起点整体放大旋轮线，使交点Q移到指定终点D",
+        "loaded": true
+      },
+      {
+        "alt": "给定轨道计时与选择最快轨道",
+        "loaded": true
+      },
+      {
+        "alt": "同样的重力与阻力系数，两次运动初速度相差20米每秒",
+        "loaded": true
+      },
+      {
+        "alt": "把常数改成函数，再展开求导",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "默认k为1时，两次速度、差值以及减半时间",
+        "loaded": true
+      },
+      {
+        "alt": "由斜率规律寻找曲线；将未知函数写成两部分的乘积",
+        "loaded": true
+      },
+      {
+        "alt": "只改变平方阻力项的两种滑行",
+        "loaded": true
+      },
+      {
+        "alt": "倒数求导与变回线性形式",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "默认c为0.25时，速度与前1秒路程的比较",
+        "loaded": true
+      },
+      {
+        "alt": "问题、历史尝试、关键文献与现代选择",
+        "loaded": true
+      },
+      {
+        "alt": "经过航门的路线与推力限制",
+        "loaded": true
+      },
+      {
+        "alt": "非零速度瞬时折转与平滑转向",
+        "loaded": true
+      },
+      {
+        "alt": "只放宽航门，其他条件相同",
+        "loaded": true
+      }
+    ]
+  },
+  "limitations": [
+    "本次GitHub原生渲染移除details元素，提示为展开文本；源Notebook的18个details保持，不能声称原生折叠通过",
+    "未更改浏览器权限、网络安全设置、仓库权限或可见性；未用阅读页冒充原生预览"
+  ],
+  "screenshots": [
+    "R7_原生预览_已恢复.jpg",
+    "R7_原生预览_公式.jpg"
+  ],
+  "result": "GitHub原生预览加载与正文、公式、图片已恢复并实际通过；无需改动Notebook内容"
+}

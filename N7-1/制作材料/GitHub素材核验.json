@@ -1,0 +1,240 @@
+{
+  "version": "2026-12-22-github-v1",
+  "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50",
+  "files": [
+    {
+      "id": "F7-1-opening",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-opening.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 75667,
+      "sha256": "3ea2b5cf3a42cfe39729eb788c7912be91abaeed1171dbf7a2e159b19f3f9264",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-outline",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-outline.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 126670,
+      "sha256": "b7eab83386d6634112c3419adf33def475eadc8c9c2d0d0ade116d740ed1cd0a",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-force",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-force.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 57481,
+      "sha256": "07cda89c5ca5ed73d0713bce379d739f6aaaa6d373a556f057e3afeaac23eeb4",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-chord",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-chord.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 66599,
+      "sha256": "d1aecec688fa81d26cbc8392ebcbcfd95b8d3b0702d2eb1b184ca9f601535d48",
+      "local_equal": true
+    },
+    {
+      "id": "V7-1a",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-1/%E8%A7%86%E9%A2%91/V7-1a.mp4?v=3df4d9ba6076",
+      "status": 200,
+      "content_type": "video/mp4",
+      "bytes": 2732818,
+      "sha256": "c92bdb00420a8f820eb36c670d975723fa62ad2ac5f931c222bb678da0c10930",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-history",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-history.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 99626,
+      "sha256": "6a2dfc23199982ceeae7473ceeec9493eed899df373c5f9c6d52700cd6c26edd",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-integrate",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-integrate.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 45699,
+      "sha256": "2d89e8f60b4d0eafea0ea67a8445297de1dea8e12ecbd100e858f91a13e4dab3",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-solution",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-solution.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 51714,
+      "sha256": "b943bc4177d6f4de0fcf77ecb2eb32f88daab3c37a3e9b48b894ba6533804092",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-approx",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-approx.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 108577,
+      "sha256": "916282257d625b91202ceb2f5db21e320c6264d5c594e9a7cc422f5801d30c9c",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-residual",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-residual.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 114361,
+      "sha256": "4d922842a62c9350a7d3f6e21e3e8d67d857e34ac2e3907c1d5571b9f85242fe",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-genealogy",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-genealogy.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 90280,
+      "sha256": "d87c16c251340a4a25faf8e25cb57af05969fec556165b43583b3532e20bd675",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-conditions",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-conditions.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 105228,
+      "sha256": "0f4304804e72c3b7f11fd251f9aa2bc21ab3fb696b5dc557b2a8dda1c59b10cf",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-fixed",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-fixed.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 79426,
+      "sha256": "3d2e9c90e78246cb62b917432d21304c895bdcef73687f58f0d46897fb08ad87",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-release",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-release.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 66523,
+      "sha256": "4480295af353ebc7c375761d1f27fb634dbd0fc0b366ed2f9a8a221f8f88236c",
+      "local_equal": true
+    },
+    {
+      "id": "H7-1a",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-1/%E4%BA%A4%E4%BA%92/H7-1a.html?v=3df4d9ba6076",
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 7716,
+      "sha256": "b490bb0e75416ef8ab4b2ef0bd4c0cb02f4c2467ac2115249750a8a01f300d6b",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-length",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-length.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 115193,
+      "sha256": "5ae988d299737dbc20d8d009c5bde1fdd229406f3d106e5953f8416c44e2f015",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-substitution",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-substitution.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 40392,
+      "sha256": "e9a72a003ee4091abc07acff00f98423aee5ba982f80b50ea4aeb39e01e3764e",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-product",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-product.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 27147,
+      "sha256": "21eeca7a8a18940d896c42dfc1b8c0ded6928ec9bc6733bfab523df58b90ae7a",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-review",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-review.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 61990,
+      "sha256": "f6de5d14c0d146c3ebe82dac6f4d215cb9e4c9fe4b12b6af5dafce3decda6aa9",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-arch-intro",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-arch-intro.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 93100,
+      "sha256": "faace4c4655a2f57fc3ef1ad118819518249ea1ad0670ccf6b29d627e801662b",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-arch-force",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-arch-force.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 59175,
+      "sha256": "2bbc23ed4984520436f34f642955d47d2d5053d3161599c6ce4eb111b72cf438",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-arch-load",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-arch-load.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 57751,
+      "sha256": "9bf4aa695fcb11131491e26c93156573bbb3d70b0b19cf07fa97eba4e24fc0bc",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-arch-model",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-arch-model.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 54044,
+      "sha256": "a471346ec5760e703dcf9c0708704f5e8bd5753f55988d465903ef666a7b567b",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-energy-intro",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-energy-intro.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 87525,
+      "sha256": "167ad9e928e56d3b64e285b3953baa76ddcd895db3ce20a6f8be2e947cc4876b",
+      "local_equal": true
+    },
+    {
+      "id": "F7-1-energy-candidates",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-energy-candidates.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 94362,
+      "sha256": "8fb74be3c8b7b19bcb32d37aa2d4621a8f3fcf2f2d1e2be25987eb286917ed25",
+      "local_equal": true
+    },
+    {
+      "id": "MathJax",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-1/%E8%B5%84%E6%BA%90/mathjax/tex-svg.js",
+      "status": 200,
+      "content_type": "application/javascript",
+      "bytes": 2108580,
+      "sha256": "d4295dc33744836935c1399feece5159577b34c5c8ffb9f1c6324cd82e03a882",
+      "local_equal": true
+    }
+  ]
+}

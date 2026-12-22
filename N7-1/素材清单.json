@@ -1,40 +1,43 @@
 {
   "notebook": "notebook/N7-1_悬链线.ipynb",
+  "revision": "2026-12-22-github-v1",
+  "stage": "final",
   "requirements": {
-    "video_count": 1
+    "video_count": 1,
+    "entry_model_count": 1,
+    "deep_model_count": 0,
+    "html_count": 1,
+    "frontier_card_count": 2,
+    "outline_source": "资料与大纲/总体大纲/《高数源流·上册总体大纲初稿》.md，第七章7-1；制作材料/单元方案.html，2026-12-22-plan-v2。入口挂链条1、深入0、HTML1、前沿2、视频1。"
   },
   "components": {
     "opening": [
       "opening"
     ],
     "story": [
-      "act1"
-    ],
-    "thought_experiment": [
       "act1",
       "act2",
-      "act3",
-      "act4",
-      "act5"
+      "act3"
+    ],
+    "thought_experiment": [
+      "conditions-html"
     ],
     "prediction": [
       "task02",
-      "force-html",
       "conditions-html"
     ],
     "core_calculation": [
       "task02",
       "task09"
     ],
-    "loophole": [
-      "task04",
-      "division"
-    ],
     "modern_comparison": [
       "equation",
-      "act4"
+      "solution-check",
+      "conditions",
+      "homogeneous"
     ],
     "explanation": [
+      "explain02",
       "explain04",
       "explain07",
       "explain09",
@@ -44,11 +47,467 @@
       "completion-title"
     ],
     "frontier_cards": [
-      "card-p1",
-      "card-p2",
-      "card-p3"
+      "card-p4",
+      "card-p5"
     ]
   },
+  "resources": [
+    {
+      "id": "F7-1-opening",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-opening.png",
+      "cell_id": "opening",
+      "status": "produced",
+      "required": true,
+      "purpose": "两枚同高钉子、整段链条与最低点；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-opening.png",
+      "repository_path": "N7-1/图示/F7-1-opening.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-outline",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-outline.png",
+      "cell_id": "act1",
+      "status": "produced",
+      "required": true,
+      "purpose": "整段描线、抛物线与几个测量位置，同尺度；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-outline.png",
+      "repository_path": "N7-1/图示/F7-1-outline.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-force",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-force.png",
+      "cell_id": "act2",
+      "status": "produced",
+      "required": true,
+      "purpose": "最低点到右端的链段，两端拉力、水平分量H、重量ws、切线角theta；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-force.png",
+      "repository_path": "N7-1/图示/F7-1-force.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-chord",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-chord.png",
+      "cell_id": "equation",
+      "status": "produced",
+      "required": true,
+      "purpose": "短弦及水平、竖直增量，逐步细分；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-chord.png",
+      "repository_path": "N7-1/图示/F7-1-chord.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "V7-1a",
+      "type": "video",
+      "storage": "url",
+      "path": "../视频/V7-1a.mp4",
+      "cell_id": "equation",
+      "status": "produced",
+      "required": true,
+      "purpose": "链段平衡、分量之比、短弦除以水平增量、弧长变化率与再次求导",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "source_path": "../Manim源码/video_scene.py",
+      "scene_name": "CatenaryBalance",
+      "render_command": "python -m manim -qm video_scene.py CatenaryBalance",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-1/%E8%A7%86%E9%A2%91/V7-1a.mp4?v=3df4d9ba6076",
+      "repository_path": "N7-1/视频/V7-1a.mp4",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-history",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-history.png",
+      "cell_id": "act3",
+      "status": "produced",
+      "required": true,
+      "purpose": "对应指数高度和取平均所得点；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-history.png",
+      "repository_path": "N7-1/图示/F7-1-history.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-integrate",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-integrate.png",
+      "cell_id": "derivation",
+      "status": "produced",
+      "required": true,
+      "purpose": "从斜率变化关系求出斜率，再累计成高度；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-integrate.png",
+      "repository_path": "N7-1/图示/F7-1-integrate.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-solution",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-solution.png",
+      "cell_id": "solution-check",
+      "status": "produced",
+      "required": true,
+      "purpose": "函数、导数与方程两边的对应关系",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-solution.png",
+      "repository_path": "N7-1/图示/F7-1-solution.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-approx",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-approx.png",
+      "cell_id": "task02",
+      "status": "produced",
+      "required": true,
+      "purpose": "相同最低点、比较范围和同一横坐标处的高度差，不画出答案；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-approx.png",
+      "repository_path": "N7-1/图示/F7-1-approx.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-residual",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-residual.png",
+      "cell_id": "task04",
+      "status": "produced",
+      "required": true,
+      "purpose": "标检查位置、方程两边代表的量及差值定义；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-residual.png",
+      "repository_path": "N7-1/图示/F7-1-residual.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-genealogy",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-genealogy.png",
+      "cell_id": "explain04",
+      "status": "produced",
+      "required": true,
+      "purpose": "1638挂链描线、1690征题、1691解答及现代方程表达，题名年份与链接；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "role": "genealogy",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-genealogy.png",
+      "repository_path": "N7-1/图示/F7-1-genealogy.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-conditions",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-conditions.png",
+      "cell_id": "conditions",
+      "status": "produced",
+      "required": true,
+      "purpose": "固定a的曲线族、指定位置的高度和切线条件；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-conditions.png",
+      "repository_path": "N7-1/图示/F7-1-conditions.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-fixed",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-fixed.png",
+      "cell_id": "conditions-html",
+      "status": "produced",
+      "required": true,
+      "purpose": "同支点同链长、两种每米重量；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-fixed.png",
+      "repository_path": "N7-1/图示/F7-1-fixed.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-release",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-release.png",
+      "cell_id": "conditions-html",
+      "status": "produced",
+      "required": true,
+      "purpose": "网页面板读法：半跨、总长、下垂量；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-release.png",
+      "repository_path": "N7-1/图示/F7-1-release.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "H7-1a",
+      "type": "interactive",
+      "storage": "url",
+      "path": "../交互/H7-1a.html",
+      "cell_id": "conditions-html",
+      "status": "produced",
+      "required": true,
+      "purpose": "固定支点与链长后改变w，预测后揭示、重置；新页面待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "role": "entry_model",
+      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-1/%E4%BA%A4%E4%BA%92/H7-1a.html?v=3df4d9ba6076",
+      "repository_path": "N7-1/交互/H7-1a.html",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-length",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-length.png",
+      "cell_id": "task07",
+      "status": "produced",
+      "required": true,
+      "purpose": "同一对支点与三种链长，直线距离与实际长度；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-length.png",
+      "repository_path": "N7-1/图示/F7-1-length.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-substitution",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-substitution.png",
+      "cell_id": "homogeneous",
+      "status": "produced",
+      "required": true,
+      "purpose": "比值代换、乘积求导与分离变量的三步对应",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-substitution.png",
+      "repository_path": "N7-1/图示/F7-1-substitution.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-product",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-product.png",
+      "cell_id": "task09",
+      "status": "produced",
+      "required": true,
+      "purpose": "边长x与u的矩形，两条增量窄带与小角块；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-product.png",
+      "repository_path": "N7-1/图示/F7-1-product.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-review",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-review.png",
+      "cell_id": "review",
+      "status": "produced",
+      "required": true,
+      "purpose": "历史问题到方程、求解、检查与条件，旁列两种变量代换；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-review.png",
+      "repository_path": "N7-1/图示/F7-1-review.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-arch-intro",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-arch-intro.png",
+      "cell_id": "card-p4",
+      "status": "produced",
+      "required": true,
+      "purpose": "挂链受拉与倒置拱受压的对象对应；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-arch-intro.png",
+      "repository_path": "N7-1/图示/F7-1-arch-intro.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-arch-force",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-arch-force.png",
+      "cell_id": "card-p4",
+      "status": "produced",
+      "required": true,
+      "purpose": "链段与拱段的力箭头留出待画位置；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-arch-force.png",
+      "repository_path": "N7-1/图示/F7-1-arch-force.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-arch-load",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-arch-load.png",
+      "cell_id": "card-p4",
+      "status": "produced",
+      "required": true,
+      "purpose": "三段绳、两接点、相等及左重两套荷载示意；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-arch-load.png",
+      "repository_path": "N7-1/图示/F7-1-arch-load.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-arch-model",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-arch-model.png",
+      "cell_id": "card-p4",
+      "status": "produced",
+      "required": true,
+      "purpose": "悬挂模型、照片翻转和建筑构形三步，自绘示意；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-arch-model.png",
+      "repository_path": "N7-1/图示/F7-1-arch-model.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-energy-intro",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-energy-intro.png",
+      "cell_id": "card-p5",
+      "status": "produced",
+      "required": true,
+      "purpose": "相同端点和链长、不同形状及各段重心；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-energy-intro.png",
+      "repository_path": "N7-1/图示/F7-1-energy-intro.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    },
+    {
+      "id": "F7-1-energy-candidates",
+      "type": "image",
+      "storage": "url",
+      "path": "../图示/F7-1-energy-candidates.png",
+      "cell_id": "card-p5",
+      "status": "produced",
+      "required": true,
+      "purpose": "两组等长链节构形和一组违规构形，只示对象不示能量排序；图稿待制作",
+      "checks": {
+        "functional": false,
+        "frontend": false
+      },
+      "evidence": "",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-energy-candidates.png",
+      "repository_path": "N7-1/图示/F7-1-energy-candidates.png",
+      "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
+    }
+  ],
   "learning_design": {
     "experiments": [
       {
@@ -58,15 +517,6 @@
         ],
         "code_cells": [
           "exp02"
-        ]
-      },
-      {
-        "id": "EX03",
-        "task_cells": [
-          "task03"
-        ],
-        "code_cells": [
-          "exp03"
         ]
       },
       {
@@ -97,114 +547,66 @@
         ]
       },
       {
-        "id": "p1a",
+        "id": "EX-P5",
         "task_cells": [
-          "card-p1"
+          "card-p5"
         ],
         "code_cells": [
-          "p1a"
-        ]
-      },
-      {
-        "id": "p1b",
-        "task_cells": [
-          "p1-step2"
-        ],
-        "code_cells": [
-          "p1b"
-        ]
-      },
-      {
-        "id": "p2a",
-        "task_cells": [
-          "card-p2"
-        ],
-        "code_cells": [
-          "p2a"
-        ]
-      },
-      {
-        "id": "p2b",
-        "task_cells": [
-          "p2-step2"
-        ],
-        "code_cells": [
-          "p2b"
-        ]
-      },
-      {
-        "id": "p3a",
-        "task_cells": [
-          "card-p3"
-        ],
-        "code_cells": [
-          "p3a"
-        ]
-      },
-      {
-        "id": "p3b",
-        "task_cells": [
-          "p3-step2"
-        ],
-        "code_cells": [
-          "p3b"
+          "p5_experiment"
         ]
       }
     ],
     "steps": [
       {
-        "id": "part1",
+        "id": "act-1",
         "cell_ids": [
           "opening",
-          "act1",
-          "task02",
-          "explain02"
+          "act1"
         ],
-        "experiment_ids": [
-          "EX02"
-        ]
+        "experiment_ids": []
       },
       {
-        "id": "part2",
+        "id": "act-2",
         "cell_ids": [
           "act2",
-          "task03",
-          "explain03",
-          "equation",
-          "force-html"
+          "equation"
         ],
-        "experiment_ids": [
-          "EX03"
-        ]
+        "experiment_ids": []
       },
       {
-        "id": "part3",
+        "id": "act-3",
         "cell_ids": [
           "act3",
+          "derivation",
+          "solution-check",
+          "task02",
+          "explain02",
           "task04",
-          "explain04",
-          "division"
+          "explain04"
         ],
         "experiment_ids": [
+          "EX02",
           "EX04"
         ]
       },
       {
-        "id": "part4",
+        "id": "act-4",
         "cell_ids": [
           "act4",
+          "conditions",
+          "conditions-html",
           "task07",
-          "explain07",
-          "conditions-html"
+          "explain07"
         ],
         "experiment_ids": [
           "EX07"
         ]
       },
       {
-        "id": "part5",
+        "id": "act-5",
         "cell_ids": [
           "act5",
+          "homogeneous",
           "task09",
           "explain09",
           "review"
@@ -214,488 +616,5 @@
         ]
       }
     ]
-  },
-  "resources": [
-    {
-      "id": "F7-1-opening",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-opening.png",
-      "cell_id": "opening",
-      "used_cells": [
-        "opening",
-        "act1",
-        "act3"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-opening.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-opening.png"
-    },
-    {
-      "id": "F7-1-history",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-history.png",
-      "cell_id": "act1",
-      "used_cells": [
-        "act1"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-history.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-history.png"
-    },
-    {
-      "id": "F7-1-approx",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-approx.png",
-      "cell_id": "task02",
-      "used_cells": [
-        "task02"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-approx.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-approx.png"
-    },
-    {
-      "id": "F7-1-force",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-force.png",
-      "cell_id": "act2",
-      "used_cells": [
-        "act2",
-        "force-html"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-force.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-force.png"
-    },
-    {
-      "id": "F7-1-chord",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-chord.png",
-      "cell_id": "task03",
-      "used_cells": [
-        "task03"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-chord.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-chord.png"
-    },
-    {
-      "id": "F7-1-integrate",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-integrate.png",
-      "cell_id": "act3",
-      "used_cells": [
-        "act3"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-integrate.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-integrate.png"
-    },
-    {
-      "id": "F7-1-residual",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-residual.png",
-      "cell_id": "task04",
-      "used_cells": [
-        "task04"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-residual.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-residual.png"
-    },
-    {
-      "id": "F7-1-zero",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-zero.png",
-      "cell_id": "division",
-      "used_cells": [
-        "division"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-zero.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-zero.png"
-    },
-    {
-      "id": "F7-1-conditions",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-conditions.png",
-      "cell_id": "act4",
-      "used_cells": [
-        "act4",
-        "task07",
-        "conditions-html"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-conditions.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-conditions.png"
-    },
-    {
-      "id": "F7-1-release",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-release.png",
-      "cell_id": "conditions-html",
-      "used_cells": [
-        "conditions-html"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-release.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-release.png"
-    },
-    {
-      "id": "F7-1-ratio",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-ratio.png",
-      "cell_id": "act5",
-      "used_cells": [
-        "act5",
-        "task09"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-ratio.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-ratio.png"
-    },
-    {
-      "id": "F7-1-genealogy",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-genealogy.png",
-      "cell_id": "review",
-      "used_cells": [
-        "review"
-      ],
-      "required": true,
-      "role": "genealogy",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-genealogy.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-genealogy.png"
-    },
-    {
-      "id": "F7-1-p1a",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p1a.png",
-      "cell_id": "card-p1",
-      "used_cells": [
-        "card-p1",
-        "card-p1"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-p1a.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p1a.png"
-    },
-    {
-      "id": "F7-1-p1b",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p1b.png",
-      "cell_id": "p1-step2",
-      "used_cells": [
-        "p1-step2"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-p1b.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p1b.png"
-    },
-    {
-      "id": "F7-1-p1c",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p1c.png",
-      "cell_id": "p1-close",
-      "used_cells": [
-        "p1-close"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-p1c.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p1c.png"
-    },
-    {
-      "id": "F7-1-p2a",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p2a.png",
-      "cell_id": "card-p2",
-      "used_cells": [
-        "card-p2",
-        "card-p2"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-p2a.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p2a.png"
-    },
-    {
-      "id": "F7-1-p2b",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p2b.png",
-      "cell_id": "p2-step2",
-      "used_cells": [
-        "p2-step2"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-p2b.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p2b.png"
-    },
-    {
-      "id": "F7-1-p2c",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p2c.png",
-      "cell_id": "p2-close",
-      "used_cells": [
-        "p2-close"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-p2c.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p2c.png"
-    },
-    {
-      "id": "F7-1-p3a",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p3a.png",
-      "cell_id": "card-p3",
-      "used_cells": [
-        "card-p3",
-        "card-p3"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-p3a.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p3a.png"
-    },
-    {
-      "id": "F7-1-p3b",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p3b.png",
-      "cell_id": "p3-step2",
-      "used_cells": [
-        "p3-step2"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-p3b.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p3b.png"
-    },
-    {
-      "id": "F7-1-p3c",
-      "type": "image",
-      "storage": "remote",
-      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p3c.png",
-      "cell_id": "p3-close",
-      "used_cells": [
-        "p3-close"
-      ],
-      "required": true,
-      "role": "question_image",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../图示/F7-1-p3c.png",
-      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/main/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-p3c.png"
-    },
-    {
-      "id": "H7-1a",
-      "type": "interactive",
-      "storage": "remote",
-      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-1/%E4%BA%A4%E4%BA%92/H7-1a.html",
-      "cell_id": "force-html",
-      "required": true,
-      "role": "entry_model",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../交互/H7-1a.html",
-      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-1/%E4%BA%A4%E4%BA%92/H7-1a.html"
-    },
-    {
-      "id": "H7-1b",
-      "type": "interactive",
-      "storage": "remote",
-      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-1/%E4%BA%A4%E4%BA%92/H7-1b.html",
-      "cell_id": "conditions-html",
-      "required": true,
-      "role": "deep_model",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../交互/H7-1b.html",
-      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-1/%E4%BA%A4%E4%BA%92/H7-1b.html"
-    },
-    {
-      "id": "V7-1a",
-      "type": "video",
-      "storage": "remote",
-      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-1/%E8%A7%86%E9%A2%91/V7-1a.mp4",
-      "cell_id": "equation",
-      "required": true,
-      "role": "visualization",
-      "status": "verified",
-      "checks": {
-        "functional": true,
-        "frontend": true
-      },
-      "evidence": "制作材料/发布说明.md；详细远程GET与前端记录保留本地",
-      "local_path": "../视频/V7-1a.mp4",
-      "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-1/%E8%A7%86%E9%A2%91/V7-1a.mp4"
-    }
-  ],
-  "resource_mode": "github"
+  }
 }

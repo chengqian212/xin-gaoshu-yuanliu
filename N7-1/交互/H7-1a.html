@@ -1,14 +1,52 @@
 <!doctype html>
-<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>移动截取点</title><link rel="stylesheet" href="model.css">
-<body data-model="force"><h1>移动截取点</h1><h3>预测题 <code>7-1-Y2</code>　把截取点向外移</h3>
-<p>保持a不变，把截取横坐标从1 m加倍至2 m，实际链长与斜率是否也恰好加倍？先选择，再移动截取点。</p>
-<p><strong>先不要开始观察！</strong> 先选择预测，再点击按钮查看。</p>
-<label>你的预测<select id="prediction"><option value="">请选择</option><option>恰好加倍</option><option>超过两倍</option><option>不到两倍</option></select></label>
-<button id="reveal">开始观察</button><button id="reset">重置</button>
-<section id="experiment" hidden><label>参数 a / m<input id="a" type="range" min="1" max="5" step=".1" value="2"></label>
-<label>截取横坐标 x / m<input id="x" type="range" min="0" max="2" step=".02" value="1"></label>
-<canvas width="800" height="380" aria-label="链段及端点切线"></canvas><p id="readout" aria-live="polite"></p></section>
-<h2>必须观察的关系</h2><p>固定 a 时，截取链长与斜率怎样联系。a 改变后，先辨认曲线是否还相同。</p>
-<p>观察题 7-1-G2　回到 Notebook 的式 (1)，用一条等式解释刚才的变化。中文理由写在自己的笔记中。</p>
-<script src="model.js"></script></body></html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>挂链条：支点、链长与重量</title>
+<style>*{box-sizing:border-box}body{font-family:system-ui,"Microsoft YaHei",sans-serif;background:#f4f7f8;color:#243e48;margin:0;padding:20px}main{max-width:1140px;margin:auto}h1{font-size:26px;margin:0 0 8px}p{line-height:1.65}section{background:white;border:1px solid #d3dfe3;border-radius:10px;padding:18px;margin-top:16px}.layout{display:grid;grid-template-columns:300px 1fr;gap:18px}label{display:block;margin:12px 0 5px}input{width:100%;padding:9px;font:inherit;border:1px solid #78919a;border-radius:5px}button,select{font:inherit;padding:9px 15px;border:1px solid #708c96;border-radius:6px;background:#fff;color:#243e48}button{cursor:pointer}button.primary{background:#176c83;color:white}svg{width:100%;height:auto;min-height:250px}output{display:block;line-height:1.8}#error{color:#9c3121;font-weight:600}#feedback{min-height:24px}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid #d5e0e3;padding:8px;text-align:left}.muted{color:#536a73}.row{display:flex;flex-wrap:wrap;gap:9px}.math{font-family:serif;font-size:18px}@media(max-width:720px){body{padding:12px}.layout{grid-template-columns:1fr}h1{font-size:22px}svg{min-height:200px}}</style>
+</head><body><main>
+<h1>挂链条：支点、链长与重量</h1>
+<p>先猜：两枚钉子的位置和链长都不变，每米重量加倍后，链条形状和水平拉力会怎样？先选择，再点“揭示并比较”；看到结果后，一次只改链长或每米重量中的一个量。</p>
+<section><label for="prediction">预测 7-1-Y3</label><div class="row"><select id="prediction"><option value="">请选择</option><option value="A">A 形状不变，水平拉力加倍</option><option value="B">B 更下垂，水平拉力不变</option><option value="C">C 形状不变，水平拉力不变</option></select><button class="primary" id="reveal">揭示并比较</button><button id="reset">重置</button></div><p id="feedback" role="status">选择你的预测后，再查看曲线与计算结果。</p></section>
+<section class="layout"><div>
+<p class="muted">d是两枚钉子距离的一半，2d就是两钉距离。L是沿着链条量出的总长；w表示每一米链条有多重。</p>
+<label for="d">两钉距离的一半 d（米，0.5—2）</label><input id="d" type="number" min="0.5" max="2" step="0.1" value="1">
+<label for="L">总链长 L（米，正常下垂时为 2d 的1.02—2倍）</label><input id="L" type="number" min="0" step="0.1" value="2.4">
+<label for="w">每米重量 w（牛/米，0.5—5）</label><input id="w" type="number" min="0.5" max="5" step="0.5" value="1">
+<p class="muted">改变重量时保持上面两个长度不变。图中虚线连接两钉；实线和点划线分别代表原重量与加倍重量。横竖采用相同尺度；固定d、只改链长时，图不会自动把下垂量缩放成同样高。下垂量指钉子到最低点的高度差。</p>
+<button id="update">更新曲线</button><p id="error" role="alert"></p>
+</div><div><svg id="plot" viewBox="0 0 640 400" aria-label="链条曲线、支点与下垂量" role="img"></svg><output id="results">完成预测后显示。</output></div></section>
+<section><h2>主要观察内容</h2><p>7-1-E3 / 7-1-Y3：先说明固定了哪些量，再比较形状与拉力。模型假设链柔软、均匀、不可伸长，只受重力并保持静止。</p>
+<p>链长先确定参数，再由重量计算拉力。曲线公式与二分法的依据见Notebook第4幕。</p>
+<div class="math">\( L=2a\sinh\frac{d}{a},\qquad H=aw \)</div>
+<details><summary>提示 1 · 方向</summary><p>先看链长关系里是否含有每米重量。</p></details>
+<details><summary>提示 2 · 关键步骤</summary><p>先固定几何条件确定参数，再计算原重量与加倍重量的水平拉力。</p></details>
+<details><summary>提示 3 · 完整解答</summary><p>预测A。固定支点与总长，理想链形状不变，水平拉力加倍。本页用于观察与解释，不计入Notebook两项数据核对的完成情况。</p></details>
+</section></main>
+<script src="https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-1/%E8%B5%84%E6%BA%90/mathjax/tex-svg.js" defer></script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)']]},svg:{fontCache:'local'}};
+let revealed=false;
+const el=id=>document.getElementById(id);
+function solve(d,L){let lo=0,hi=4;for(let i=0;i<70;i++){const z=(lo+hi)/2;if(Math.sinh(z)/z<L/(2*d))lo=z;else hi=z}return d/((lo+hi)/2)}
+function render(){
+ el('error').textContent='';el('plot').replaceChildren();el('results').textContent='';
+ if(!revealed){el('results').textContent='完成预测后显示。';return}
+ const strings=['d','L','w'].map(id=>el(id).value);const [d,L,w]=strings.map(Number);
+ if(strings.some(s=>s.trim()==='')||![d,L,w].every(Number.isFinite)||d<.5||d>2||w<.5||w>5||L<=0){el('error').textContent='请输入范围内的有限数：半跨0.5—2米，每米重量0.5—5牛/米，链长大于0。';return}
+ if(L<2*d){el('error').textContent='链长不足：短于两枚钉子的直线距离，无法悬挂。';return}
+ if(L===2*d){el('error').textContent='拉直极限：理想有自重细链不能靠有限水平拉力保持完全水平。';return}
+ if(L/(2*d)<1.02||L/(2*d)>2){el('error').textContent='本页正常下垂范围：链长需为直线距离的1.02—2倍。';return}
+ const a=solve(d,L),sag=2*a*Math.sinh(d/(2*a))**2,H=a*w;
+ const ns='http://www.w3.org/2000/svg';function node(tag,attrs,text){const n=document.createElementNS(ns,tag);for(const[k,v]of Object.entries(attrs))n.setAttribute(k,v);if(text)n.textContent=text;el('plot').append(n);return n}
+ const unit=160/d;const sx=x=>320+x*unit;const sy=y=>60-y*unit;
+ node('line',{x1:sx(-d),y1:60,x2:sx(d),y2:60,stroke:'#8d9fa7','stroke-dasharray':'5 5'});
+ let points='';for(let i=0;i<=200;i++){const x=-d+2*d*i/200;const y=2*a*Math.sinh(x/(2*a))**2-sag;points+=`${sx(x)},${sy(y)} `}
+ node('polyline',{points,fill:'none',stroke:'#176c83','stroke-width':5});
+ node('polyline',{points,fill:'none',stroke:'#b96b25','stroke-width':2,'stroke-dasharray':'10 5 2 5'});
+ for(const x of [-d,d])node('circle',{cx:sx(x),cy:60,r:6,fill:'#243e48'});
+ node('text',{x:60,y:35,'font-size':18,fill:'#243e48'},`两钉距离 ${(2*d).toFixed(3)} 米`);
+ node('text',{x:60,y:385,'font-size':17,fill:'#243e48'},'两种重量的曲线叠放；蓝实线：w，橙点划线：2w');
+ el('results').innerHTML=`<table><tr><th>比较量</th><th>原重量</th><th>加倍重量</th></tr><tr><td>每米重量（牛/米）</td><td>${w.toFixed(3)}</td><td>${(2*w).toFixed(3)}</td></tr><tr><td>下垂量（米）</td><td>${sag.toFixed(6)}</td><td>${sag.toFixed(6)}</td></tr><tr><td>水平拉力（牛）</td><td>${H.toFixed(6)}</td><td>${(2*H).toFixed(6)}</td></tr><tr><td>参数 a（米）</td><td colspan="2">${a.toFixed(6)}</td></tr></table>`;
+}
+el('reveal').addEventListener('click',()=>{if(!el('prediction').value){el('feedback').textContent='请先选择预测。';return}revealed=true;el('feedback').textContent=el('prediction').value==='A'?'预测一致。比较曲线和拉力，说明原因。':'请用下面的曲线与拉力结果重新检查预测。';render()});
+el('update').addEventListener('click',render);for(const id of ['d','L','w'])el(id).addEventListener('input',render);
+el('reset').addEventListener('click',()=>{revealed=false;el('prediction').value='';el('d').value='1';el('L').value='2.4';el('w').value='1';el('feedback').textContent='选择你的预测后，再查看曲线与计算结果。';render()});render();
+</script></body></html>

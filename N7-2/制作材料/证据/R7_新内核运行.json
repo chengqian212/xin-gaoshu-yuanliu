@@ -1,0 +1,46 @@
+{
+  "version": "R7.4-GitHub",
+  "kernel": "python3 / Python 3.12",
+  "code_cells": [
+    {
+      "id": "r7-setup",
+      "execution_count": 1,
+      "output_types": [
+        "stream"
+      ]
+    },
+    {
+      "id": "r7-b1",
+      "execution_count": 2,
+      "output_types": [
+        "stream"
+      ]
+    },
+    {
+      "id": "r7-b2",
+      "execution_count": 3,
+      "output_types": [
+        "display_data",
+        "stream"
+      ]
+    },
+    {
+      "id": "r7-b3",
+      "execution_count": 4,
+      "output_types": [
+        "stream",
+        "display_data",
+        "stream"
+      ]
+    },
+    {
+      "id": "r7-completion",
+      "execution_count": 5,
+      "output_types": [
+        "stream"
+      ]
+    }
+  ],
+  "error_outputs": 0,
+  "scope": "新内核默认顺序执行；不等于目标阅读器UI实测"
+}

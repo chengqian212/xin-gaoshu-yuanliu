@@ -1,0 +1,25 @@
+{
+  "version": "R7.4-GitHub",
+  "browser": "ChatGPT in-app browser",
+  "interactive": {
+    "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/交互/H7-2a_同端点轨道的下滑比赛.html",
+    "actual_checks": [
+      "未选轨道时提示先选择",
+      "选择C后开放比赛",
+      "点击播放，时间由0推进至0.841秒",
+      "显示到达时间A=0.841/B=0.728/C=0.710",
+      "已查看Canvas真实画面、轨道与到达表",
+      "回到起点后共同时间归零、到达值隐藏",
+      "落差改为2米后预测重置"
+    ]
+  },
+  "video": {
+    "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/视频/V7-2_分层思路与旋轮线.mp4",
+    "actual_playback": true,
+    "duration_seconds": 65,
+    "observed_current_time": 4.2565,
+    "paused": false,
+    "readyState": 4
+  },
+  "remaining": "Notebook目标阅读器公式/折叠与全部远程图片显示仍待验；本轮不扩大为全部前端通过"
+}

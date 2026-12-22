@@ -1,0 +1,81 @@
+{
+  "version": "R7.4-GitHub",
+  "review_scope": "整合后的全部学生Markdown、题面、18折叠解释、Python反馈、HTML文案、Manim字幕及18PNG的对象/条件；已完整通读一次",
+  "content": "passed",
+  "front_end": "pending",
+  "components": {
+    "thought_experiments": [
+      "7-2-E1",
+      "7-2-E2"
+    ],
+    "prediction_shared_ids": [
+      "7-2-E1",
+      "7-2-E2",
+      "7-2-C2"
+    ],
+    "code_experiments": [
+      "B1",
+      "B2",
+      "B3"
+    ],
+    "png": 18,
+    "html": 1,
+    "video": 1,
+    "frontier_cards": 1
+  },
+  "closed_issues": [
+    {
+      "id": "R7-X01",
+      "problem": "零初速度受力图中的阻力小箭头易误解",
+      "fix": "删去零值箭头，标初始阻力为0"
+    },
+    {
+      "id": "R7-X02",
+      "problem": "改参数后静态结果图可能与代码数值混淆",
+      "fix": "图注明确默认H、k、c，变参读实时输出"
+    },
+    {
+      "id": "R7-X03",
+      "problem": "向下重力与整段速度方向混淆",
+      "fix": "改为受到向下重力，保留圆弧先降后升"
+    },
+    {
+      "id": "R7-X04",
+      "problem": "视频SVG公式背景遮挡",
+      "fix": "去除背景路径并重新渲染，23秒复核可见积分"
+    },
+    {
+      "id": "R7-X05",
+      "problem": "提示标题与默认折叠格式不一致",
+      "fix": "统一三层标题及空行，保留ID与答案"
+    },
+    {
+      "id": "R7-X06",
+      "problem": "前沿栏目标题与P1同格，不符合独立正文位置检查",
+      "fix": "标题拆成r7-frontier-heading，P1保留原ID并置于其后"
+    },
+    {
+      "id": "R7.1-P01",
+      "problem": "机械能与受力分析被当作新知识重复展开",
+      "fix": "明确高中学过，只回顾关系与模型条件，重心放在7.4解法"
+    },
+    {
+      "id": "R7.1-P02",
+      "problem": "E2仅判加速减速太浅",
+      "fix": "替换为差值齐次方程、减半时间、k翻倍的定量检验"
+    }
+  ],
+  "sources": {
+    "S1_S2_S3": "r7-opening / r7-time-explain / r7-review中的原文及书目链接",
+    "S4": "r7-act4的雅各布方程背景",
+    "S5": "r7-linear与r7-act4：本地同济7.4已读段落",
+    "S6": "r7-frontier：2021原论文引言与IV-D，未声称2026最新状态",
+    "S7_S8": "R7_历史核查.json，原文与研究转述分开"
+  },
+  "unperformed": [
+    "目标Notebook阅读器的公式、折叠与远程图片完整显示",
+    "目标阅读器重启运行UI路径"
+  ],
+  "limitations": "浏览器HTTP连接超时，file协议访问被策略拒绝；未换其他浏览器绕过。事件模拟、HTML导出与解码不代替前端。",
+  "current_revision_scope": "本轮仅GitHub素材引用、发布与本地同步；教学内容沿R7.3。远端22文件GET完整字节核验；Pages竞速实际操作、视频实际播放已核，Notebook真实阅读器仍待验。"
+}

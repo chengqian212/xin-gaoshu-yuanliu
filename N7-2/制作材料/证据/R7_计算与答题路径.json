@@ -1,0 +1,508 @@
+{
+  "version": "R7",
+  "result": "passed",
+  "cases": [
+    {
+      "id": "轨道0.5-端点",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "轨道0.5-独立直线时间",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "轨道0.5-独立圆弧积分",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "轨道0.5-独立旋轮线积分",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "轨道0.5-时间递增",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-0.5-空白",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-0.5-错误",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-0.5-正确",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-0.5-文字",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-0.5-布尔",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-0.5-无穷",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-0.5-容差0.002",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-0.5-容差-0.002",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-0.5-容差0.00201",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "轨道1-端点",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "轨道1-独立直线时间",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "轨道1-独立圆弧积分",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "轨道1-独立旋轮线积分",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "轨道1-时间递增",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-1-空白",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-1-错误",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-1-正确",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-1-文字",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-1-布尔",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-1-无穷",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-1-容差0.002",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-1-容差-0.002",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-1-容差0.00201",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "轨道2-端点",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "轨道2-独立直线时间",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "轨道2-独立圆弧积分",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "轨道2-独立旋轮线积分",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "轨道2-时间递增",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-2-空白",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-2-错误",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-2-正确",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-2-文字",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-2-布尔",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-2-无穷",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-2-容差0.002",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-2-容差-0.002",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C1-2-容差0.00201",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0-独立路程",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0-空白",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0-错误",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0-正确",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0-零差或负值",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0-非法",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0-容差0.002",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0-容差-0.002",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0-容差0.00201",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0.25-独立路程",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0.25-空白",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0.25-错误",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0.25-正确",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0.25-零差或负值",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0.25-非法",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0.25-容差0.002",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0.25-容差-0.002",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0.25-容差0.00201",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0.5-独立路程",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0.5-空白",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0.5-错误",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0.5-正确",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0.5-零差或负值",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0.5-非法",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0.5-容差0.002",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0.5-容差-0.002",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "C2-0.5-容差0.00201",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-0.5-0-0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-0.5-0-0.3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-0.5-0-2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-0.5-0-初值",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-0.5-20-0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-0.5-20-0.3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-0.5-20-2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-0.5-20-初值",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-1-0-0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-1-0-0.3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-1-0-2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-1-0-初值",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-1-20-0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-1-20-0.3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-1-20-2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-1-20-初值",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-2-0-0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-2-0-0.3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-2-0-2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-2-0-初值",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-2-20-0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-2-20-0.3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-2-20-2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "B2-2-20-初值",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "7-2-C1-先答对",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "7-2-C1-改参失效",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "7-2-C1-重答",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "7-2-C2-先答对",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "7-2-C2-改参失效",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "7-2-C2-重答",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "id": "默认统计未作答",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "count": 100,
+  "scope": "实际源代码参数/答案路径及独立数学期望；不代替浏览器与新内核验收"
+}

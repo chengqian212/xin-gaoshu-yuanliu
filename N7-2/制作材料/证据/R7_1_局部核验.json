@@ -1,0 +1,31 @@
+{
+  "version": "R7.1",
+  "scope": "E2/B2的三组k、差值齐次方程及两张受影响图；其他计算与素材复用R7证据",
+  "checks": [
+    {
+      "k": 0.5,
+      "T": 1.3862943611198906,
+      "at_half_difference": 10,
+      "result": "passed"
+    },
+    {
+      "k": 1,
+      "T": 0.6931471805599453,
+      "at_half_difference": 10,
+      "result": "passed"
+    },
+    {
+      "k": 2,
+      "T": 0.34657359027997264,
+      "at_half_difference": 10,
+      "result": "passed"
+    }
+  ],
+  "k_double_halves_time": "passed",
+  "old_physics_arrow_task": "removed",
+  "new_knowledge": "同济7.4：两非齐次解之差满足齐次方程、指数解、初值影响的减半时间",
+  "frontend": "pending; R7-F01 unchanged",
+  "figure_review": "E2计时任务图无答案泄露；结果双图标明k=1和0.693秒，已打开实际PNG核图",
+  "source_notebook_identity": "17格源稿与Notebook内容一致；5格代码新内核无error",
+  "plan_table": "四幕rowspan核对通过，题号与18图数量不变"
+}

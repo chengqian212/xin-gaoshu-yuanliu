@@ -1,0 +1,118 @@
+{
+  "repository": "chengqian212/xin-gaoshu-yuanliu",
+  "branch": "main",
+  "commit": "ba96dd73570bfa6b1474c5b4e0cedcd644291fb2",
+  "parent": "8882e61f0128c791f6222b0728250cc8899b5da8",
+  "files": [
+    {
+      "path": "N7-2/交互/H7-2a_同端点轨道的下滑比赛.html",
+      "sha256": "866bb05b1487c7ff2d164ca53ad11621a01ca1f28422a1ee65c227b235ed8974",
+      "bytes": 6762
+    },
+    {
+      "path": "N7-2/交互/H7-2a_轨道数据.js",
+      "sha256": "4c72888aa516c65b29bb0b849c551a27fe7c27b710a6afb23c0890963df35229",
+      "bytes": 122777
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_bernoulli_method.png",
+      "sha256": "10fa4e110056a65dc1480fb5ceeeae52dbcdf8c859ee901b9df22515f38faf77",
+      "bytes": 41522
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_C1.png",
+      "sha256": "d18207dd2c47ff1826f0dfe77b689a91966ef87e4da1602beafb513895e748de",
+      "bytes": 112861
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_C2.png",
+      "sha256": "a1c0449ab51b61b056c9365e8b3bded6bd25c4d3f908395ca19557537569a65c",
+      "bytes": 41443
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_condition.png",
+      "sha256": "b9c8bb341479b0167014460408f4ee31108abd29d66a194cb8c8d6c7794de408",
+      "bytes": 53680
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_cycloid.png",
+      "sha256": "bdb807b4bf28598f90a9d1971f63c1153b47d67b2f8aa99ab61a5ddd55ce4f25",
+      "bytes": 93678
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_drag.png",
+      "sha256": "fd4752ba25618da80e084d2d6d723afe84d5213f4a9d2fd7d434e257176e04a6",
+      "bytes": 107691
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_E1.png",
+      "sha256": "5127500ee91abb299c77c62329245949fbc9cdfd8147f2f984a46f01d08376cb",
+      "bytes": 86291
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_E2.png",
+      "sha256": "3abce3528cb53607a20a77734705f732b731a95635ada54a5442af898bc533c7",
+      "bytes": 87729
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_genealogy.png",
+      "sha256": "0781ae621247b5dd2c475bcb4cc6c442e0b8b06bd724976d6b316e94336839e8",
+      "bytes": 77901
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_history_b.png",
+      "sha256": "32175270eb0afe4085bae3a4c5c90751c9bf2c8ad621462d0fc3f57fe72d6f02",
+      "bytes": 81976
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_linear_method.png",
+      "sha256": "a98517920f5e74005b1de191000aac8a25f015317e5a98a7dfb242ca5cb01247",
+      "bytes": 43690
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_newton.png",
+      "sha256": "2d1fcbb42a8a54ce725dda6ff3ab809b1c3ab2e06ab7682b3de5b940c58ee5d6",
+      "bytes": 103729
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_opening.png",
+      "sha256": "81a41611d86217995a1f95b1d570e7a6a1a0ca6bba91ef9b11f40990a5875940",
+      "bytes": 49026
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_P1.png",
+      "sha256": "3914ec36eacf758dd88d613b9e5552273fe2c111b84134e7fa425345329b0549",
+      "bytes": 48514
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_P1a.png",
+      "sha256": "574445da737153f57cfdf5c8459dfd8e496a56d3a9b81deeb487f629b5bb6e7c",
+      "bytes": 37267
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_P1b.png",
+      "sha256": "c427b877809c0d59f3a75b78a2cc1f5fbf3096c84e94d05906da20095f07eb98",
+      "bytes": 44061
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_quadratic_result.png",
+      "sha256": "ea2a7a7f4d83db5dc37eaac5229fa9fdbfdef0418d3e31ceb854c89765e3ee9c",
+      "bytes": 77878
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_refraction.png",
+      "sha256": "f185b6db3ec88653f474a62aadbe967cfd6974173b4198b12b05abbc21f19d52",
+      "bytes": 80717
+    },
+    {
+      "path": "N7-2/图示/F7-2_plan_speed.png",
+      "sha256": "d47adaac4e6734bbfa108ccfde4f08029c950bcf208f7d46301ce8eebc2b24f9",
+      "bytes": 92020
+    },
+    {
+      "path": "N7-2/视频/V7-2_分层思路与旋轮线.mp4",
+      "sha256": "3e844d9f2d0fb6821cb2c9c33326accbf255dac26bcde6c422ac70a19a6d9b5c",
+      "bytes": 927198
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "duration_seconds": 65.0,
+  "decode_all_frames": "passed",
+  "keyframe_seconds": [
+    8,
+    18,
+    23,
+    36,
+    51,
+    62
+  ],
+  "render_source": "Manim源码/V7_2_科普.py",
+  "resolution": "1280x720",
+  "frame_rate": 30,
+  "frontend_player": "pending",
+  "formula_rendering": "LaTeX数学语法→Matplotlib MathText SVG→Manim矢量对象；系统LaTeX配置不可用，使用包内独立实现",
+  "source_sha256": "a863781bae04c45b7dd0bac74ba45b840ddf581c63ccfc77d35152b61a8d087c",
+  "video_sha256": "3e844d9f2d0fb6821cb2c9c33326accbf255dac26bcde6c422ac70a19a6d9b5c",
+  "formula_svg_background": "removed; actual formula frame reviewed"
+}

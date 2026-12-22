@@ -1,20 +1,10 @@
-# N7-2　最速降线
+# N7-2 最速降线
 
-用 JupyterLab 打开 `notebook/N7-2_最速降线.ipynb`。本版图片使用 GitHub 原始文件链接，交互页和视频使用该仓库的 GitHub Pages 链接，查看这些素材需要联网。运行计算实验不需要下载网页。
+R7.4-GitHub链接版教材：[使用说明](使用说明.md) · [学生Notebook](notebook/N7-2_最速降线.ipynb)。
 
-[GitHub 单元目录](https://github.com/chengqian212/xin-gaoshu-yuanliu/tree/main/N7-2)保存对应版本。完整包仍保留可编辑的图片、交互和视频原件；正文与源稿的素材引用均已同步为线上链接。
+正文按四幕展开，含3代码实验、19教学图、1交互、1段65秒视频、1前沿卡。
+数学和顺序运行已核；真实前端显示与交互操作仍待验，详见制作材料/单元记录.md。
 
-建议使用 Python 3.12。安装 `requirements.txt` 中的依赖后，从准备格开始顺序运行。准备格默认折叠，点击左侧省略号可展开；后面的实验主要修改代码顶端的参数。三道核心题均保留 `answer=None`，未作答不会计为通过。
+[GitHub教材](https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-2/notebook/N7-2_%E6%9C%80%E9%80%9F%E9%99%8D%E7%BA%BF.ipynb) · [在线竞速](https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E4%BA%A4%E4%BA%92/H7-2a_%E5%90%8C%E7%AB%AF%E7%82%B9%E8%BD%A8%E9%81%93%E7%9A%84%E4%B8%8B%E6%BB%91%E6%AF%94%E8%B5%9B.html) · [65秒视频](https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E8%A7%86%E9%A2%91/V7-2_%E5%88%86%E5%B1%82%E6%80%9D%E8%B7%AF%E4%B8%8E%E6%97%8B%E8%BD%AE%E7%BA%BF.mp4)
 
-本版对照原稿重排为六部分，每部分先讲背景，再做不借工具的思维实验，只留一个关键代码实验。实验后继续解释结果、推导知识与条件。两道预测题分别通向两个独立 HTML，先记录预测，再开放观察。文末仍保留三张前沿卡。46 秒视频含中文字幕，没有配音。
-
-需要继续编辑时，以 `源稿` 中的 Markdown 和 Python 文件为准。用下面两条命令重新组装和执行，执行会覆盖 Notebook 中保存的练习答案与输出。
-
-```powershell
-python 制作材料/登记与构建.py
-python 制作材料/执行Notebook.py
-```
-
-`制作材料/build_notebook.py` 是随包保存的项目组装工具，不需要访问旧稿。运行 `python 制作材料/改参实测.py` 可复核主要改参和答题状态。制作图示、重新渲染视频时，另需相应字体、Manim Community 和 FFmpeg；阅读和运行教材不需要 Manim。
-
-本地核验结果及来源位置见 `制作材料/单元记录.md`。旧版完整保留在项目的 `教材单元/N7-2_最速降线`，本包运行不依赖旧版。
+当前构建入口为制作材料/R7_build.py，源稿为源稿/R7_正文.md及R7_*.py。素材均采用GitHub链接；代码实验与计算保持可执行。

@@ -1,0 +1,126 @@
+{
+  "version": "R7.4-GitHub",
+  "asset_commit": "ba96dd73570bfa6b1474c5b4e0cedcd644291fb2",
+  "resources": [
+    {
+      "path": "交互/H7-2a_同端点轨道的下滑比赛.html",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E4%BA%A4%E4%BA%92/H7-2a_%E5%90%8C%E7%AB%AF%E7%82%B9%E8%BD%A8%E9%81%93%E7%9A%84%E4%B8%8B%E6%BB%91%E6%AF%94%E8%B5%9B.html",
+      "sha256_identity": true,
+      "pages_url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E4%BA%A4%E4%BA%92/H7-2a_%E5%90%8C%E7%AB%AF%E7%82%B9%E8%BD%A8%E9%81%93%E7%9A%84%E4%B8%8B%E6%BB%91%E6%AF%94%E8%B5%9B.html",
+      "pages_content_type": "text/html; charset=utf-8",
+      "pages_bytes_identity": true
+    },
+    {
+      "path": "交互/H7-2a_轨道数据.js",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E4%BA%A4%E4%BA%92/H7-2a_%E8%BD%A8%E9%81%93%E6%95%B0%E6%8D%AE.js",
+      "sha256_identity": true,
+      "pages_url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E4%BA%A4%E4%BA%92/H7-2a_%E8%BD%A8%E9%81%93%E6%95%B0%E6%8D%AE.js",
+      "pages_content_type": "application/javascript; charset=utf-8",
+      "pages_bytes_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_bernoulli_method.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_bernoulli_method.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_C1.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_C1.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_C2.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_C2.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_condition.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_condition.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_cycloid.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_cycloid.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_drag.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_drag.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_E1.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_E1.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_E2.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_E2.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_genealogy.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_genealogy.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_history_b.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_history_b.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_linear_method.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_linear_method.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_newton.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_newton.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_opening.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_opening.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_P1.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_P1.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_P1a.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_P1a.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_P1b.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_P1b.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_quadratic_result.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_quadratic_result.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_refraction.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_refraction.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "图示/F7-2_plan_speed.png",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_speed.png",
+      "sha256_identity": true
+    },
+    {
+      "path": "视频/V7-2_分层思路与旋轮线.mp4",
+      "raw_url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E8%A7%86%E9%A2%91/V7-2_%E5%88%86%E5%B1%82%E6%80%9D%E8%B7%AF%E4%B8%8E%E6%97%8B%E8%BD%AE%E7%BA%BF.mp4",
+      "sha256_identity": true,
+      "pages_url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E8%A7%86%E9%A2%91/V7-2_%E5%88%86%E5%B1%82%E6%80%9D%E8%B7%AF%E4%B8%8E%E6%97%8B%E8%BD%AE%E7%BA%BF.mp4",
+      "pages_content_type": "video/mp4",
+      "pages_bytes_identity": true
+    }
+  ],
+  "scope": "真实网络GET及完整字节哈希核验，不等于浏览器显示、Canvas操作或视频播放"
+}

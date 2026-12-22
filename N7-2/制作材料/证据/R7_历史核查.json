@@ -1,0 +1,59 @@
+{
+  "version": "R7.2",
+  "plan_version": "R6.4-plan",
+  "scope": "第二幕牛顿作图、第四幕雅各布方程问题与方法，及前后衔接；原数值任务未改",
+  "sources": [
+    {
+      "id": "S7",
+      "title": "Newton: Letter to Charles Montagu describing the solution to the mathematical problems proposed by John Bernoulli",
+      "url": "https://newtonproject.ox.ac.uk/view/texts/normalized/NATP00332",
+      "type": "原始文献的编辑转录",
+      "source_locator": "Royal Society Library EL/N1/61a，Problema I / Solutio；转录行65、79—84",
+      "actually_read": "已打开并读取问题与作图全文；日期1696/7按现代年记1697",
+      "supports": "任意旋轮线与端点连线交Q；底和高同时按AB/AQ缩放；新曲线通过终点",
+      "limits": "所读解答未展开最速性证明；不宣称重建发现过程，不使用一夜轶事；O/D是课堂重命名，5/3为现代图例"
+    },
+    {
+      "id": "S8",
+      "title": "Adam E. Parker, Who Solved the Bernoulli Differential Equation and How Did They Do It?, College Mathematics Journal 44(2), 2013, 89–97",
+      "doi": "10.4169/college.math.j.44.2.089",
+      "url": "https://doi.org/10.4169/college.math.j.44.2.089",
+      "read_url": "https://www.scribd.com/document/737976487/Parker-CMJ-2014",
+      "type": "数学史研究及其引述原刊/笔记",
+      "actually_read": "公开HTML全文pp.89–97已读，重点pp.90–95；MAA PDF工具访问失败，未冒称直接读过1695原刊",
+      "supports": {
+        "p90": "逆切线问题发展，雅各布1695年12月公开提出，笔记研究较特殊形式",
+        "pp91_93": "莱布尼茨1696提出线性化，约翰1697明确幂换元",
+        "pp94_95": "雅各布Varia Posthuma XII，y=pq；一个线性例子中q解齐次部分。笔记时间范围1694年9月至1696年6月，非可精确断为1695年已解一般式"
+      },
+      "limits": "不判首解优先权；不把倒数换元归给雅各布；不把水平滑行称作原历史模型；不加一般变分法或方程研究推导"
+    }
+  ],
+  "outline_alignment": "大纲7-2：约翰1696征解→牛顿参与与旋轮线；伯努利方程1695。牛顿在第二幕同一问题，雅各布在第四幕明确时间回溯和不同问题。",
+  "figure_checks": {
+    "newton": {
+      "Q": [
+        0.9424777960769379,
+        0.6
+      ],
+      "D": [
+        1.5707963267948966,
+        1
+      ],
+      "scale": 1.6666666666666667,
+      "max_coordinate_error": 0.0,
+      "visual_review": "已打开1600×672PNG：曲线、共线OQD、标记和图例清晰，无重叠裁切；等比例坐标与下降正向"
+    },
+    "history_b": {
+      "visual_review": "已打开1600×672PNG：切线与曲线及三步乘积拆分可读，明确示意图非原刊图",
+      "scope": "齐次部分选取只对应雅各布所研究的线性例子；课堂不作新推导"
+    }
+  },
+  "review": {
+    "R7.2-H01": "牛顿原一句参与解答→明确问题、相似缩放、学生指图动作与证明边界；关闭",
+    "R7.2-H02": "雅各布原泛称讨论→斜率反求、推广征解、笔记乘积法与后续换元贡献区分；关闭",
+    "connections": "旋轮线认形→端点作图→理想条件→阻力速度；常数变易→雅各布乘积思路→幂项换元→现代滑行→原前沿卡",
+    "unchanged": "5题、3代码实验、计算源、HTML和65秒视频保持；复用原数学/视频证据"
+  },
+  "frontend": "R7-F01继续待验，PNG实看和新内核运行不替代目标阅读器前端"
+}

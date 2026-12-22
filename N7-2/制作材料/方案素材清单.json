@@ -1,0 +1,329 @@
+{
+  "version": "R6.6-plan-GitHub",
+  "scope": "R7.4-GitHub发布链接同步，教学内容沿R6.5方案，用户授权取代默认本地素材引用。",
+  "path_base": "单元根目录；阶段二写入学生版素材清单时转换为相对Notebook目录，并落实实际cell_id。",
+  "plan": "制作材料/单元方案.html",
+  "requirements": {
+    "outline_source": "资料与大纲/总体大纲/《高数源流·上册总体大纲初稿》.md；2026-12-21读取当前文件；7-2主体与组成安排579—592行。入口最速降线比赛1个；无指定深入模型；变分法 → 最优控制作为一个连续主题登记1卡。",
+    "entry_model_count": 1,
+    "deep_model_count": 0,
+    "html_count": 1,
+    "frontier_card_count": 1,
+    "video_count": 1,
+    "body_experiment_count": 3,
+    "planned_image_count": 19
+  },
+  "questions": [
+    {
+      "id": "7-2-E1",
+      "purpose": "同端点竞速；兼具思维实验与预测作用",
+      "act": "act-1",
+      "mode": "先记录再播放，人工自查",
+      "old_evidence": "不沿用"
+    },
+    {
+      "id": "7-2-C1",
+      "purpose": "由A轨3段的路长和中点速度估算各段时间并求和，再比较细分计时与三轨结果",
+      "act": "act-2",
+      "mode": "近似总时间数据答案自动核对；按题面显示数据确定接受误差，不与精细积分值硬判相等",
+      "old_evidence": "不沿用"
+    },
+    {
+      "id": "7-2-E2",
+      "purpose": "预测k加倍时减半时间的变化，由两解之差或齐次方程求d(t)及T，再读图检验",
+      "act": "act-3",
+      "mode": "人工自查：求T=(ln2)/k、比较k=1与2；不再以加速/减速箭头为核心任务",
+      "old_evidence": "不沿用"
+    },
+    {
+      "id": "7-2-C2",
+      "purpose": "先猜平方阻力影响，跟做倒数换元，再计算两种阻力下前1秒的路程差",
+      "act": "act-4",
+      "mode": "先显示两个路程数，不直接给差值；学生相减后自动核对；显示精度与接受误差在初稿落实",
+      "old_evidence": "不沿用"
+    },
+    {
+      "id": "7-2-P1",
+      "purpose": "变分法 → 最优控制；两步读图探索",
+      "act": "after-act-4",
+      "mode": "有限转向与放宽航门限制，折叠评价依据；人工自查",
+      "old_evidence": "不沿用"
+    }
+  ],
+  "experiments": [
+    {
+      "id": "B1",
+      "act": "act-2",
+      "question_id": "7-2-C1",
+      "task": "先展示A轨3段路长与中点速度，学生求时间和；答后显示逐段核对及三轨细分计时",
+      "parameters": "固定g=9.8；默认横距π/2米、落差1米；另有落差0.5米与2米预置，横距固定；原理先说明，默认解析基准独立核验",
+      "status": "planned",
+      "reveal_order": [
+        "分段表格，不显示总时间",
+        "学生提交3段近似总时间",
+        "显示逐段时间与求和",
+        "显示三轨更细计时、长度与分段时间比较"
+      ]
+    },
+    {
+      "id": "B2",
+      "act": "act-3",
+      "question_id": "7-2-E2",
+      "task": "求两次速度差的减半时间，改变k并用曲线核对",
+      "parameters": "两次初速度固定0与20，g=9.8，k为0.5/1/2每秒；默认1，必做改2",
+      "status": "planned",
+      "reveal_order": [
+        "先预测k翻倍时的减半时间",
+        "跟求线性解并用初值定C",
+        "两解相减或方程相减得到齐次差值方程",
+        "学生求T=(ln2)/k",
+        "运行读图，再只改k=2并核对"
+      ]
+    },
+    {
+      "id": "B3",
+      "act": "act-4",
+      "question_id": "7-2-C2",
+      "task": "跟做w=1/v转成线性方程；运行c=0与0.25，学生求前1秒两路程之差",
+      "parameters": "必做v₀=4米每秒、b=1每秒、c=0与0.25每米，0—5秒作图、t=1秒比较路程；c=0.5可选；v>0才取倒数",
+      "status": "planned",
+      "reveal_order": [
+        "列方程后先预测前1秒远近",
+        "教师带倒数换元，学生约分并认出线性式",
+        "用第三幕方法求w并换回v",
+        "运行c=0，再只改c为0.25，同轴画图",
+        "显示前1秒的两个路程，暂不显示差值",
+        "学生求差并提交",
+        "显示核对过程，解释速度累加为路程"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "H7-2a",
+      "type": "html",
+      "role": "entry_model",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E4%BA%A4%E4%BA%92/H7-2a_%E5%90%8C%E7%AB%AF%E7%82%B9%E8%BD%A8%E9%81%93%E7%9A%84%E4%B8%8B%E6%BB%91%E6%AF%94%E8%B5%9B.html",
+      "position": "act-1/E1之后",
+      "purpose": "先记录预测，再观察同步运动、暂停与到达用时；与B1共享预置和模型约定",
+      "status": "published",
+      "local_path": "交互/H7-2a_同端点轨道的下滑比赛.html"
+    },
+    {
+      "id": "V7-2-plan",
+      "type": "video",
+      "storage": "url",
+      "path": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E8%A7%86%E9%A2%91/V7-2_%E5%88%86%E5%B1%82%E6%80%9D%E8%B7%AF%E4%B8%8E%E6%97%8B%E8%BD%AE%E7%BA%BF.mp4",
+      "position": "act-2",
+      "duration_seconds": 65,
+      "source_path": "https://github.com/chengqian212/xin-gaoshu-yuanliu/blob/main/N7-2/Manim%E6%BA%90%E7%A0%81/V7_2_%E7%A7%91%E6%99%AE.py",
+      "scene_name": "BrachistochroneStory",
+      "render_command": "python -m manim -qm V7_2_科普.py BrachistochroneStory",
+      "command_workdir": "Manim源码",
+      "purpose": "课堂式计时积分、分层思路、旋轮线构造；分镜见方案act-2",
+      "status": "published",
+      "local_path": "视频/V7-2_分层思路与旋轮线.mp4",
+      "local_source_path": "Manim源码/V7_2_科普.py"
+    },
+    {
+      "id": "F7-2-plan-opening",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_opening.png",
+      "position": "act-1/开场",
+      "purpose": "竖直平面、重力、起终点及理想滑块",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_opening.png"
+    },
+    {
+      "id": "F7-2-plan-E1",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_E1.png",
+      "position": "act-1/E1题面",
+      "purpose": "只给A/B/C轨道轮廓供预测，不泄露时间与曲线名称",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_E1.png"
+    },
+    {
+      "id": "F7-2-plan-C1",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_C1.png",
+      "position": "act-2/B1运行后",
+      "purpose": "学生估算后，轨道与各段时间条对照，解释总时间必须累加每段",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_C1.png"
+    },
+    {
+      "id": "F7-2-plan-speed",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_speed.png",
+      "position": "act-2/首次解释h与v",
+      "purpose": "下降高度、速度大小与方向、小弧段ds，接通普通定积分中的对象对应",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_speed.png"
+    },
+    {
+      "id": "F7-2-plan-refraction",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_refraction.png",
+      "position": "act-2/伯努利分层方法",
+      "purpose": "复用刚学会的分段计时，比较两层两条路线，再说明伯努利分层思路",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_refraction.png"
+    },
+    {
+      "id": "F7-2-plan-cycloid",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_cycloid.png",
+      "position": "act-2/曲线名称揭示后",
+      "purpose": "圆滚动中同一点的轨迹与倒置后的下滑轨道",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_cycloid.png"
+    },
+    {
+      "id": "F7-2-plan-condition",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_condition.png",
+      "position": "act-2/现代条件对照",
+      "purpose": "理想与有阻力情境、有限竞速与一般最优结论的区别",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_condition.png"
+    },
+    {
+      "id": "F7-2-plan-E2",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_E2.png",
+      "position": "act-3/E2题面",
+      "purpose": "同初始速度差20，两个k值下缩至10的计时问题，预测前不显示时间答案",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_E2.png"
+    },
+    {
+      "id": "F7-2-plan-drag",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_drag.png",
+      "position": "act-3/B2之后",
+      "purpose": "默认k=1的速度与差值双图、半值水平线和0.693秒交点",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_drag.png"
+    },
+    {
+      "id": "F7-2-plan-history-b",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_history_b.png",
+      "position": "act-4/雅各布历史段",
+      "purpose": "正文乘积拆分与第三幕常数变易逐项对应；示意图继续承载反求曲线及先求一部分再调整另一部分，不新增图或题号",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_history_b.png"
+    },
+    {
+      "id": "F7-2-plan-genealogy",
+      "type": "image",
+      "role": "genealogy",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_genealogy.png",
+      "position": "act-4/全节回看",
+      "purpose": "问题→尝试→1697关键文献→现代形式；年份、题名与图下可点击链接",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_genealogy.png"
+    },
+    {
+      "id": "F7-2-plan-P1",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_P1.png",
+      "position": "前沿问题卡/总述",
+      "purpose": "航门、无人机和推力/转向限制，说明研究对象",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_P1.png"
+    },
+    {
+      "id": "F7-2-plan-P1a",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_P1a.png",
+      "position": "前沿问题卡/探索第一步",
+      "purpose": "非零速度瞬时折转与平滑路线，辨认有限转向约束",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_P1a.png"
+    },
+    {
+      "id": "F7-2-plan-P1b",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_P1b.png",
+      "position": "前沿问题卡/探索第二步",
+      "purpose": "单独放宽航门与旧路线，说明原可行方案仍可保留",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_P1b.png"
+    },
+    {
+      "id": "F7-2-plan-linear-method",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_linear_method.png",
+      "position": "act-3/常数变易法",
+      "purpose": "先解简单齐次式，C改成u(t)，展开求导让学生圈出抵消项",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_linear_method.png"
+    },
+    {
+      "id": "F7-2-plan-bernoulli-method",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_bernoulli_method.png",
+      "position": "act-4/倒数换元",
+      "purpose": "速度取倒数、求导、代原式、学生约分，得到w′−bw=c并复用线性解法",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_bernoulli_method.png"
+    },
+    {
+      "id": "F7-2-plan-C2",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_C2.png",
+      "position": "act-4/C2题面",
+      "purpose": "同初速度与一次阻力、只改平方阻力；预测前不画1秒后位移",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_C2.png"
+    },
+    {
+      "id": "F7-2-plan-quadratic-result",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_quadratic_result.png",
+      "position": "act-4/B3之后",
+      "purpose": "速度曲线与前1秒路程条，解释学生算出的差值是少走的距离",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_quadratic_result.png"
+    },
+    {
+      "id": "F7-2-plan-newton",
+      "type": "image",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/ba96dd73570bfa6b1474c5b4e0cedcd644291fb2/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_plan_newton.png",
+      "position": "act-2/旋轮线认形之后",
+      "purpose": "牛顿以起点为中心相似缩放，小旋轮线交点Q移到终点D；不承担最速证明",
+      "status": "published",
+      "local_path": "图示/F7-2_plan_newton.png"
+    }
+  ],
+  "track_definition": {
+    "coordinate": "O=(0,0)、D=(L,H)，h向下为正；默认L=π/2米、H=1米",
+    "A": "线段OD",
+    "B": "圆心(R,0)、R=(L²+H²)/(2L)，从O沿起初向下的方向到D；允许低于D后回升",
+    "C": "连接OD的旋轮线段；默认a=0.5米、θ从0到π；H改变后重新拟合，不作单独纵向拉伸",
+    "presets": "H=0.5、1、2米；L固定；g=9.8米每平方秒",
+    "student_reveal": "预测前仅A/B/C，第二幕揭示C的旋轮线名称"
+  }
+}

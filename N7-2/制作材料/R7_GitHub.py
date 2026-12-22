@@ -9,6 +9,7 @@ REPO = "chengqian212/xin-gaoshu-yuanliu"
 API = "https://api.github.com/repos/" + REPO
 GH = Path(os.environ.get("LOCALAPPDATA", "")) / "Temp/codex-github-cli/bin/gh.exe"
 EVIDENCE = ROOT / "制作材料/证据"
+VERSION = json.loads((ROOT / "制作材料/构建配置.json").read_text(encoding="utf-8"))["version"]
 
 def load(path):
     return json.loads(path.read_text(encoding="utf-8"))
@@ -85,7 +86,7 @@ def verify_assets():
             record.update(pages_url=url, pages_content_type=response.headers.get("Content-Type"),
                           pages_bytes_identity=True)
         records.append(record)
-    report = {"version": "R7.4-GitHub", "asset_commit": a["commit"], "resources": records,
+    report = {"version": VERSION, "asset_commit": a["commit"], "resources": records,
               "scope": "真实网络GET及完整字节哈希核验，不等于浏览器显示、Canvas操作或视频播放"}
     dump(EVIDENCE / "R7_GitHub素材核验.json", report)
     print(json.dumps({"verified_files": len(records), "asset_commit": a["commit"]}))
@@ -95,7 +96,7 @@ def publish_final():
     # Only the current declared bundle files, never old archives or other units.
     files = {"N7-2/" + p.relative_to(ROOT).as_posix(): p for p in module.files()}
     files["N7-2/完整资源包.zip"] = module.ZIP
-    report = commit(files, "Publish N7-2 R7.4: Jacob explanation and GitHub media links")
+    report = commit(files, "Publish N7-2 " + VERSION + ": verified Notebook reading layout")
     dump(EVIDENCE / "R7_GitHub教材提交.json", report)
     print(json.dumps({"commit": report["commit"], "file_count": len(files)}))
 
@@ -121,7 +122,7 @@ def sync_local():
         destination.write_bytes(tmp.read_bytes())
         assert file_hash(destination) == item["sha256"]
         downloaded.append(item["path"])
-    result = {"version": "R7.4-GitHub", "commit": report["commit"], "files": len(downloaded),
+    result = {"version": VERSION, "commit": report["commit"], "files": len(downloaded),
               "download_sha256_identity": True, "synced_back_to_active_local": True,
               "download_copy": str(work.relative_to(ROOT.parents[1])),
               "frontend": "R7-F01 pending"}

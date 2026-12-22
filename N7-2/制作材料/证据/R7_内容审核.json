@@ -1,5 +1,5 @@
 {
-  "version": "R7.4-GitHub",
+  "version": "R7.5-GitHub",
   "review_scope": "整合后的全部学生Markdown、题面、18折叠解释、Python反馈、HTML文案、Manim字幕及18PNG的对象/条件；已完整通读一次",
   "content": "passed",
   "front_end": "pending",
@@ -73,9 +73,9 @@
     "S7_S8": "R7_历史核查.json，原文与研究转述分开"
   },
   "unperformed": [
-    "目标Notebook阅读器的公式、折叠与远程图片完整显示",
-    "目标阅读器重启运行UI路径"
+    "当前环境GitHub原生Notebook iframe持续Loading",
+    "当前环境localhost JupyterLab UI连接拒绝，未声称本地UI按键运行通过"
   ],
-  "limitations": "浏览器HTTP连接超时，file协议访问被策略拒绝；未换其他浏览器绕过。事件模拟、HTML导出与解码不代替前端。",
-  "current_revision_scope": "本轮仅GitHub素材引用、发布与本地同步；教学内容沿R7.3。远端22文件GET完整字节核验；Pages竞速实际操作、视频实际播放已核，Notebook真实阅读器仍待验。"
+  "limitations": "已提供同源完整阅读页并完成实际呈现核验。原生Notebook UI的环境限制单独保留，不以HTML阅读页冒称JupyterLab UI测试。",
+  "current_revision_scope": "公式分段与4处长等式分行；同源Notebook官方导出页的完整公式、19静态图、2输出图与18提示真实浏览器核验。196公式全部渲染、零报错；18提示逐一开合、默认关闭；390宽窄屏无截断。"
 }

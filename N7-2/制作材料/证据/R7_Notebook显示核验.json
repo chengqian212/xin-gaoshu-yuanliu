@@ -1,0 +1,248 @@
+{
+  "version": "R7.5-GitHub",
+  "notebook_cells": 17,
+  "markdown_images": 19,
+  "rendered_output_images": 2,
+  "details": 18,
+  "default_closed": true,
+  "display_math_source_blocks": 23,
+  "exporter": "Jupyter nbconvert HTMLExporter(lab)，从同一已运行Notebook直接生成，不另写教材正文",
+  "issues": [
+    {
+      "id": "R7.5-D01",
+      "type": "排版",
+      "before": "公式闭合符紧接句号/逗号，实际显示将标点独自落在下一行",
+      "fix": "公式独立成段，保留等式并去除游离标点；四处长等式用aligned分行"
+    },
+    {
+      "id": "R7.5-D02",
+      "type": "阅读支持",
+      "before": "GitHub自带Notebook预览持续Loading，本地JupyterLab在当前浏览器连接被拒绝",
+      "fix": "保留可运行Notebook，增加同一Notebook官方导出的阅读页及入口；平台预览问题单独标记，不冒称JupyterLab UI已测试"
+    }
+  ],
+  "browser": {
+    "surface": "ChatGPT in-app browser, Jupyter nbconvert HTMLExporter(lab)导出的真实阅读页",
+    "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html",
+    "desktop": {
+      "allHintsClosed": true,
+      "displayFormulaCount": 23,
+      "formulaCount": 196,
+      "formulaErrors": [],
+      "images": [
+        {
+          "alt": "起终点与重力方向",
+          "loaded": true
+        },
+        {
+          "alt": "三条轨道，只标A、B、C",
+          "loaded": true
+        },
+        {
+          "alt": "下降高度、沿路小段和速度方向",
+          "loaded": true
+        },
+        {
+          "alt": "默认落差1米时的路长与分段累计时间",
+          "loaded": true
+        },
+        {
+          "alt": "两层中的路线与各段计时",
+          "loaded": true
+        },
+        {
+          "alt": "圆周点轨迹与倒置后的轨道",
+          "loaded": true
+        },
+        {
+          "alt": "从起点整体放大旋轮线，使交点Q移到指定终点D",
+          "loaded": true
+        },
+        {
+          "alt": "给定轨道计时与选择最快轨道",
+          "loaded": true
+        },
+        {
+          "alt": "同样的重力与阻力系数，两次运动初速度相差20米每秒",
+          "loaded": true
+        },
+        {
+          "alt": "把常数改成函数，再展开求导",
+          "loaded": true
+        },
+        {
+          "alt": "No description has been provided for this image",
+          "loaded": true
+        },
+        {
+          "alt": "默认k为1时，两次速度、差值以及减半时间",
+          "loaded": true
+        },
+        {
+          "alt": "由斜率规律寻找曲线；将未知函数写成两部分的乘积",
+          "loaded": true
+        },
+        {
+          "alt": "只改变平方阻力项的两种滑行",
+          "loaded": true
+        },
+        {
+          "alt": "倒数求导与变回线性形式",
+          "loaded": true
+        },
+        {
+          "alt": "No description has been provided for this image",
+          "loaded": true
+        },
+        {
+          "alt": "默认c为0.25时，速度与前1秒路程的比较",
+          "loaded": true
+        },
+        {
+          "alt": "问题、历史尝试、关键文献与现代选择",
+          "loaded": true
+        },
+        {
+          "alt": "经过航门的路线与推力限制",
+          "loaded": true
+        },
+        {
+          "alt": "非零速度瞬时折转与平滑转向",
+          "loaded": true
+        },
+        {
+          "alt": "只放宽航门，其他条件相同",
+          "loaded": true
+        }
+      ],
+      "pageOverflow": false,
+      "rawTexVisible": false,
+      "renderedFormulaCount": 196
+    },
+    "hints": [
+      {
+        "errors": 0,
+        "index": 0,
+        "open": true,
+        "visible": true
+      },
+      {
+        "errors": 0,
+        "index": 1,
+        "open": true,
+        "visible": true
+      },
+      {
+        "errors": 0,
+        "index": 2,
+        "open": true,
+        "visible": true
+      },
+      {
+        "errors": 0,
+        "index": 3,
+        "open": true,
+        "visible": true
+      },
+      {
+        "errors": 0,
+        "index": 4,
+        "open": true,
+        "visible": true
+      },
+      {
+        "errors": 0,
+        "index": 5,
+        "open": true,
+        "visible": true
+      },
+      {
+        "errors": 0,
+        "index": 6,
+        "open": true,
+        "visible": true
+      },
+      {
+        "errors": 0,
+        "index": 7,
+        "open": true,
+        "visible": true
+      },
+      {
+        "errors": 0,
+        "index": 8,
+        "open": true,
+        "visible": true
+      },
+      {
+        "errors": 0,
+        "index": 9,
+        "open": true,
+        "visible": true
+      },
+      {
+        "errors": 0,
+        "index": 10,
+        "open": true,
+        "visible": true
+      },
+      {
+        "errors": 0,
+        "index": 11,
+        "open": true,
+        "visible": true
+      },
+      {
+        "errors": 0,
+        "index": 12,
+        "open": true,
+        "visible": true
+      },
+      {
+        "errors": 0,
+        "index": 13,
+        "open": true,
+        "visible": true
+      },
+      {
+        "errors": 0,
+        "index": 14,
+        "open": true,
+        "visible": true
+      },
+      {
+        "errors": 0,
+        "index": 15,
+        "open": true,
+        "visible": true
+      },
+      {
+        "errors": 0,
+        "index": 16,
+        "open": true,
+        "visible": true
+      },
+      {
+        "errors": 0,
+        "index": 17,
+        "open": true,
+        "visible": true
+      }
+    ],
+    "narrow": {
+      "width": 390,
+      "pageWidth": 375,
+      "pageOverflow": false,
+      "brokenImages": 0,
+      "formulaClipping": false
+    },
+    "screenshots": [
+      "R7_显示_积分.jpg",
+      "R7_显示_提示.jpg",
+      "R7_显示_换元.jpg",
+      "R7_显示_窄屏.jpg"
+    ]
+  },
+  "result": "Notebook同源导出阅读页的公式、图片与折叠提示实测通过",
+  "native_notebook_ui": "当前环境GitHub iframe持续Loading，localhost JupyterLab连接拒绝；未冒称原生Notebook UI通过"
+}

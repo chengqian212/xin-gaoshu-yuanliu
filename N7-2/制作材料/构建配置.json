@@ -1,6 +1,6 @@
 {
   "mode": "sources",
-  "version": "R7.4-GitHub",
+  "version": "R7.5-GitHub",
   "entrypoint": "制作材料/R7_build.py",
   "markdown_source": "源稿/R7_正文.md",
   "notebook": "notebook/N7-2_最速降线.ipynb",
@@ -108,5 +108,6 @@
     "branch": "main",
     "unit_path": "N7-2",
     "asset_commit": "ba96dd73570bfa6b1474c5b4e0cedcd644291fb2"
-  }
+  },
+  "reading_preview": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html"
 }

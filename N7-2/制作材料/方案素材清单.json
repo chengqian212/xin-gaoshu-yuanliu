@@ -1,5 +1,5 @@
 {
-  "version": "R6.6-plan-GitHub",
+  "version": "R6.7-plan-GitHub",
   "scope": "R7.4-GitHub发布链接同步，教学内容沿R6.5方案，用户授权取代默认本地素材引用。",
   "path_base": "单元根目录；阶段二写入学生版素材清单时转换为相对Notebook目录，并落实实际cell_id。",
   "plan": "制作材料/单元方案.html",
@@ -325,5 +325,10 @@
     "C": "连接OD的旋轮线段；默认a=0.5米、θ从0到π；H改变后重新拟合，不作单独纵向拉伸",
     "presets": "H=0.5、1、2米；L固定；g=9.8米每平方秒",
     "student_reveal": "预测前仅A/B/C，第二幕揭示C的旋轮线名称"
+  },
+  "reading_preview": {
+    "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html",
+    "local_path": "阅读预览.html",
+    "role": "Notebook导出阅读支持；不计入入口交互数量"
   }
 }

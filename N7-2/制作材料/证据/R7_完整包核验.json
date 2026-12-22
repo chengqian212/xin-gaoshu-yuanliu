@@ -1,13 +1,13 @@
 {
-  "version": "R7.4-GitHub",
+  "version": "R7.5-GitHub",
   "result": "文件、隔离重建与新解压内核运行通过；真实前端仍待验",
-  "file_count": 70,
+  "file_count": 80,
   "unzip_byte_identity": true,
   "isolated_rebuild_source_identity": true,
   "cells": 17,
   "code_cells": 5,
   "fresh_extracted_kernel": "passed",
   "frontend": "pending",
-  "extracted_path": "交付包\\复查\\N72_R7_09256dyf\\N7-2_最速降线",
+  "extracted_path": "交付包\\复查\\N72_R7_2m6gdk3h\\N7-2_最速降线",
   "excluded": "R4旧资源与旧源稿、缓存、Manim临时分片、早期HTML导出、环境目录不进入当前包"
 }

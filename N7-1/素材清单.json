@@ -58,14 +58,14 @@
       "storage": "url",
       "path": "../图示/F7-1-opening.png",
       "cell_id": "opening",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "两枚同高钉子、整段链条与最低点；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-opening.png",
       "repository_path": "N7-1/图示/F7-1-opening.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -76,14 +76,14 @@
       "storage": "url",
       "path": "../图示/F7-1-outline.png",
       "cell_id": "act1",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "整段描线、抛物线与几个测量位置，同尺度；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-outline.png",
       "repository_path": "N7-1/图示/F7-1-outline.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -94,14 +94,14 @@
       "storage": "url",
       "path": "../图示/F7-1-force.png",
       "cell_id": "act2",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "最低点到右端的链段，两端拉力、水平分量H、重量ws、切线角theta；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-force.png",
       "repository_path": "N7-1/图示/F7-1-force.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -112,14 +112,14 @@
       "storage": "url",
       "path": "../图示/F7-1-chord.png",
       "cell_id": "equation",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "短弦及水平、竖直增量，逐步细分；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-chord.png",
       "repository_path": "N7-1/图示/F7-1-chord.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -130,14 +130,14 @@
       "storage": "url",
       "path": "../视频/V7-1a.mp4",
       "cell_id": "equation",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "链段平衡、分量之比、短弦除以水平增量、弧长变化率与再次求导",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "source_path": "../Manim源码/video_scene.py",
       "scene_name": "CatenaryBalance",
       "render_command": "python -m manim -qm video_scene.py CatenaryBalance",
@@ -151,14 +151,14 @@
       "storage": "url",
       "path": "../图示/F7-1-history.png",
       "cell_id": "act3",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "对应指数高度和取平均所得点；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-history.png",
       "repository_path": "N7-1/图示/F7-1-history.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -169,14 +169,14 @@
       "storage": "url",
       "path": "../图示/F7-1-integrate.png",
       "cell_id": "derivation",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "从斜率变化关系求出斜率，再累计成高度；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-integrate.png",
       "repository_path": "N7-1/图示/F7-1-integrate.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -187,14 +187,14 @@
       "storage": "url",
       "path": "../图示/F7-1-solution.png",
       "cell_id": "solution-check",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "函数、导数与方程两边的对应关系",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-solution.png",
       "repository_path": "N7-1/图示/F7-1-solution.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -205,14 +205,14 @@
       "storage": "url",
       "path": "../图示/F7-1-approx.png",
       "cell_id": "task02",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "相同最低点、比较范围和同一横坐标处的高度差，不画出答案；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-approx.png",
       "repository_path": "N7-1/图示/F7-1-approx.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -223,14 +223,14 @@
       "storage": "url",
       "path": "../图示/F7-1-residual.png",
       "cell_id": "task04",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "标检查位置、方程两边代表的量及差值定义；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-residual.png",
       "repository_path": "N7-1/图示/F7-1-residual.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -241,14 +241,14 @@
       "storage": "url",
       "path": "../图示/F7-1-genealogy.png",
       "cell_id": "explain04",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "1638挂链描线、1690征题、1691解答及现代方程表达，题名年份与链接；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "role": "genealogy",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-genealogy.png",
       "repository_path": "N7-1/图示/F7-1-genealogy.png",
@@ -260,14 +260,14 @@
       "storage": "url",
       "path": "../图示/F7-1-conditions.png",
       "cell_id": "conditions",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "固定a的曲线族、指定位置的高度和切线条件；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-conditions.png",
       "repository_path": "N7-1/图示/F7-1-conditions.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -278,14 +278,14 @@
       "storage": "url",
       "path": "../图示/F7-1-fixed.png",
       "cell_id": "conditions-html",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "同支点同链长、两种每米重量；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-fixed.png",
       "repository_path": "N7-1/图示/F7-1-fixed.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -296,14 +296,14 @@
       "storage": "url",
       "path": "../图示/F7-1-release.png",
       "cell_id": "conditions-html",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "网页面板读法：半跨、总长、下垂量；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-release.png",
       "repository_path": "N7-1/图示/F7-1-release.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -314,14 +314,14 @@
       "storage": "url",
       "path": "../交互/H7-1a.html",
       "cell_id": "conditions-html",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "固定支点与链长后改变w，预测后揭示、重置；新页面待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "role": "entry_model",
       "url": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-1/%E4%BA%A4%E4%BA%92/H7-1a.html?v=3df4d9ba6076",
       "repository_path": "N7-1/交互/H7-1a.html",
@@ -333,14 +333,14 @@
       "storage": "url",
       "path": "../图示/F7-1-length.png",
       "cell_id": "task07",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "同一对支点与三种链长，直线距离与实际长度；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-length.png",
       "repository_path": "N7-1/图示/F7-1-length.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -351,14 +351,14 @@
       "storage": "url",
       "path": "../图示/F7-1-substitution.png",
       "cell_id": "homogeneous",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "比值代换、乘积求导与分离变量的三步对应",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-substitution.png",
       "repository_path": "N7-1/图示/F7-1-substitution.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -369,14 +369,14 @@
       "storage": "url",
       "path": "../图示/F7-1-product.png",
       "cell_id": "task09",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "边长x与u的矩形，两条增量窄带与小角块；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-product.png",
       "repository_path": "N7-1/图示/F7-1-product.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -387,14 +387,14 @@
       "storage": "url",
       "path": "../图示/F7-1-review.png",
       "cell_id": "review",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "历史问题到方程、求解、检查与条件，旁列两种变量代换；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-review.png",
       "repository_path": "N7-1/图示/F7-1-review.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -405,14 +405,14 @@
       "storage": "url",
       "path": "../图示/F7-1-arch-intro.png",
       "cell_id": "card-p4",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "挂链受拉与倒置拱受压的对象对应；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-arch-intro.png",
       "repository_path": "N7-1/图示/F7-1-arch-intro.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -423,14 +423,14 @@
       "storage": "url",
       "path": "../图示/F7-1-arch-force.png",
       "cell_id": "card-p4",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "链段与拱段的力箭头留出待画位置；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-arch-force.png",
       "repository_path": "N7-1/图示/F7-1-arch-force.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -441,14 +441,14 @@
       "storage": "url",
       "path": "../图示/F7-1-arch-load.png",
       "cell_id": "card-p4",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "三段绳、两接点、相等及左重两套荷载示意；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-arch-load.png",
       "repository_path": "N7-1/图示/F7-1-arch-load.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -459,14 +459,14 @@
       "storage": "url",
       "path": "../图示/F7-1-arch-model.png",
       "cell_id": "card-p4",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "悬挂模型、照片翻转和建筑构形三步，自绘示意；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-arch-model.png",
       "repository_path": "N7-1/图示/F7-1-arch-model.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -477,14 +477,14 @@
       "storage": "url",
       "path": "../图示/F7-1-energy-intro.png",
       "cell_id": "card-p5",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "相同端点和链长、不同形状及各段重心；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-energy-intro.png",
       "repository_path": "N7-1/图示/F7-1-energy-intro.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -495,14 +495,14 @@
       "storage": "url",
       "path": "../图示/F7-1-energy-candidates.png",
       "cell_id": "card-p5",
-      "status": "produced",
+      "status": "verified",
       "required": true,
       "purpose": "两组等长链节构形和一组违规构形，只示对象不示能量排序；图稿待制作",
       "checks": {
-        "functional": false,
-        "frontend": false
+        "functional": true,
+        "frontend": true
       },
-      "evidence": "",
+      "evidence": "制作材料/GitHub素材核验.json",
       "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/3df4d9ba60761890f64b67100b869814de93ba50/N7-1/%E5%9B%BE%E7%A4%BA/F7-1-energy-candidates.png",
       "repository_path": "N7-1/图示/F7-1-energy-candidates.png",
       "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50"
@@ -616,5 +616,10 @@
         ]
       }
     ]
+  },
+  "publication": {
+    "repository": "chengqian212/xin-gaoshu-yuanliu",
+    "assets_commit": "3df4d9ba60761890f64b67100b869814de93ba50",
+    "frontend_tested_commit": "34c722a577ee704ec127765bd172198f12944da5"
   }
 }

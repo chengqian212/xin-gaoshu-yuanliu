@@ -1,6 +1,6 @@
 # N7-2 最速降线
 
-R7.5-GitHub链接版教材：[使用说明](使用说明.md) · [学生Notebook](notebook/N7-2_最速降线.ipynb)。
+R7.7-GitHub链接版教材：[使用说明](使用说明.md) · [学生Notebook](notebook/N7-2_最速降线.ipynb)。
 
 正文按四幕展开，含3代码实验、19教学图、1交互、1段65秒视频、1前沿卡。
 数学与顺序运行、在线交互和视频已核；完整阅读页的公式、全部图片和折叠提示已实测。GitHub原生Notebook预览已重新初始化并在新开页面复核通过；详情见制作材料/单元记录.md。
@@ -11,4 +11,6 @@ R7.5-GitHub链接版教材：[使用说明](使用说明.md) · [学生Notebook]
 
 [完整阅读页：公式、图片与折叠提示](https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html)（由同一Notebook直接导出；代码实验请下载Notebook运行）。GitHub原生预览已确认可显示；此页保留作阅读辅助。
 
-原生预览若偶发加载很慢，可在GitHub文件页切换Code再回Preview后等待。原生静态渲染本次将提示展开显示，源Notebook的折叠标记保留。
+原生预览若偶发加载很慢，可在GitHub文件页切换Code再回Preview后等待。18个提示已在GitHub原生Preview逐条检查：三层默认收起，点击展开，再次点击收起。
+
+R7.7：原生Notebook提示采用标准SVG声明式开合，不依赖阅读页或运行代码。正文Markdown仍保存原来的18个三层提示内容，构建时生成原生兼容控件；提示原始SVG链接指向GitHub固定提交。未点击的提示不显示内容。

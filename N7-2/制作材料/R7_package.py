@@ -1,5 +1,5 @@
 from pathlib import Path
-import hashlib,json,shutil,subprocess,sys,tempfile,zipfile
+import hashlib,json,re,shutil,subprocess,sys,tempfile,zipfile
 import nbformat
 
 ROOT=Path(__file__).resolve().parent.parent
@@ -12,10 +12,13 @@ def files():
         "问题轨道/problems.json","notebook/N7-2_最速降线.ipynb","Manim源码/V7_2_科普.py",
         "Manim源码/README.md","交互/H7-2a_轨道数据.js","制作材料/构建配置.json",
         "制作材料/环境说明.md","制作材料/单元记录.md","制作材料/单元方案.html",
-        "制作材料/方案素材清单.json","制作材料/GitHub发布配置.json","阅读预览.html"]}
+        "制作材料/方案素材清单.json","制作材料/GitHub发布配置.json","制作材料/提示素材.json","阅读预览.html"]}
     selected.update((ROOT/"源稿").glob("R7_*"))
     selected.update((ROOT/"制作材料").glob("R7_*.py"))
     selected.add(ROOT/"制作材料/R7_html_verify.cjs")
+    record=(ROOT/"制作材料/单元记录.md").read_text(encoding="utf-8")
+    identity=re.search(r"当前文件身份：\[s-[0-9a-f]+\]\((快照/[^)]+)\)",record)
+    if identity:selected.add(ROOT/"制作材料"/identity[1])
     # Post-commit receipts cannot be embedded into the commit they identify.
     # Keep them local so a later download never replaces the new receipt with an old one.
     post_commit = {"R7_GitHub教材提交.json", "R7_GitHub同步回本地.json"}
@@ -24,6 +27,7 @@ def files():
     selected.update(EVIDENCE.glob("R7_视频*秒.png"))
     selected.update(EVIDENCE.glob("R7_显示_*.jpg"))
     selected.update(EVIDENCE.glob("R7_原生预览_*.jpg"))
+    selected.update(EVIDENCE.glob("R7_提示_*.png"))
     selected.add(EVIDENCE/"R7_视频公式复核.png")
     m=json.loads((ROOT/"素材清单.json").read_text(encoding="utf-8"))
     selected.update((ROOT/"notebook"/r.get("local_path",r["path"])).resolve()
@@ -58,7 +62,10 @@ def main():
     (isolated/"制作材料").mkdir(parents=True)
     (isolated/"源稿").mkdir()
     for p in (ROOT/"源稿").glob("R7_*"):shutil.copy2(p,isolated/"源稿"/p.name)
-    for p in ["R7_build.py","构建配置.json"]:shutil.copy2(ROOT/"制作材料"/p,isolated/"制作材料"/p)
+    for p in ["R7_build.py","R7_hints.py","构建配置.json","提示素材.json"]:
+        shutil.copy2(ROOT/"制作材料"/p,isolated/"制作材料"/p)
+    (isolated/"图示").mkdir()
+    for p in (ROOT/"图示").glob("F7-2_hint_*.svg"):shutil.copy2(p,isolated/"图示"/p.name)
     subprocess.run([sys.executable,str(isolated/"制作材料/R7_build.py")],check=True,capture_output=True)
     original=nbformat.read(ROOT/"notebook/N7-2_最速降线.ipynb",as_version=4)
     rebuilt=nbformat.read(isolated/"notebook/N7-2_最速降线.ipynb",as_version=4)

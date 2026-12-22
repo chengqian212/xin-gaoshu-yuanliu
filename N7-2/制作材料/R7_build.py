@@ -10,6 +10,10 @@ def build(output=None):
     text = (ROOT/config["markdown_source"]).read_text(encoding="utf-8")
     parts = re.split(r"<!-- cell:([\w-]+) -->\s*", text)
     sections = {parts[i]: parts[i+1].strip()+"\n" for i in range(1,len(parts),2)}
+    if config.get("hint_adapter"):
+        from R7_hints import adapt
+        manifest=json.loads((ROOT/config["hint_adapter"]["manifest"]).read_text(encoding="utf-8"))
+        sections={key:adapt(value,manifest) for key,value in sections.items()}
     cells=[]
     for entry in config["cells"]:
         item=entry["id"]
@@ -27,7 +31,8 @@ def build(output=None):
     nb=nbformat.v4.new_notebook(cells=cells)
     nb.metadata.update(kernelspec={"display_name":"Python 3","language":"python","name":"python3"},
                        language_info={"name":"python","version":"3.12"},
-                       gaoshu={"unit":"N7-2","version":config.get("version","R7"),"source_mode":"UTF-8 sources"})
+                       gaoshu={"unit":"N7-2","version":config.get("version","R7"),"source_mode":"UTF-8 sources",
+                               "hint_adapter":config.get("hint_adapter",{}).get("mode","details")})
     target=Path(output) if output else ROOT/"notebook/N7-2_最速降线.ipynb"
     target.parent.mkdir(exist_ok=True,parents=True);nbformat.write(nb,target)
     return target

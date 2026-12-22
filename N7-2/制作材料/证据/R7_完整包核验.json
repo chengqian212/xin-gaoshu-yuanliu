@@ -1,14 +1,15 @@
 {
-  "version": "R7.5-GitHub",
-  "result": "文件、隔离重建与新解压内核运行通过；GitHub原生预览已实际核验，details展开的呈现限制另记",
-  "file_count": 85,
+  "version": "R7.7-GitHub",
+  "result": "文件、隔离重建、新解压内核运行及GitHub原生候选18提示开合通过；最终提交复核见项目交付回执",
+  "file_count": 111,
   "unzip_byte_identity": true,
   "isolated_rebuild_source_identity": true,
   "cells": 17,
   "code_cells": 5,
   "fresh_extracted_kernel": "passed",
-  "frontend": "native_notebook_preview_passed; native_details_expanded",
-  "extracted_path": "交付包\\复查\\N72_R7_6tmvj20u\\N7-2_最速降线",
+  "frontend": "GitHub native Preview candidate: 18/18 click-open-close passed",
+  "extracted_path": "交付包\\复查\\N72_R7_ycb71iql\\N7-2_最速降线",
   "excluded": "R4旧资源与旧源稿、缓存、Manim临时分片、早期HTML导出、环境目录不进入当前包",
-  "frontend_evidence": "R7_原生Notebook预览核验.json"
+  "frontend_evidence": "制作材料/证据/R7_原生提示核验.json",
+  "content_snapshot": "s-2882a39aa73a389cc4c5a97c7acf2281a4014d8ee1cf5cbc7c4d2a79f59a8cc7"
 }

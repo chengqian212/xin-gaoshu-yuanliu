@@ -1,6 +1,6 @@
 {
   "mode": "sources",
-  "version": "R7.5-GitHub",
+  "version": "R7.7-GitHub",
   "entrypoint": "制作材料/R7_build.py",
   "markdown_source": "源稿/R7_正文.md",
   "notebook": "notebook/N7-2_最速降线.ipynb",
@@ -109,5 +109,11 @@
     "unit_path": "N7-2",
     "asset_commit": "ba96dd73570bfa6b1474c5b4e0cedcd644291fb2"
   },
-  "reading_preview": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html"
+  "reading_preview": "https://chengqian212.github.io/xin-gaoshu-yuanliu/N7-2/%E9%98%85%E8%AF%BB%E9%A2%84%E8%A7%88.html",
+  "hint_adapter": {
+    "mode": "native-svg-disclosure",
+    "manifest": "制作材料/提示素材.json",
+    "canonical_source": "源稿/R7_正文.md",
+    "count": 18
+  }
 }

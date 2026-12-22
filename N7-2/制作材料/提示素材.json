@@ -1,0 +1,335 @@
+{
+  "version": "R7.7-hints",
+  "source": "源稿/R7_正文.md",
+  "entries": [
+    {
+      "id": "n72h01",
+      "title": "提示 1 · 方向",
+      "body": "出发速度、起点、终点和重力相同，改变的只有轨道。",
+      "body_sha256": "0a5a5cd060abb04cf1c28cfe1fe6235139a8ca58f3580cd12b6082818fd43e52",
+      "cell_id": "r7-act1",
+      "local_path": "../图示/F7-2_hint_01.png",
+      "width": 320,
+      "height": 90,
+      "lines": [
+        "出发速度、起点、终点和重力相",
+        "同，改变的只有轨道。"
+      ],
+      "status": "drawn",
+      "local_svg_path": "../图示/F7-2_hint_01.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_01.svg"
+    },
+    {
+      "id": "n72h02",
+      "title": "提示 2 · 关键步骤",
+      "body": "较陡的开头可能让滑块较早获得速度，但绕路也需要时间。",
+      "body_sha256": "b0cb0f848cc1fb62eb14fb2dccb0209dc459db370addcd34fdcd9c6b15a2275f",
+      "cell_id": "r7-act1",
+      "local_path": "../图示/F7-2_hint_02.png",
+      "width": 320,
+      "height": 90,
+      "lines": [
+        "较陡的开头可能让滑块较早获得",
+        "速度，但绕路也需要时间。"
+      ],
+      "status": "drawn",
+      "local_svg_path": "../图示/F7-2_hint_02.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_02.svg"
+    },
+    {
+      "id": "n72h03",
+      "title": "提示 3 · 完整解答",
+      "body": "默认条件下C最先到，A最短却没有最先到。B和C开头都很陡，“起步越陡一定最好”也不足以回答问题。一次三轨比赛没有证明所有轨道中谁最快。",
+      "body_sha256": "db55b5ab5abc61c3fdd000ff47c27ce40693fecb568fc1d17227c053b1a11389",
+      "cell_id": "r7-act1",
+      "local_path": "../图示/F7-2_hint_03.png",
+      "width": 320,
+      "height": 192,
+      "lines": [
+        "默认条件下C最先到，A最短却没",
+        "有最先到。B和C开头都很陡，“",
+        "起步越陡一定最好”也不足以回",
+        "答问题。一次三轨比赛没有证明",
+        "所有轨道中谁最快。"
+      ],
+      "status": "drawn",
+      "local_svg_path": "../图示/F7-2_hint_03.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_03.svg"
+    },
+    {
+      "id": "n72h04",
+      "title": "提示 1 · 方向",
+      "body": "三段速度不同，不能把长度先加起来，再随便除以一个速度。",
+      "body_sha256": "15863f42e44306201bfbda39b10eebf13eef3fda8c132c2dd0fbdb76ae865330",
+      "cell_id": "r7-act2",
+      "local_path": "../图示/F7-2_hint_04.png",
+      "width": 320,
+      "height": 90,
+      "lines": [
+        "三段速度不同，不能把长度先加",
+        "起来，再随便除以一个速度。"
+      ],
+      "status": "drawn",
+      "local_svg_path": "../图示/F7-2_hint_04.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_04.svg"
+    },
+    {
+      "id": "n72h05",
+      "title": "提示 2 · 关键步骤",
+      "body": "用表中三组数据分别相除，再相加。使用显示的6位小数即可。",
+      "body_sha256": "ad724ae2ea313443d70f408f6177e6169720a9f674ead4634865a49c4699caff",
+      "cell_id": "r7-act2",
+      "local_path": "../图示/F7-2_hint_05.png",
+      "width": 320,
+      "height": 90,
+      "lines": [
+        "用表中三组数据分别相除，再相",
+        "加。使用显示的6位小数即可。"
+      ],
+      "status": "drawn",
+      "local_svg_path": "../图示/F7-2_hint_05.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_05.svg"
+    },
+    {
+      "id": "n72h06",
+      "title": "提示 3 · 完整解答",
+      "body": "应填$T_3=\\frac{\\Delta s_1}{v_1}+\\frac{\\Delta s_2}{v_2}+\\frac{\\Delta s_3}{v_3}$，程序按当前显示表核对，允许误差$0.002$秒。粗分三段的近似值不需要与精细积分时间完全相等，尤其刚出发时速度变化很快。",
+      "body_sha256": "25037416eefc1a6fe784547d5094ee7c4020cca68ef7cf2501597821a9e55ed1",
+      "cell_id": "r7-act2",
+      "local_path": "../图示/F7-2_hint_06.png",
+      "width": 320,
+      "height": 192,
+      "lines": [
+        "应填$T_3=\\frac{\\Delta s_1}{v_1}+\\frac{\\Delta s_2}{v_2}+\\frac{\\Delta s_3}{v_3}$，程序按",
+        "当前显示表核对，允许误差",
+        "$0.002$秒。粗分三段的近似值不",
+        "需要与精细积分时间完全相等，",
+        "尤其刚出发时速度变化很快。"
+      ],
+      "status": "drawn",
+      "local_svg_path": "../图示/F7-2_hint_06.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_06.svg"
+    },
+    {
+      "id": "n72h07",
+      "title": "提示 1 · 方向",
+      "body": "把两次运动的方程相减，看看相同的重力项会怎样。",
+      "body_sha256": "8ac0ddc0c674c5ce0cb42568d1b4b1a90d497ab0f4a713ff944201e83f38e9d6",
+      "cell_id": "r7-e2",
+      "local_path": "../图示/F7-2_hint_07.png",
+      "width": 320,
+      "height": 90,
+      "lines": [
+        "把两次运动的方程相减，看看相",
+        "同的重力项会怎样。"
+      ],
+      "status": "drawn",
+      "local_svg_path": "../图示/F7-2_hint_07.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_07.svg"
+    },
+    {
+      "id": "n72h08",
+      "title": "提示 2 · 关键步骤",
+      "body": "两次的差值满足$d'+kd=0$，这是本幕要学习的齐次线性方程。求出$d(t)$后，让它等于初始差值的一半。",
+      "body_sha256": "63e550e624d7707221e6c680b3b01b97d2b6ef0fa880e4090042075b3f89a766",
+      "cell_id": "r7-e2",
+      "local_path": "../图示/F7-2_hint_08.png",
+      "width": 320,
+      "height": 158,
+      "lines": [
+        "两次的差值满足$d'+kd=0$，这",
+        "是本幕要学习的齐次线性方程。",
+        "求出$d(t)$后，让它等于初始差值的",
+        "一半。"
+      ],
+      "status": "drawn",
+      "local_svg_path": "../图示/F7-2_hint_08.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_08.svg"
+    },
+    {
+      "id": "n72h09",
+      "title": "提示 3 · 完整解答",
+      "body": "$d(t)=20e^{-kt}$。令$d(T)=10$，得到$e^{-kT}=\\frac{1}{2}$，故$T=\\frac{\\ln2}{k}$。$k=1$时约$0.693$秒，$k=2$时约$0.347$秒，减半时间随之减半。它与初始差值的具体大小、相同的重力项无关。初值计算仍在后文完成：两次的$C$分别为$-9.8$、$10.2$。",
+      "body_sha256": "83d288ea7b5ed9e0121e91ecd701d4c6f532ec067ade028fa64ad03a50dbf349",
+      "cell_id": "r7-e2",
+      "local_path": "../图示/F7-2_hint_09.png",
+      "width": 320,
+      "height": 260,
+      "lines": [
+        "$d(t)=20e^{-kt}$。令$d(T)=10$，得",
+        "到$e^{-kT}=\\frac{1}{2}$，故$T=\\frac{\\ln2}{k}$。$k=1$时",
+        "约$0.693$秒，$k=2$时约$0.347$秒",
+        "，减半时间随之减半。它与初始",
+        "差值的具体大小、相同的重力项",
+        "无关。初值计算仍在后文完成：",
+        "两次的$C$分别为$-9.8$、$10.2$。"
+      ],
+      "status": "drawn",
+      "local_svg_path": "../图示/F7-2_hint_09.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_09.svg"
+    },
+    {
+      "id": "n72h10",
+      "title": "提示 1 · 方向",
+      "body": "初速度和一次阻力相同，新增平方阻力在正速度下也向后。",
+      "body_sha256": "32a36cb1d156c02781bc1d89327bf5b1b05a95300a367ab91d896b4c5bee7475",
+      "cell_id": "r7-act4",
+      "local_path": "../图示/F7-2_hint_10.png",
+      "width": 320,
+      "height": 90,
+      "lines": [
+        "初速度和一次阻力相同，新增平",
+        "方阻力在正速度下也向后。"
+      ],
+      "status": "drawn",
+      "local_svg_path": "../图示/F7-2_hint_10.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_10.svg"
+    },
+    {
+      "id": "n72h11",
+      "title": "提示 2 · 关键步骤",
+      "body": "用$c=0$路程减去当前$c$的路程。改成$c=0$时两者相同，差为零。",
+      "body_sha256": "03e77e6bff7b89911cf652b01d2901f3ff2a06d2ea091c61b2b93e59d9be987d",
+      "cell_id": "r7-act4",
+      "local_path": "../图示/F7-2_hint_11.png",
+      "width": 320,
+      "height": 90,
+      "lines": [
+        "用$c=0$路程减去当前$c$的路程。",
+        "改成$c=0$时两者相同，差为零。"
+      ],
+      "status": "drawn",
+      "local_svg_path": "../图示/F7-2_hint_11.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_11.svg"
+    },
+    {
+      "id": "n72h12",
+      "title": "提示 3 · 完整解答",
+      "body": "$\\Delta s=s_{c=0}(1)-s_c(1)$，默认约$0.569$米，容差$0.002$米。改变$c$后重算。默认平方阻力使速度较低、路程较少；倒数换元使平方项约掉，转成$w'-bw=c$，求完仍要换回$v$回答运动问题。",
+      "body_sha256": "2dde8fa4c77a9502b974c7da5c3f0495939bd03108fd693d7cb88dcd976d0887",
+      "cell_id": "r7-act4",
+      "local_path": "../图示/F7-2_hint_12.png",
+      "width": 320,
+      "height": 226,
+      "lines": [
+        "$\\Delta s=s_{c=0}(1)-s_c(1)$，默认约",
+        "$0.569$米，容差$0.002$米。改变$c$",
+        "后重算。默认平方阻力使速度较",
+        "低、路程较少；倒数换元使平方",
+        "项约掉，转成$w'-bw=c$，求完",
+        "仍要换回$v$回答运动问题。"
+      ],
+      "status": "drawn",
+      "local_svg_path": "../图示/F7-2_hint_12.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_12.svg"
+    },
+    {
+      "id": "n72h13",
+      "title": "提示 1 · 方向",
+      "body": "快慢不变，方向改变，速度也改变。",
+      "body_sha256": "945b89abfdd0d4c2a3749bfaad5e65b78ab4ed9cd16604582f73b3d457ac1290",
+      "cell_id": "r7-frontier",
+      "local_path": "../图示/F7-2_hint_13.png",
+      "width": 320,
+      "height": 90,
+      "lines": [
+        "快慢不变，方向改变，速度也改",
+        "变。"
+      ],
+      "status": "drawn",
+      "local_svg_path": "../图示/F7-2_hint_13.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_13.svg"
+    },
+    {
+      "id": "n72h14",
+      "title": "提示 2 · 关键步骤",
+      "body": "在零时间里改变一个非零速度，需要无限大的变化率。",
+      "body_sha256": "f55eb28d379465b206aa77aa29bd554fbe301d6301e9d8c82c0a6c23321f6a68",
+      "cell_id": "r7-frontier",
+      "local_path": "../图示/F7-2_hint_14.png",
+      "width": 320,
+      "height": 90,
+      "lines": [
+        "在零时间里改变一个非零速度，",
+        "需要无限大的变化率。"
+      ],
+      "status": "drawn",
+      "local_svg_path": "../图示/F7-2_hint_14.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_14.svg"
+    },
+    {
+      "id": "n72h15",
+      "title": "提示 3 · 评价依据",
+      "body": "指出非零速度瞬时折转做不到即可。平滑B只是避免了这个明显问题，图未证明它满足所有条件或最优。",
+      "body_sha256": "fe7f97ac5c7ff1c74be55d3a61c637a0ceacf5f9ec223804594e89c4c7358fff",
+      "cell_id": "r7-frontier",
+      "local_path": "../图示/F7-2_hint_15.png",
+      "width": 320,
+      "height": 158,
+      "lines": [
+        "指出非零速度瞬时折转做不到即",
+        "可。平滑B只是避免了这个明显问",
+        "题，图未证明它满足所有条件或",
+        "最优。"
+      ],
+      "status": "drawn",
+      "local_svg_path": "../图示/F7-2_hint_15.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_15.svg"
+    },
+    {
+      "id": "n72h16",
+      "title": "提示 1 · 方向",
+      "body": "旧路线穿过窄门，放宽后有挡住它吗？",
+      "body_sha256": "6da960a625856a18c4671b3c6d4f82ddb97fd5c535239ce56f3fb47022ff91a5",
+      "cell_id": "r7-frontier",
+      "local_path": "../图示/F7-2_hint_16.png",
+      "width": 320,
+      "height": 90,
+      "lines": [
+        "旧路线穿过窄门，放宽后有挡住",
+        "它吗？"
+      ],
+      "status": "drawn",
+      "local_svg_path": "../图示/F7-2_hint_16.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_16.svg"
+    },
+    {
+      "id": "n72h17",
+      "title": "提示 2 · 关键步骤",
+      "body": "即使没有找到新路线，原方案仍能执行。",
+      "body_sha256": "0f550d03f4be91bb8d3b84d09bbcd83410be70f7ddb7dc3aa512991dd8da7b45",
+      "cell_id": "r7-frontier",
+      "local_path": "../图示/F7-2_hint_17.png",
+      "width": 320,
+      "height": 90,
+      "lines": [
+        "即使没有找到新路线，原方案仍",
+        "能执行。"
+      ],
+      "status": "drawn",
+      "local_svg_path": "../图示/F7-2_hint_17.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_17.svg"
+    },
+    {
+      "id": "n72h18",
+      "title": "提示 3 · 评价依据",
+      "body": "旧方案仍可用，允许方案只增加，所以理想最优用时不会被迫变长，可能变短或不变。程序能否找到改进是另一件事。这是比较条件，不是设计控制器。",
+      "body_sha256": "702028e7427f13af935696edbdc1bb523236ad3c786a713c8a1b7dae4205953e",
+      "cell_id": "r7-frontier",
+      "local_path": "../图示/F7-2_hint_18.png",
+      "width": 320,
+      "height": 192,
+      "lines": [
+        "旧方案仍可用，允许方案只增加",
+        "，所以理想最优用时不会被迫变",
+        "长，可能变短或不变。程序能否",
+        "找到改进是另一件事。这是比较",
+        "条件，不是设计控制器。"
+      ],
+      "status": "drawn",
+      "local_svg_path": "../图示/F7-2_hint_18.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_18.svg"
+    }
+  ],
+  "urls_ready": true
+}

@@ -1,0 +1,122 @@
+{
+  "version": "R7.7-GitHub",
+  "notebook_sha256": "fd06eff99d5900ba1429226832ccf33d92a51d7b1d2f3cd549653cb9f9cc5fbf",
+  "canonical_sources_unchanged": true,
+  "all_code_sources_unchanged": true,
+  "native_test_candidate_sources_identical_except_asset_commit": true,
+  "cells": 17,
+  "hint_controls": 18,
+  "hint_math_tokens": 24,
+  "script_or_event_handler_attributes": 0,
+  "remote_hint_assets": [
+    {
+      "id": "n72h01",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_01.svg",
+      "bytes": 19252,
+      "sha256_identity": true
+    },
+    {
+      "id": "n72h02",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_02.svg",
+      "bytes": 24509,
+      "sha256_identity": true
+    },
+    {
+      "id": "n72h03",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_03.svg",
+      "bytes": 44093,
+      "sha256_identity": true
+    },
+    {
+      "id": "n72h04",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_04.svg",
+      "bytes": 19711,
+      "sha256_identity": true
+    },
+    {
+      "id": "n72h05",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_05.svg",
+      "bytes": 20612,
+      "sha256_identity": true
+    },
+    {
+      "id": "n72h06",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_06.svg",
+      "bytes": 52906,
+      "sha256_identity": true
+    },
+    {
+      "id": "n72h07",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_07.svg",
+      "bytes": 18433,
+      "sha256_identity": true
+    },
+    {
+      "id": "n72h08",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_08.svg",
+      "bytes": 32996,
+      "sha256_identity": true
+    },
+    {
+      "id": "n72h09",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_09.svg",
+      "bytes": 54728,
+      "sha256_identity": true
+    },
+    {
+      "id": "n72h10",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_10.svg",
+      "bytes": 17497,
+      "sha256_identity": true
+    },
+    {
+      "id": "n72h11",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_11.svg",
+      "bytes": 20825,
+      "sha256_identity": true
+    },
+    {
+      "id": "n72h12",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_12.svg",
+      "bytes": 54420,
+      "sha256_identity": true
+    },
+    {
+      "id": "n72h13",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_13.svg",
+      "bytes": 11253,
+      "sha256_identity": true
+    },
+    {
+      "id": "n72h14",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_14.svg",
+      "bytes": 19123,
+      "sha256_identity": true
+    },
+    {
+      "id": "n72h15",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_15.svg",
+      "bytes": 40081,
+      "sha256_identity": true
+    },
+    {
+      "id": "n72h16",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_16.svg",
+      "bytes": 15301,
+      "sha256_identity": true
+    },
+    {
+      "id": "n72h17",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_17.svg",
+      "bytes": 18669,
+      "sha256_identity": true
+    },
+    {
+      "id": "n72h18",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_18.svg",
+      "bytes": 47336,
+      "sha256_identity": true
+    }
+  ],
+  "scope": "标准SVG呈现适配，未改教材内容、题目、计算或平台过滤规则；18条原生点击证据见R7_原生提示核验.json"
+}

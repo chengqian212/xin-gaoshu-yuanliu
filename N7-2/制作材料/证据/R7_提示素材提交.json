@@ -1,0 +1,98 @@
+{
+  "repository": "chengqian212/xin-gaoshu-yuanliu",
+  "branch": "main",
+  "commit": "dc4dc0d3ef09b588ba381661a77606d99afa252a",
+  "parent": "00bcc6dfd2996d4b850fef4ddec71fe04a0ba14c",
+  "files": [
+    {
+      "path": "N7-2/图示/F7-2_hint_01.svg",
+      "sha256": "49e1e7c5e293d3fd4a3ff956eb4c1564121e7be3af6519f4c7bb6307222f1f8a",
+      "bytes": 19252
+    },
+    {
+      "path": "N7-2/图示/F7-2_hint_02.svg",
+      "sha256": "95d12643f13f98a8c4d6067c10361402cefc8cf70ff6ba1a613d992557a6e1a3",
+      "bytes": 24509
+    },
+    {
+      "path": "N7-2/图示/F7-2_hint_03.svg",
+      "sha256": "25219dae4c538f199c21b96533c3fee109571c5121966ba34f3774f13cae12e2",
+      "bytes": 44093
+    },
+    {
+      "path": "N7-2/图示/F7-2_hint_04.svg",
+      "sha256": "4a0ca9ec4b5608937dc3e53e60928978aa431aa324330306c3212a4f2f257faf",
+      "bytes": 19711
+    },
+    {
+      "path": "N7-2/图示/F7-2_hint_05.svg",
+      "sha256": "9ba236884f226619ea2dc2cad135c8ebd757f3b42557f50f70d8a8ce4f72b6a9",
+      "bytes": 20612
+    },
+    {
+      "path": "N7-2/图示/F7-2_hint_06.svg",
+      "sha256": "a1e2ef02369d2d016d68031a714b3c21d784e4149cf5ee9afc8b50ff85313d78",
+      "bytes": 52906
+    },
+    {
+      "path": "N7-2/图示/F7-2_hint_07.svg",
+      "sha256": "2d54db3e0580c37300e45e4ebe800a039bb9ef5e7c68aac7915829e0cca1d701",
+      "bytes": 18433
+    },
+    {
+      "path": "N7-2/图示/F7-2_hint_08.svg",
+      "sha256": "c1b423b27930e17480c3e185f9ddada2bfd8732f6af532891ec771b7d37c7157",
+      "bytes": 32996
+    },
+    {
+      "path": "N7-2/图示/F7-2_hint_09.svg",
+      "sha256": "c3ffd24594fb285fe6543ac5a679e938cc13c782a068db770510e393d32520eb",
+      "bytes": 54728
+    },
+    {
+      "path": "N7-2/图示/F7-2_hint_10.svg",
+      "sha256": "824db45321822003f38bf639a07494d007967f9ec4c40f208eb80625ba91e5ab",
+      "bytes": 17497
+    },
+    {
+      "path": "N7-2/图示/F7-2_hint_11.svg",
+      "sha256": "2891a0d17c9f1b9dacde73292f2466bd473127f415df0fd1eae901df1bc70281",
+      "bytes": 20825
+    },
+    {
+      "path": "N7-2/图示/F7-2_hint_12.svg",
+      "sha256": "e469cbd1484df28005bbb472a1c37c59b8f7cf2e7c32788904be74e9dcc34d60",
+      "bytes": 54420
+    },
+    {
+      "path": "N7-2/图示/F7-2_hint_13.svg",
+      "sha256": "d6c2344f8169f9229568be965caa25872e2f70fdbc608a8c280426e5ff1b6f57",
+      "bytes": 11253
+    },
+    {
+      "path": "N7-2/图示/F7-2_hint_14.svg",
+      "sha256": "7b9d467d4a06dd6e48788c2cac4381cfe266fe23c0b27cf75a19eada9c499b07",
+      "bytes": 19123
+    },
+    {
+      "path": "N7-2/图示/F7-2_hint_15.svg",
+      "sha256": "533c3aa21b94663c714d42b04bb340956540bfd09f3bb2336f484983457eeb0e",
+      "bytes": 40081
+    },
+    {
+      "path": "N7-2/图示/F7-2_hint_16.svg",
+      "sha256": "b28972ae047082743e69189ba36a0742501dc7754021d4169d866c18c3d34dfc",
+      "bytes": 15301
+    },
+    {
+      "path": "N7-2/图示/F7-2_hint_17.svg",
+      "sha256": "4e4c2984fed0d4b3ee46d07f8eb8d398e35c8ea20fa118e58ec82b582909eb6a",
+      "bytes": 18669
+    },
+    {
+      "path": "N7-2/图示/F7-2_hint_18.svg",
+      "sha256": "0f030bee5582031939cd0b83bb2f60545ae7ee703fa6bc6f3fe911975240fa3d",
+      "bytes": 47336
+    }
+  ]
+}

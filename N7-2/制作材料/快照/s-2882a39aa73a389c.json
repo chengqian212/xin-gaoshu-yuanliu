@@ -1,0 +1,781 @@
+{
+  "schema_version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "25bb991585be51e8fd26c8ca66b62e91f84351c59405935ab1389618a8588378",
+      "size": 1935
+    },
+    "requirements.txt": {
+      "sha256": "63189cbbea2b059ce61fd2fe2e24be7124506727385ee42b7f750d2bcb16c152",
+      "size": 106
+    },
+    "使用说明.md": {
+      "sha256": "080998223a10f902246b6b60a096759083789cdc3c230391e08da1e5760db78a",
+      "size": 2950
+    },
+    "素材清单.json": {
+      "sha256": "31d507df83846e0a0e83871250a7a8a36a216c7435e1bd01070287dea264eff5",
+      "size": 38636
+    },
+    "阅读预览.html": {
+      "sha256": "1bc62d09f685125ff4a32a99c24ddf673e7153c2c5b35a3b73908c75d8dc43a6",
+      "size": 1047883
+    },
+    "Manim源码/README.md": {
+      "sha256": "70e5b79c7ad9bd7472edf26d3a68caba7447c7c16c475d98e37112f98793ba32",
+      "size": 732
+    },
+    "Manim源码/V7_2_科普.py": {
+      "sha256": "a863781bae04c45b7dd0bac74ba45b840ddf581c63ccfc77d35152b61a8d087c",
+      "size": 5394
+    },
+    "notebook/N7-2_最速降线.ipynb": {
+      "sha256": "fd06eff99d5900ba1429226832ccf33d92a51d7b1d2f3cd549653cb9f9cc5fbf",
+      "size": 736975,
+      "cells": {
+        "r7-opening": {
+          "content_sha256": "e38a9e05bf07a85d715807a0b4a3a4c7967371d6be6bb66ad7ac0d45d2e42df5",
+          "output_sha256": "de82ee55b3cb2e6442b9e4d95962f430139af15c94ef0e18c96cf4de9c476d5c"
+        },
+        "r7-setup": {
+          "content_sha256": "a6576980c86948d96e54c1738821baab0cbe9dd4a7720ff0cb660961993f701c",
+          "output_sha256": "0f4ba137ba88e15c09a80d18cec9d0c899dc72a08e294caa56b365cc1b6e3cec"
+        },
+        "r7-act1": {
+          "content_sha256": "44b9376f9da33945294badba1a2a950477f307a4f520d408fa17fa9ec7462877",
+          "output_sha256": "de82ee55b3cb2e6442b9e4d95962f430139af15c94ef0e18c96cf4de9c476d5c"
+        },
+        "r7-act2": {
+          "content_sha256": "20e34a60c68863ac489259bab734ce5aa5d739b4b93681da585a6622261e0257",
+          "output_sha256": "de82ee55b3cb2e6442b9e4d95962f430139af15c94ef0e18c96cf4de9c476d5c"
+        },
+        "r7-b1": {
+          "content_sha256": "dcfc04af48e80f47372555375b33fc535fd220dd95afc3825918d4813e5a4d06",
+          "output_sha256": "47ee03f403099ff232325953e44f56f467c68e44bc626699aebbcbfe6d87c83e"
+        },
+        "r7-time-explain": {
+          "content_sha256": "0ac10ca9273b786def333e2bf94c711e098008b7cf560b852196e02d2c686952",
+          "output_sha256": "de82ee55b3cb2e6442b9e4d95962f430139af15c94ef0e18c96cf4de9c476d5c"
+        },
+        "r7-e2": {
+          "content_sha256": "721282699c06e7417877643497fa82f63d9fc16e2c3df430362dfd326ca6c81f",
+          "output_sha256": "de82ee55b3cb2e6442b9e4d95962f430139af15c94ef0e18c96cf4de9c476d5c"
+        },
+        "r7-linear": {
+          "content_sha256": "a5f6d7a43f64f38104b9678bb493ed271618d5a9d52ccbc64943309942ec3eab",
+          "output_sha256": "de82ee55b3cb2e6442b9e4d95962f430139af15c94ef0e18c96cf4de9c476d5c"
+        },
+        "r7-b2": {
+          "content_sha256": "7911ebe82a38705b495b5dee49a747b2b70a4dbe1a3868e2871bcb256bb602b5",
+          "output_sha256": "6461b34892dae9542124d03ab0376e23294de44c1638b75e1f5de6863f0ab556"
+        },
+        "r7-linear-explain": {
+          "content_sha256": "e0aa3a4721ee76abb63127d804c495e3cc9c0356c6a71411af8d94b5f34bf2af",
+          "output_sha256": "de82ee55b3cb2e6442b9e4d95962f430139af15c94ef0e18c96cf4de9c476d5c"
+        },
+        "r7-act4": {
+          "content_sha256": "b469350bb969f328235cb4694e8ec4badd004aff90c50c0afea22bb0e6b7c2a2",
+          "output_sha256": "de82ee55b3cb2e6442b9e4d95962f430139af15c94ef0e18c96cf4de9c476d5c"
+        },
+        "r7-b3": {
+          "content_sha256": "97b15543d7ee1ad5211b7d0395bc29c5e9a36cac454514ecf5d4e96d0d044410",
+          "output_sha256": "50e38b12fdbb294f6bedb17f6f2e8a073f1d9384a4f54f508a14ce5461e6ed25"
+        },
+        "r7-review": {
+          "content_sha256": "957d775e2f60d43621338a914d848be3c8f0e5a44463b60c8805514dc50dfd2f",
+          "output_sha256": "de82ee55b3cb2e6442b9e4d95962f430139af15c94ef0e18c96cf4de9c476d5c"
+        },
+        "r7-frontier-heading": {
+          "content_sha256": "a00cee048a5251c736838051d88fd6f6b01833b795a75141946c3b01ae7719dd",
+          "output_sha256": "de82ee55b3cb2e6442b9e4d95962f430139af15c94ef0e18c96cf4de9c476d5c"
+        },
+        "r7-frontier": {
+          "content_sha256": "f9ae3f4fccb62b752ee0433f43e63982bc6180008d952fff1651f234bc414766",
+          "output_sha256": "de82ee55b3cb2e6442b9e4d95962f430139af15c94ef0e18c96cf4de9c476d5c"
+        },
+        "r7-references": {
+          "content_sha256": "c78917a2b96550da8a4600fe89f9c18ab215f666890c3efb5ddde4caf0d72eb0",
+          "output_sha256": "de82ee55b3cb2e6442b9e4d95962f430139af15c94ef0e18c96cf4de9c476d5c"
+        },
+        "r7-completion": {
+          "content_sha256": "bc8a435fb21b292517a1af83b565f86be2dbef4e9dcfc36106792683f9d7f79d",
+          "output_sha256": "a133b3f56af9bbd0ba4a23dc62d72965d96623ed5d37f5251e010662362cd6f5"
+        }
+      },
+      "structure_sha256": "1f18dd3fffe7027e3512593050b9fe89f69ffd6f3f483184e795bb98ce2ed30b"
+    },
+    "交互/H7-2a_同端点轨道的下滑比赛.html": {
+      "sha256": "866bb05b1487c7ff2d164ca53ad11621a01ca1f28422a1ee65c227b235ed8974",
+      "size": 6762
+    },
+    "交互/H7-2a_同钟竞速.html": {
+      "sha256": "c35b34157c432554e5ba2fde7dbf48f2c044134348eaa2db5c1c333957dcbe04",
+      "size": 4226
+    },
+    "交互/H7-2a_轨道数据.js": {
+      "sha256": "4c72888aa516c65b29bb0b849c551a27fe7c27b710a6afb23c0890963df35229",
+      "size": 122777
+    },
+    "交互/H7-2b_移动过界点.html": {
+      "sha256": "573dff621425e5e7f62b6603f5548248ce24a3dcabdb5d94c4660c2f992cb5e6",
+      "size": 4150
+    },
+    "制作材料/GitHub发布配置.json": {
+      "sha256": "add2409d9a7e8a26ff9275d1ab0a9242daaef277a83fe73ad4ebec58469b1777",
+      "size": 5103
+    },
+    "制作材料/GitHub教材同步核验.json": {
+      "sha256": "4e8de6edf5fd04002a29ec2d76e8c37da30456657d67d50be8d573323fc67986",
+      "size": 9910
+    },
+    "制作材料/GitHub素材发布.json": {
+      "sha256": "e4062a5aa32f8488754cc8c3c670ada155131280c3dec3152928b7822f8f7004",
+      "size": 2884
+    },
+    "制作材料/GitHub远端素材核验.json": {
+      "sha256": "fccc89d8ecae1380743d810ec90f34b1f00705c333bbd1e9b535769903091961",
+      "size": 10856
+    },
+    "制作材料/GitHub链接回写.json": {
+      "sha256": "09f7814cf99c98e9518474260eb645f6ffc0681c0c69870700528b46a6de22ec",
+      "size": 4191
+    },
+    "制作材料/R3_语言与格式核验.json": {
+      "sha256": "03038a25b7bf2d12169449e4416cd8467666ba3cd9e809bacd8120f31eb11634",
+      "size": 1601
+    },
+    "制作材料/R7_GitHub.py": {
+      "sha256": "f4c30b936e6c2f674737d6fce67c8861c6a7db07dae1cccbd6577e7f98d3f27e",
+      "size": 7619
+    },
+    "制作材料/R7_build.py": {
+      "sha256": "7936848b366e7fef3248822d27186a9fc65b94a4ecb403a26076675dfcd4ac7e",
+      "size": 2044
+    },
+    "制作材料/R7_execute.py": {
+      "sha256": "2edead3067e914e4cfe5d776aa6d2a6aa859f5c376daceeb7956746f9ff02fe7",
+      "size": 1368
+    },
+    "制作材料/R7_figures.py": {
+      "sha256": "7c9277f53aa53868e3a75d2333d9db6510acf3445269fbf6e79607eca2886185",
+      "size": 11634
+    },
+    "制作材料/R7_hints.py": {
+      "sha256": "05541ed4ae93dadcd762caa24ab5de395a39a04d443a4e6e9e1eee83223fc316",
+      "size": 6958
+    },
+    "制作材料/R7_html_verify.cjs": {
+      "sha256": "e9477171b43f6f0b57fa62eb8cf8bb6066d82b771d67887d332ee848efa3153d",
+      "size": 3386
+    },
+    "制作材料/R7_package.py": {
+      "sha256": "d698d4fbd018ff4ecfdf02f41500eab973cc3a741733b709f9d16518ad968a7d",
+      "size": 5117
+    },
+    "制作材料/R7_preview.py": {
+      "sha256": "ca38bd3a1e1ae357f21c01eb6a6fdc5985501f650ca988ad43cf851f04e253c3",
+      "size": 1786
+    },
+    "制作材料/R7_register.py": {
+      "sha256": "35afbeba4b1c2221e3ff69b7f990e4524c8fd824f73d2b7d9df1af89ebab1044",
+      "size": 4235
+    },
+    "制作材料/R7_verify.py": {
+      "sha256": "0bcd788784951d8f5db4779ab6ad43a8a6b743fcd20f77e6bb3457f9074cae44",
+      "size": 5452
+    },
+    "制作材料/build_notebook.py": {
+      "sha256": "09c183925270dea2c3efcc9e0f902ef656c88bebc9cf52cb402b3b08e0928010",
+      "size": 3286
+    },
+    "制作材料/check_delivery.py": {
+      "sha256": "fc3533116a835794d241415f7d87413baf5fab1d62f8dae078b7810535574877",
+      "size": 23140
+    },
+    "制作材料/scenes.md": {
+      "sha256": "d4b919a6979d7ade5f3363df88751e6d15fc9c0fcbda19c88ebd3c90dce8112b",
+      "size": 1210
+    },
+    "制作材料/交付内容身份.json": {
+      "sha256": "fbe85984d7ceb5bb99d8a384bf7a8602a4fdd6a19e069a59af4c597699641a66",
+      "size": 6263
+    },
+    "制作材料/单元方案.html": {
+      "sha256": "9d409a6227e6b6cb50711b7a3cce8f8f1277e2cc9b691bf346035bab4ebfd92c",
+      "size": 35774
+    },
+    "制作材料/打包核验.py": {
+      "sha256": "5a737080439f867f4a4dc11e55af21ac8681dd63606c7253a7257207c5653c94",
+      "size": 5233
+    },
+    "制作材料/执行Notebook.py": {
+      "sha256": "f76ff56cce6f9c842546d18a1e853f9a145d67c88cbc0cee00fb27e26d3fde50",
+      "size": 871
+    },
+    "制作材料/提示素材.json": {
+      "sha256": "77d9c5581f836ddc4d6b0eafd0ae13fd0e58e49eb6ad0184db64134a3335a21e",
+      "size": 15830
+    },
+    "制作材料/改参实测.py": {
+      "sha256": "a966111cb43ac29ce48808289f39f77f57c0055dd6730b58813feedfa8529f65",
+      "size": 6065
+    },
+    "制作材料/改参实测结果.json": {
+      "sha256": "21c6ef607d64153f197aae71d182315ffc26702d37d53f66073444efe41efb90",
+      "size": 9701
+    },
+    "制作材料/改版对照.json": {
+      "sha256": "3eb98d95feefcd42a130e3d0389250284c9757d5d82b26d716b3ce0c9200db7b",
+      "size": 491
+    },
+    "制作材料/方案核验.json": {
+      "sha256": "e7fe2796f852bb84e3dd0a2746b310a40aece0ef3a6fadea9ceaeb949304499c",
+      "size": 1590
+    },
+    "制作材料/方案素材清单.json": {
+      "sha256": "cb441cee28862ddf9add186678c2f314eef06f37147dad072ad1242891c30518",
+      "size": 31040
+    },
+    "制作材料/旧版保留身份.json": {
+      "sha256": "b63364cb6e16ad5fa21e33fb7885362180ef1add40e690971438fd240144f41f",
+      "size": 1926
+    },
+    "制作材料/最终结构检查.json": {
+      "sha256": "42941ffe4a6f52e0f1884a478ff714418599c79979ce8bf1a6c489b879524d4e",
+      "size": 571
+    },
+    "制作材料/构建配置.json": {
+      "sha256": "bb29196d1c50586cab025abcb621b8f4d030b6c0b46c0a45a098e0469bf7bb0c",
+      "size": 2953
+    },
+    "制作材料/汇总核验.py": {
+      "sha256": "822031d1d2b797e837fe1c9bcb3d8918cdb729d225c1a050c236316b9af41c89",
+      "size": 2446
+    },
+    "制作材料/环境说明.md": {
+      "sha256": "05de3a38ee9884dbd23fa32b22567930cb0242347947be0b837e1d90ad9e8d5a",
+      "size": 1024
+    },
+    "制作材料/登记与构建.py": {
+      "sha256": "0be5ff8b5469dc44e846db570b076ce8eb69c9b29e0bce20c5dc252eab73e420",
+      "size": 523
+    },
+    "制作材料/绘制图示.py": {
+      "sha256": "c9f17e9f1cf71cdec478f6da9f7ef6671ac3949c69f700a9602ffb35fd04d7f6",
+      "size": 10647
+    },
+    "制作材料/解压核验.json": {
+      "sha256": "2c0cb0213a0731e9f8b631af9ab0740840257c973c648f540fcd646470fec2c4",
+      "size": 636
+    },
+    "制作材料/轨道动画.py": {
+      "sha256": "77657568c70ce1d482d82aa247bd5713b17175189c0c830ef04b669f025fb1ce",
+      "size": 3000
+    },
+    "制作材料/顺序执行核验.json": {
+      "sha256": "acde8570288ffebee9361c3bda1ce462b09755beecec00bb23a2fcc42f0ec222",
+      "size": 250
+    },
+    "制作材料/验收截图/PNG总览.png": {
+      "sha256": "38f0dec98f24bbf5b7fa9504dff443ceb791cd0d35f9c26eace605f366514548",
+      "size": 456569
+    },
+    "制作材料/验收截图/R2_先预测.jpg": {
+      "sha256": "db35f90b7d252ab6798c993d8396e347ee0d53423d72548c032ff98449b4ff3a",
+      "size": 32972
+    },
+    "制作材料/验收截图/R2_实验后知识推广.jpg": {
+      "sha256": "239e85465b407c6ad4c2639a2c24da6f6c88c64cf6862a62f6bec1cda48d8cf6",
+      "size": 105726
+    },
+    "制作材料/验收截图/R2_背景与思维实验.jpg": {
+      "sha256": "43f9c967060e8b814d2f6a1e5d0e82935ec39cdaa3fcf5717fa8338790d67c94",
+      "size": 107898
+    },
+    "制作材料/验收截图/视频42秒.png": {
+      "sha256": "78e4e163400dc03ce29a91d26cdd4afb9ed8ce6150bbaec22282379f6d8e29a9",
+      "size": 140331
+    },
+    "制作材料/验收截图/计算图总览.png": {
+      "sha256": "27461ac378da8d3564c2f164ae89523919aacd19162f264424005034a3dc1417",
+      "size": 196211
+    },
+    "图示/F7-2_P1.png": {
+      "sha256": "1a2f8d339e95b1b0d61c89b760c24a3ae368afed2e4e0d4eb68a04e1135b55b8",
+      "size": 60619
+    },
+    "图示/F7-2_P1a.png": {
+      "sha256": "4d7dc8c9ebb72eceb5b9a3100f5b667a6b980672321ba958b41eec1e48d38680",
+      "size": 56449
+    },
+    "图示/F7-2_P1b.png": {
+      "sha256": "9b392a9e2a86cb63123bfc1d567519b1a0295f06120616a6c53e3bfa85c9ad0c",
+      "size": 44759
+    },
+    "图示/F7-2_P1c.png": {
+      "sha256": "cab6fc9e9fe3384ffc48a51d67c7e8a0530cfbc844bbf23e50c5b30093a9bc0b",
+      "size": 51956
+    },
+    "图示/F7-2_P2.png": {
+      "sha256": "07d66bf4d81d953ce5708a5cf28744deace3dd78a5fe8b17af969d0c308a4ee7",
+      "size": 55599
+    },
+    "图示/F7-2_P2a.png": {
+      "sha256": "c00f7d40f2e3382d55ab2dc051f7e1aee39ebf67ea37c0a7e491a37ff9a0d09f",
+      "size": 46608
+    },
+    "图示/F7-2_P2b.png": {
+      "sha256": "77648c1a52a058aa9445bb03ed71cde923b16b4c68a94d962a1b3d913a9c44d0",
+      "size": 30534
+    },
+    "图示/F7-2_P2c.png": {
+      "sha256": "8a309d5e51a3462dc0774336e4289f1a829e258a0df9d010003d3bfbba0f3d46",
+      "size": 49626
+    },
+    "图示/F7-2_P3.png": {
+      "sha256": "9c54619d74af500e6e13a9f00a0fdca7586d9922939bdfcb9d7216fd655805f1",
+      "size": 46870
+    },
+    "图示/F7-2_P3a.png": {
+      "sha256": "317f9c63762ab94e853f1b3be527218e41833594c2ae2e28901eec75ead645a8",
+      "size": 43572
+    },
+    "图示/F7-2_P3b.png": {
+      "sha256": "4c4e215d26a9b0d29134579a39cced541164651d3f074b445851ae24df7c6a95",
+      "size": 49481
+    },
+    "图示/F7-2_P3c.png": {
+      "sha256": "0b9cae430cb4a03c693d11c9c5ec9549f0e2ce695f7e1449afa7908b179e604a",
+      "size": 46620
+    },
+    "图示/F7-2_area.png": {
+      "sha256": "04ffa41b1f57ee2dff7b8b8703c3392d06077de735adea1027cb859295f902fd",
+      "size": 58503
+    },
+    "图示/F7-2_coast.png": {
+      "sha256": "ed06b8e2b97c3f15b95ad479c87b6091d5bba3bae15115385e5a68b3c1b4d62d",
+      "size": 21813
+    },
+    "图示/F7-2_endpoint.png": {
+      "sha256": "a6155a6a1b4fb85216c45bea90259ee9ef607cd8c03ffcf1106c234f2a553f65",
+      "size": 51196
+    },
+    "图示/F7-2_force.png": {
+      "sha256": "3d1c4b06976768ab75825fee4849fc9ff72c2151286d1dab18b4de0846b35fb1",
+      "size": 14391
+    },
+    "图示/F7-2_genealogy.png": {
+      "sha256": "7ce741b686c87e8745f5accdfc6825d0674c121ea93fe34afc4d98c03f7b0e7c",
+      "size": 73846
+    },
+    "图示/F7-2_hint_01.png": {
+      "sha256": "51fbf60f03351c689ecd91103a9f8aff8a0a32916b3e2576e9150073e7c77959",
+      "size": 19351
+    },
+    "图示/F7-2_hint_01.svg": {
+      "sha256": "49e1e7c5e293d3fd4a3ff956eb4c1564121e7be3af6519f4c7bb6307222f1f8a",
+      "size": 19252
+    },
+    "图示/F7-2_hint_02.png": {
+      "sha256": "fc81e4799a7fb9844af8a999392f33af4c1d146e0cc103ba74f39d0270366dc4",
+      "size": 22573
+    },
+    "图示/F7-2_hint_02.svg": {
+      "sha256": "95d12643f13f98a8c4d6067c10361402cefc8cf70ff6ba1a613d992557a6e1a3",
+      "size": 24509
+    },
+    "图示/F7-2_hint_03.png": {
+      "sha256": "9437a6975dd9d98b9f29eb4be5cc259e1bcbfc013a85972c8ea3683f3e3ca3cf",
+      "size": 54148
+    },
+    "图示/F7-2_hint_03.svg": {
+      "sha256": "25219dae4c538f199c21b96533c3fee109571c5121966ba34f3774f13cae12e2",
+      "size": 44093
+    },
+    "图示/F7-2_hint_04.png": {
+      "sha256": "e91fab00e472a967d1c99bdc0a6578a5f0348edb7e079dd08e04da8edb5e3bb1",
+      "size": 21654
+    },
+    "图示/F7-2_hint_04.svg": {
+      "sha256": "4a0ca9ec4b5608937dc3e53e60928978aa431aa324330306c3212a4f2f257faf",
+      "size": 19711
+    },
+    "图示/F7-2_hint_05.png": {
+      "sha256": "c501f9f200ca337592b9f2cd8e5d4aca1875934dc8107cf15873a19079d7fd42",
+      "size": 21410
+    },
+    "图示/F7-2_hint_05.svg": {
+      "sha256": "9ba236884f226619ea2dc2cad135c8ebd757f3b42557f50f70d8a8ce4f72b6a9",
+      "size": 20612
+    },
+    "图示/F7-2_hint_06.png": {
+      "sha256": "86e275424cbc3e89d7ce58ae75abd582ea4893596cfda244b530ebf0a5d3cab2",
+      "size": 56870
+    },
+    "图示/F7-2_hint_06.svg": {
+      "sha256": "a1e2ef02369d2d016d68031a714b3c21d784e4149cf5ee9afc8b50ff85313d78",
+      "size": 52906
+    },
+    "图示/F7-2_hint_07.png": {
+      "sha256": "1368afde140c5fb79f08735f61b7962f60931e6509d34b2a62b972757152d9e3",
+      "size": 19558
+    },
+    "图示/F7-2_hint_07.svg": {
+      "sha256": "2d54db3e0580c37300e45e4ebe800a039bb9ef5e7c68aac7915829e0cca1d701",
+      "size": 18433
+    },
+    "图示/F7-2_hint_08.png": {
+      "sha256": "e4271057ed2df1f062f36e612df0dbf0b0bf8bd070292c891eb260fe73d64327",
+      "size": 40258
+    },
+    "图示/F7-2_hint_08.svg": {
+      "sha256": "c1b423b27930e17480c3e185f9ddada2bfd8732f6af532891ec771b7d37c7157",
+      "size": 32996
+    },
+    "图示/F7-2_hint_09.png": {
+      "sha256": "d8d898ec767e0810364765c94272bbb15bf33c5ff29ecd7ed6bc664a1e594f62",
+      "size": 75572
+    },
+    "图示/F7-2_hint_09.svg": {
+      "sha256": "c3ffd24594fb285fe6543ac5a679e938cc13c782a068db770510e393d32520eb",
+      "size": 54728
+    },
+    "图示/F7-2_hint_10.png": {
+      "sha256": "d46724798169bd5c8ea1284483f98467a27785eaf664a313f2a4884ec414c455",
+      "size": 19843
+    },
+    "图示/F7-2_hint_10.svg": {
+      "sha256": "824db45321822003f38bf639a07494d007967f9ec4c40f208eb80625ba91e5ab",
+      "size": 17497
+    },
+    "图示/F7-2_hint_11.png": {
+      "sha256": "3d4a93dc66249a8918409207962f98baede9e64a3d90fca94f3c110e175196d5",
+      "size": 23689
+    },
+    "图示/F7-2_hint_11.svg": {
+      "sha256": "2891a0d17c9f1b9dacde73292f2466bd473127f415df0fd1eae901df1bc70281",
+      "size": 20825
+    },
+    "图示/F7-2_hint_12.png": {
+      "sha256": "6d6a3f8384536af4dda9fd2d96e77fc6eeab0cb39686ebad3be25c713cd12e97",
+      "size": 74471
+    },
+    "图示/F7-2_hint_12.svg": {
+      "sha256": "e469cbd1484df28005bbb472a1c37c59b8f7cf2e7c32788904be74e9dcc34d60",
+      "size": 54420
+    },
+    "图示/F7-2_hint_13.png": {
+      "sha256": "117b97fa9ea50696332c1c94ffc8ea502be5090c7939f237b98d7d09c11499ea",
+      "size": 13253
+    },
+    "图示/F7-2_hint_13.svg": {
+      "sha256": "d6c2344f8169f9229568be965caa25872e2f70fdbc608a8c280426e5ff1b6f57",
+      "size": 11253
+    },
+    "图示/F7-2_hint_14.png": {
+      "sha256": "99a3ec8f24947543490e3231acf834cec2a14939ab9af07dafb14660a514acb1",
+      "size": 19634
+    },
+    "图示/F7-2_hint_14.svg": {
+      "sha256": "7b9d467d4a06dd6e48788c2cac4381cfe266fe23c0b27cf75a19eada9c499b07",
+      "size": 19123
+    },
+    "图示/F7-2_hint_15.png": {
+      "sha256": "891ef89c77d65aaba1f143bc2f783af59bc1be56f1b09b5d662d89a4c97700da",
+      "size": 38653
+    },
+    "图示/F7-2_hint_15.svg": {
+      "sha256": "533c3aa21b94663c714d42b04bb340956540bfd09f3bb2336f484983457eeb0e",
+      "size": 40081
+    },
+    "图示/F7-2_hint_16.png": {
+      "sha256": "1dcd2f1979a40ac2d3ee20d1b1f201dfb45850899e7cc269102cde064292cf7e",
+      "size": 15046
+    },
+    "图示/F7-2_hint_16.svg": {
+      "sha256": "b28972ae047082743e69189ba36a0742501dc7754021d4169d866c18c3d34dfc",
+      "size": 15301
+    },
+    "图示/F7-2_hint_17.png": {
+      "sha256": "56ef9dc4abbef8a7ffc4587f7a9e246fbeafe694a266e66ae82d99f6382030e1",
+      "size": 19549
+    },
+    "图示/F7-2_hint_17.svg": {
+      "sha256": "4e4c2984fed0d4b3ee46d07f8eb8d398e35c8ea20fa118e58ec82b582909eb6a",
+      "size": 18669
+    },
+    "图示/F7-2_hint_18.png": {
+      "sha256": "0300275a953d872e8ebc4514cb8f02ff4c3b0ee99a6600ae67a9ac9f9adaecbb",
+      "size": 52941
+    },
+    "图示/F7-2_hint_18.svg": {
+      "sha256": "0f030bee5582031939cd0b83bb2f60545ae7ee703fa6bc6f3fe911975240fa3d",
+      "size": 47336
+    },
+    "图示/F7-2_path.png": {
+      "sha256": "b74411aaf613416556b2cae6d5bcb71e80a8eae58f41459f7af4362648299cfd",
+      "size": 59609
+    },
+    "图示/F7-2_plan_C1.png": {
+      "sha256": "d18207dd2c47ff1826f0dfe77b689a91966ef87e4da1602beafb513895e748de",
+      "size": 112861
+    },
+    "图示/F7-2_plan_C2.png": {
+      "sha256": "a1c0449ab51b61b056c9365e8b3bded6bd25c4d3f908395ca19557537569a65c",
+      "size": 41443
+    },
+    "图示/F7-2_plan_E1.png": {
+      "sha256": "5127500ee91abb299c77c62329245949fbc9cdfd8147f2f984a46f01d08376cb",
+      "size": 86291
+    },
+    "图示/F7-2_plan_E2.png": {
+      "sha256": "3abce3528cb53607a20a77734705f732b731a95635ada54a5442af898bc533c7",
+      "size": 87729
+    },
+    "图示/F7-2_plan_P1.png": {
+      "sha256": "3914ec36eacf758dd88d613b9e5552273fe2c111b84134e7fa425345329b0549",
+      "size": 48514
+    },
+    "图示/F7-2_plan_P1a.png": {
+      "sha256": "574445da737153f57cfdf5c8459dfd8e496a56d3a9b81deeb487f629b5bb6e7c",
+      "size": 37267
+    },
+    "图示/F7-2_plan_P1b.png": {
+      "sha256": "c427b877809c0d59f3a75b78a2cc1f5fbf3096c84e94d05906da20095f07eb98",
+      "size": 44061
+    },
+    "图示/F7-2_plan_bernoulli_method.png": {
+      "sha256": "10fa4e110056a65dc1480fb5ceeeae52dbcdf8c859ee901b9df22515f38faf77",
+      "size": 41522
+    },
+    "图示/F7-2_plan_condition.png": {
+      "sha256": "b9c8bb341479b0167014460408f4ee31108abd29d66a194cb8c8d6c7794de408",
+      "size": 53680
+    },
+    "图示/F7-2_plan_cycloid.png": {
+      "sha256": "bdb807b4bf28598f90a9d1971f63c1153b47d67b2f8aa99ab61a5ddd55ce4f25",
+      "size": 93678
+    },
+    "图示/F7-2_plan_drag.png": {
+      "sha256": "fd4752ba25618da80e084d2d6d723afe84d5213f4a9d2fd7d434e257176e04a6",
+      "size": 107691
+    },
+    "图示/F7-2_plan_genealogy.png": {
+      "sha256": "0781ae621247b5dd2c475bcb4cc6c442e0b8b06bd724976d6b316e94336839e8",
+      "size": 77901
+    },
+    "图示/F7-2_plan_history_b.png": {
+      "sha256": "32175270eb0afe4085bae3a4c5c90751c9bf2c8ad621462d0fc3f57fe72d6f02",
+      "size": 81976
+    },
+    "图示/F7-2_plan_linear_method.png": {
+      "sha256": "a98517920f5e74005b1de191000aac8a25f015317e5a98a7dfb242ca5cb01247",
+      "size": 43690
+    },
+    "图示/F7-2_plan_newton.png": {
+      "sha256": "2d1fcbb42a8a54ce725dda6ff3ab809b1c3ab2e06ab7682b3de5b940c58ee5d6",
+      "size": 103729
+    },
+    "图示/F7-2_plan_opening.png": {
+      "sha256": "81a41611d86217995a1f95b1d570e7a6a1a0ca6bba91ef9b11f40990a5875940",
+      "size": 49026
+    },
+    "图示/F7-2_plan_quadratic_result.png": {
+      "sha256": "ea2a7a7f4d83db5dc37eaac5229fa9fdbfdef0418d3e31ceb854c89765e3ee9c",
+      "size": 77878
+    },
+    "图示/F7-2_plan_refraction.png": {
+      "sha256": "f185b6db3ec88653f474a62aadbe967cfd6974173b4198b12b05abbc21f19d52",
+      "size": 80717
+    },
+    "图示/F7-2_plan_speed.png": {
+      "sha256": "d47adaac4e6734bbfa108ccfde4f08029c950bcf208f7d46301ce8eebc2b24f9",
+      "size": 92020
+    },
+    "图示/F7-2_signed.png": {
+      "sha256": "b1c72e5c5e122f7872bea40798f2e57260bde608392ccbbb9acb6bd408a2fe78",
+      "size": 28607
+    },
+    "图示/F7-2_terminal.png": {
+      "sha256": "d43a40070d9c65cbfcf8f30b44fc6759cedd63b6dacaa6007d795ea982af07ef",
+      "size": 36749
+    },
+    "图示/F7-2b_两层折射.png": {
+      "sha256": "fc0d0e699534ebfb3268009e87032c885c67ddb9d2fbe8e9ec4df116b8b489dc",
+      "size": 82333
+    },
+    "图示/F7-2d_计时三角形.png": {
+      "sha256": "f66f19d7a4443e70ef924b943c1309ff900ae65360452a36e8e423e3e3089efc",
+      "size": 48425
+    },
+    "图示/F7-2e_滚动圆投影.png": {
+      "sha256": "ad901f776f0620b74b3db916b39b3c259cceb41347b2be0d8c0c97ca9d63775c",
+      "size": 60865
+    },
+    "源稿/00_开场.md": {
+      "sha256": "8fc4691163ba1143cf0dc58e92251bcb9b1aada05f6f8bde66988e0bc8394b5f",
+      "size": 1179
+    },
+    "源稿/01_准备.py": {
+      "sha256": "7d118f8e5e53b5bc1a0ffbb228ca3bfdd3e146518d91cc229f840e52ca2e9f9b",
+      "size": 2652
+    },
+    "源稿/02_路径.md": {
+      "sha256": "458921f516405afc95e8b860d41aa668e058f82e87d8be908e2a70e393da1b23",
+      "size": 2343
+    },
+    "源稿/03_E1.py": {
+      "sha256": "3572e311e9446eded0fb596e86cd3fca85a99a700e5c2e833e98265928f3fc65",
+      "size": 746
+    },
+    "源稿/04_E1解释.md": {
+      "sha256": "b558580185397186fda9fd5d21e78e6aa5cba15b5d12a45bafae6d0eba04735d",
+      "size": 1011
+    },
+    "源稿/07_折射.md": {
+      "sha256": "f54436475657ab70e278d67d526441b460228d90db2218a9104dbb377bbbdfb0",
+      "size": 2047
+    },
+    "源稿/08_E3.py": {
+      "sha256": "9676ca1f4c04c8ddc60600fe3d6b8a61aa2a218430d86772977b2f3e5926702b",
+      "size": 927
+    },
+    "源稿/09_E3解释.md": {
+      "sha256": "6e4586a1edf0af0ab74a59e81a0d8b93fcbb84a767a105846df2183e926a1296",
+      "size": 1193
+    },
+    "源稿/10_旋轮线.md": {
+      "sha256": "c0e4f650411e5f2585de3db2d42a0c6636f4496e47338689568e323dc3a645cb",
+      "size": 2435
+    },
+    "源稿/11_E4.py": {
+      "sha256": "1bbf1da5c53f01047cf7f51e6315b4f96f4f1f4fbcf7e72718de6afd283c87b3",
+      "size": 864
+    },
+    "源稿/14_E5解释.md": {
+      "sha256": "452d25b0fc373ea16ee52d11fd235c10ff4449ab8c571d7ae55d5cb8c1af0314",
+      "size": 2040
+    },
+    "源稿/15_线性.md": {
+      "sha256": "fdf9c4b315a5023809079b8e88f12aa29cbffe860d9c48e19f2e2c3ec4b2fc79",
+      "size": 1980
+    },
+    "源稿/18_E7.py": {
+      "sha256": "380af1da85031330e96fd9ccdd6c999355650c3d8321e6f938e1d27cdd1c497b",
+      "size": 993
+    },
+    "源稿/19_E7解释.md": {
+      "sha256": "332ad9cd0d942268299ca5ea0925dfe034dce08a658e2aa443873d40f2723133",
+      "size": 1758
+    },
+    "源稿/20_伯努利.md": {
+      "sha256": "02649d25dd1bf156b0a55e4a9dd814c994acd4b5916bccc81f5b46101a678526",
+      "size": 1609
+    },
+    "源稿/21_E8.py": {
+      "sha256": "6d3c3508827e50a6aec2c65210bceebc7b37bfea93e3502d2b3eb1c5acd3955e",
+      "size": 660
+    },
+    "源稿/24_E9解释.md": {
+      "sha256": "813af9c311a9f1c376907a0fd0c23835fce1d18cdac91b56a2abb5ad509e4ee6",
+      "size": 2164
+    },
+    "源稿/25_降阶.md": {
+      "sha256": "b87dd7cb8d1c4355f6649953ac94d6d1b90a165eaf9c8285d8393a87a820deaf",
+      "size": 1434
+    },
+    "源稿/26_E10.py": {
+      "sha256": "7664d47ff9cb59fd3102044fbc5ddc2b87f002f558bcc370e05b27723b02d97a",
+      "size": 752
+    },
+    "源稿/27_E10解释.md": {
+      "sha256": "25181d517ffabb9ef0d0f103a1459656b42432c7ba80f4142ab018849fd9bb6c",
+      "size": 1634
+    },
+    "源稿/28_前沿入口.md": {
+      "sha256": "0c62a84399ac0734a2f3afc2233027c31bad6bc5cfc3cf1f2425b4940007255a",
+      "size": 310
+    },
+    "源稿/29_P1.md": {
+      "sha256": "176e2cd106da3bdd3a0edf87abb983e944df1a034d79301ab6265ba010822fd8",
+      "size": 4181
+    },
+    "源稿/30_P1计算.py": {
+      "sha256": "21236da3805aebfa7a413a25e901ca95ea22926ab2ea3274d6e6327ca11ba8c6",
+      "size": 1377
+    },
+    "源稿/31_P2.md": {
+      "sha256": "2c65ff8f055db4adf1f2532a9f5d7e96f957397038fe2276391973b505cfeb72",
+      "size": 4198
+    },
+    "源稿/32_P2计算.py": {
+      "sha256": "221389b4085fbda61f466200e8c72e6c9a4f1c58f13f9bc56fe6056e49a2560b",
+      "size": 913
+    },
+    "源稿/33_P3.md": {
+      "sha256": "ddcc4a5f127e8443070d5457c723c540e45cf48f8bace1e3209ad8960536f05a",
+      "size": 4198
+    },
+    "源稿/34_P3计算.py": {
+      "sha256": "04a19c4e78ccfddb1e27091d3905e0e3599522bc7ae120afcff925b6149ffaa8",
+      "size": 930
+    },
+    "源稿/35_文献.md": {
+      "sha256": "eb5b8c9069e7441ec1213970c2bda7e6249e5aeffe71d9fdd772adc309775fb2",
+      "size": 2103
+    },
+    "源稿/36_完成.md": {
+      "sha256": "eee3f3cdc32a2b88fb80738f0c7e879d3f6aed0373a07949cb5df699fec175a6",
+      "size": 423
+    },
+    "源稿/37_完成.py": {
+      "sha256": "2ffe727c3b7b98628500a72c45ede6915424caf2ec274090b6ec98b63f1f357d",
+      "size": 334
+    },
+    "源稿/R7_B1.py": {
+      "sha256": "ac56ebf7d2ddb2d0c7c0ed7b693889f0c9c32967cfb28d5c4348ef583a9ee040",
+      "size": 1762
+    },
+    "源稿/R7_B2.py": {
+      "sha256": "eba2acc5857d70fff4924f06e56e1c66c4bf6b64ff294aeed782b649e84c98eb",
+      "size": 1232
+    },
+    "源稿/R7_B3.py": {
+      "sha256": "15f0bd6a34d1d5e863bdfcdf56d4dc916261d6c9d021e24a42f54dc508154d05",
+      "size": 1217
+    },
+    "源稿/R7_准备.py": {
+      "sha256": "ca133636e0ed2f31ac3e00ac57eeb0a17b7edf95226d0a9825cf412d189b6892",
+      "size": 3669
+    },
+    "源稿/R7_完成.py": {
+      "sha256": "383c9a6bcdea288929967361fce1de69e0ebaf91cbbb44e8aa1c6f9ea0dd8894",
+      "size": 701
+    },
+    "源稿/R7_正文.md": {
+      "sha256": "4a3713e56beea4b8c73429f5d0eb53396459bb1175e46024ea71e77c8a54bc2a",
+      "size": 27474
+    },
+    "视频/V7-2_分层思路与旋轮线.mp4": {
+      "sha256": "3e844d9f2d0fb6821cb2c9c33326accbf255dac26bcde6c422ac70a19a6d9b5c",
+      "size": 927198
+    },
+    "视频/V7-2_局部速度与总时间.mp4": {
+      "sha256": "9fb8e344754eacd4f64094032b0ad9a353b42220a7e792f487311450626e611c",
+      "size": 920381
+    },
+    "问题轨道/problems.json": {
+      "sha256": "6abec7e5a87fe61c6ed8492ad73c49bfd2fe91ff6740bcb8c3fca80c26cca32d",
+      "size": 4256
+    }
+  },
+  "dependencies": {},
+  "rules": {},
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "declared": "R7.1：高中物理作回顾，E2/B2减半时间定向核对与新解压内核运行；前端待验"
+  },
+  "version_id": "s-2882a39aa73a389cc4c5a97c7acf2281a4014d8ee1cf5cbc7c4d2a79f59a8cc7",
+  "created_utc": "2026-12-22T07:35:21.463187+00:00"
+}

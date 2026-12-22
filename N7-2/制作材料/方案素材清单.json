@@ -1,6 +1,6 @@
 {
-  "version": "R6.7-plan-GitHub",
-  "scope": "R7.4-GitHub发布链接同步，教学内容沿R6.5方案，用户授权取代默认本地素材引用。",
+  "version": "R6.8-plan-GitHub",
+  "scope": "R7.7原生Notebook提示兼容修订；四幕、知识点、题目与代码实验内容保持，18个提示字形资源单列，不计入19幅教学图。",
   "path_base": "单元根目录；阶段二写入学生版素材清单时转换为相对Notebook目录，并落实实际cell_id。",
   "plan": "制作材料/单元方案.html",
   "requirements": {
@@ -11,7 +11,10 @@
     "frontier_card_count": 1,
     "video_count": 1,
     "body_experiment_count": 3,
-    "planned_image_count": 19
+    "planned_image_count": 19,
+    "hint_content_count": 18,
+    "teaching_image_count": 19,
+    "hint_presentation": "GitHub原生Notebook使用18个标准SVG声明式点击开合控件；提示文字与公式编译为向量字形，原文仍由Markdown唯一源维护；18个原始SVG使用固定提交的GitHub链接。"
   },
   "questions": [
     {
@@ -316,6 +319,330 @@
       "purpose": "牛顿以起点为中心相似缩放，小旋轮线交点Q移到终点D；不承担最速证明",
       "status": "published",
       "local_path": "图示/F7-2_plan_newton.png"
+    },
+    {
+      "id": "n72h01",
+      "type": "image",
+      "role": "hint_content",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_01.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_01.svg",
+      "local_path": "图示/F7-2_hint_01.svg",
+      "cell_id": "r7-act1",
+      "required": true,
+      "status": "published_verified",
+      "checks": {
+        "functional": true,
+        "frontend": true,
+        "frontend_scope": "GitHub原生Preview逐条展开/收起"
+      },
+      "evidence": "制作材料/证据/R7_原生提示核验.json"
+    },
+    {
+      "id": "n72h02",
+      "type": "image",
+      "role": "hint_content",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_02.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_02.svg",
+      "local_path": "图示/F7-2_hint_02.svg",
+      "cell_id": "r7-act1",
+      "required": true,
+      "status": "published_verified",
+      "checks": {
+        "functional": true,
+        "frontend": true,
+        "frontend_scope": "GitHub原生Preview逐条展开/收起"
+      },
+      "evidence": "制作材料/证据/R7_原生提示核验.json"
+    },
+    {
+      "id": "n72h03",
+      "type": "image",
+      "role": "hint_content",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_03.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_03.svg",
+      "local_path": "图示/F7-2_hint_03.svg",
+      "cell_id": "r7-act1",
+      "required": true,
+      "status": "published_verified",
+      "checks": {
+        "functional": true,
+        "frontend": true,
+        "frontend_scope": "GitHub原生Preview逐条展开/收起"
+      },
+      "evidence": "制作材料/证据/R7_原生提示核验.json"
+    },
+    {
+      "id": "n72h04",
+      "type": "image",
+      "role": "hint_content",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_04.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_04.svg",
+      "local_path": "图示/F7-2_hint_04.svg",
+      "cell_id": "r7-act2",
+      "required": true,
+      "status": "published_verified",
+      "checks": {
+        "functional": true,
+        "frontend": true,
+        "frontend_scope": "GitHub原生Preview逐条展开/收起"
+      },
+      "evidence": "制作材料/证据/R7_原生提示核验.json"
+    },
+    {
+      "id": "n72h05",
+      "type": "image",
+      "role": "hint_content",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_05.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_05.svg",
+      "local_path": "图示/F7-2_hint_05.svg",
+      "cell_id": "r7-act2",
+      "required": true,
+      "status": "published_verified",
+      "checks": {
+        "functional": true,
+        "frontend": true,
+        "frontend_scope": "GitHub原生Preview逐条展开/收起"
+      },
+      "evidence": "制作材料/证据/R7_原生提示核验.json"
+    },
+    {
+      "id": "n72h06",
+      "type": "image",
+      "role": "hint_content",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_06.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_06.svg",
+      "local_path": "图示/F7-2_hint_06.svg",
+      "cell_id": "r7-act2",
+      "required": true,
+      "status": "published_verified",
+      "checks": {
+        "functional": true,
+        "frontend": true,
+        "frontend_scope": "GitHub原生Preview逐条展开/收起"
+      },
+      "evidence": "制作材料/证据/R7_原生提示核验.json"
+    },
+    {
+      "id": "n72h07",
+      "type": "image",
+      "role": "hint_content",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_07.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_07.svg",
+      "local_path": "图示/F7-2_hint_07.svg",
+      "cell_id": "r7-e2",
+      "required": true,
+      "status": "published_verified",
+      "checks": {
+        "functional": true,
+        "frontend": true,
+        "frontend_scope": "GitHub原生Preview逐条展开/收起"
+      },
+      "evidence": "制作材料/证据/R7_原生提示核验.json"
+    },
+    {
+      "id": "n72h08",
+      "type": "image",
+      "role": "hint_content",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_08.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_08.svg",
+      "local_path": "图示/F7-2_hint_08.svg",
+      "cell_id": "r7-e2",
+      "required": true,
+      "status": "published_verified",
+      "checks": {
+        "functional": true,
+        "frontend": true,
+        "frontend_scope": "GitHub原生Preview逐条展开/收起"
+      },
+      "evidence": "制作材料/证据/R7_原生提示核验.json"
+    },
+    {
+      "id": "n72h09",
+      "type": "image",
+      "role": "hint_content",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_09.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_09.svg",
+      "local_path": "图示/F7-2_hint_09.svg",
+      "cell_id": "r7-e2",
+      "required": true,
+      "status": "published_verified",
+      "checks": {
+        "functional": true,
+        "frontend": true,
+        "frontend_scope": "GitHub原生Preview逐条展开/收起"
+      },
+      "evidence": "制作材料/证据/R7_原生提示核验.json"
+    },
+    {
+      "id": "n72h10",
+      "type": "image",
+      "role": "hint_content",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_10.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_10.svg",
+      "local_path": "图示/F7-2_hint_10.svg",
+      "cell_id": "r7-act4",
+      "required": true,
+      "status": "published_verified",
+      "checks": {
+        "functional": true,
+        "frontend": true,
+        "frontend_scope": "GitHub原生Preview逐条展开/收起"
+      },
+      "evidence": "制作材料/证据/R7_原生提示核验.json"
+    },
+    {
+      "id": "n72h11",
+      "type": "image",
+      "role": "hint_content",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_11.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_11.svg",
+      "local_path": "图示/F7-2_hint_11.svg",
+      "cell_id": "r7-act4",
+      "required": true,
+      "status": "published_verified",
+      "checks": {
+        "functional": true,
+        "frontend": true,
+        "frontend_scope": "GitHub原生Preview逐条展开/收起"
+      },
+      "evidence": "制作材料/证据/R7_原生提示核验.json"
+    },
+    {
+      "id": "n72h12",
+      "type": "image",
+      "role": "hint_content",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_12.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_12.svg",
+      "local_path": "图示/F7-2_hint_12.svg",
+      "cell_id": "r7-act4",
+      "required": true,
+      "status": "published_verified",
+      "checks": {
+        "functional": true,
+        "frontend": true,
+        "frontend_scope": "GitHub原生Preview逐条展开/收起"
+      },
+      "evidence": "制作材料/证据/R7_原生提示核验.json"
+    },
+    {
+      "id": "n72h13",
+      "type": "image",
+      "role": "hint_content",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_13.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_13.svg",
+      "local_path": "图示/F7-2_hint_13.svg",
+      "cell_id": "r7-frontier",
+      "required": true,
+      "status": "published_verified",
+      "checks": {
+        "functional": true,
+        "frontend": true,
+        "frontend_scope": "GitHub原生Preview逐条展开/收起"
+      },
+      "evidence": "制作材料/证据/R7_原生提示核验.json"
+    },
+    {
+      "id": "n72h14",
+      "type": "image",
+      "role": "hint_content",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_14.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_14.svg",
+      "local_path": "图示/F7-2_hint_14.svg",
+      "cell_id": "r7-frontier",
+      "required": true,
+      "status": "published_verified",
+      "checks": {
+        "functional": true,
+        "frontend": true,
+        "frontend_scope": "GitHub原生Preview逐条展开/收起"
+      },
+      "evidence": "制作材料/证据/R7_原生提示核验.json"
+    },
+    {
+      "id": "n72h15",
+      "type": "image",
+      "role": "hint_content",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_15.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_15.svg",
+      "local_path": "图示/F7-2_hint_15.svg",
+      "cell_id": "r7-frontier",
+      "required": true,
+      "status": "published_verified",
+      "checks": {
+        "functional": true,
+        "frontend": true,
+        "frontend_scope": "GitHub原生Preview逐条展开/收起"
+      },
+      "evidence": "制作材料/证据/R7_原生提示核验.json"
+    },
+    {
+      "id": "n72h16",
+      "type": "image",
+      "role": "hint_content",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_16.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_16.svg",
+      "local_path": "图示/F7-2_hint_16.svg",
+      "cell_id": "r7-frontier",
+      "required": true,
+      "status": "published_verified",
+      "checks": {
+        "functional": true,
+        "frontend": true,
+        "frontend_scope": "GitHub原生Preview逐条展开/收起"
+      },
+      "evidence": "制作材料/证据/R7_原生提示核验.json"
+    },
+    {
+      "id": "n72h17",
+      "type": "image",
+      "role": "hint_content",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_17.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_17.svg",
+      "local_path": "图示/F7-2_hint_17.svg",
+      "cell_id": "r7-frontier",
+      "required": true,
+      "status": "published_verified",
+      "checks": {
+        "functional": true,
+        "frontend": true,
+        "frontend_scope": "GitHub原生Preview逐条展开/收起"
+      },
+      "evidence": "制作材料/证据/R7_原生提示核验.json"
+    },
+    {
+      "id": "n72h18",
+      "type": "image",
+      "role": "hint_content",
+      "storage": "url",
+      "path": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_18.svg",
+      "url": "https://raw.githubusercontent.com/chengqian212/xin-gaoshu-yuanliu/dc4dc0d3ef09b588ba381661a77606d99afa252a/N7-2/%E5%9B%BE%E7%A4%BA/F7-2_hint_18.svg",
+      "local_path": "图示/F7-2_hint_18.svg",
+      "cell_id": "r7-frontier",
+      "required": true,
+      "status": "published_verified",
+      "checks": {
+        "functional": true,
+        "frontend": true,
+        "frontend_scope": "GitHub原生Preview逐条展开/收起"
+      },
+      "evidence": "制作材料/证据/R7_原生提示核验.json"
     }
   ],
   "track_definition": {
